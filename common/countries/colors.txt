@@ -343,6 +343,11 @@ HUA = {
 	color_ui = rgb { 247 201 45 }
 }
 
+HWB = {
+	color = rgb { 148 55 32 }
+	color_ui = rgb { 148 55 32 }
+}
+
 HXL = {
 	color = rgb { 192 38 0 }
 	color_ui = rgb { 192 38 0 }
@@ -939,6 +944,11 @@ HRO = {
 UOA = {
 	color = rgb { 91 148 20 }
 	color_ui = rgb { 91 148 20 }
+}
+
+CRH = {
+	color = rgb { 183 92 0 }
+	color_ui = rgb { 183 92 0 }
 }
 
 SHA = {

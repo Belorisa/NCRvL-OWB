@@ -401,4 +401,65 @@ sub_units = {
 			defence = 0.2
 		}
 	}
+
+	marine_support = {
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+		group = support
+		categories = {
+			category_army
+			category_support
+			category_combat_support
+		}
+
+		regimental = no
+		combat_width = 0
+
+		#Size Definitions
+		max_strength = 10
+		max_organisation = 10
+		default_morale = 0.2
+		manpower = 15
+		training_time = 120
+
+		#Misc Abilities
+		weight = 0.1
+		supply_consumption = 1.0
+
+		essential = {
+			support_equipment
+		}
+		need = {
+			support_equipment = 30
+		}
+
+		can_be_parachuted = yes
+
+		marsh = {
+			attack = 0.10
+			defence = 0.15
+			movement = 0.1
+		}
+
+		amphibious = {
+			attack = 0.10
+			defence = 0.15
+			movement = 0.1
+		}
+
+		river = {
+			attack = 0.10
+			defence = 0.15
+			movement = 0.1
+		}
+	}
 }

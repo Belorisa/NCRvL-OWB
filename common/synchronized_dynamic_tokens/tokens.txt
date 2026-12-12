@@ -110,6 +110,7 @@ caps_expense_modifier
 caps_country_trade_modifier
 evolution_income_source_modifier_2
 pacification_system_enabled
+pacification_system_replaced
 coring_police_div
 coring_free_population_in_state
 coring_raider_caps_per_infrastructure_mod

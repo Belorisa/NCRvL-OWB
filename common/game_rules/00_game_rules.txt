@@ -624,6 +624,12 @@ colorado_newmexico_unifier = {
 		desc = "RULE_UNIFIERS_COLORADO_IRONALLIANCE_DESC"
 		allow_achievements = yes
 	}
+	option = {
+		name = "SCORPIONSBITE"
+		text = "RULE_UNIFIERS_COLORADO_SCORPIONSBITE"
+		desc = "RULE_UNIFIERS_COLORADO_SCORPIONSBITE_DESC"
+		allow_achievements = yes
+	}
 }
 
 california_unifier = {
@@ -2472,6 +2478,12 @@ EHT_status = {
 		desc = "RULE_MAP_SETUP_EIGHTIES_STATUS_BROKEN_DESC"
 		allow_achievements = yes
 	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_EIGHTIES_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_EIGHTIES_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
 }
 
 MOJ_status = {
@@ -2548,6 +2560,12 @@ NCN_status = {
 		desc = "RULE_MAP_SETUP_NCN_STATUS_BROKEN_DESC"
 		allow_achievements = yes
 	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_NCN_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_NCN_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
 }
 
 VEG_status = {
@@ -2575,6 +2593,29 @@ VEG_status = {
 		name = "BOOMERS_AND_JACOBSTOWN"
 		text = "RULE_MAP_SETUP_VEGAS_STATUS_BOOMERS_AND_JACOBSTOWN"
 		desc = "RULE_MAP_SETUP_VEGAS_STATUS_BOOMERS_AND_JACOBSTOWN_DESC"
+		allow_achievements = yes
+	}
+}
+
+MOT_status = {
+	name = "RULE_MAP_SETUP_MOT_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_MOT_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_MOT_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_MOT_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_MOT_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_MOT_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_MOT_STATUS_BATTLE_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2628,6 +2669,127 @@ WHT_status = {
 		name = "BROKEN"
 		text = "RULE_MAP_SETUP_WHITE_LEGS_STATUS_BROKEN"
 		desc = "RULE_MAP_SETUP_WHITE_LEGS_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_WHITE_LEGS_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_WHITE_LEGS_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+CES_status = {
+	name = "RULE_MAP_SETUP_LEGION_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_LEGION_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_LEGION_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_LEGION_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_LEGION_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_LEGION_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_LEGION_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+BLC_status = {
+	name = "RULE_MAP_SETUP_BLACK_CANYON_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_BLACK_CANYON_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+STA_status = {
+	name = "RULE_MAP_SETUP_STAMPEDE_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_STAMPEDE_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_STAMPEDE_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_STAMPEDE_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_STAMPEDE_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_STAMPEDE_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_STAMPEDE_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+MNC_status = {
+	name = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_MONTANA_CHAPTER_STATUS_BATTLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+WPG_status = {
+	name = "RULE_MAP_SETUP_THREE_RIVERS_STATUS"
+	group = "RULE_GROUP_MAP_SETUP"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_DEFAULT"
+		desc = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROKEN"
+		text = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_BROKEN"
+		desc = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_BROKEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BATTLE"
+		text = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_BATTLE"
+		desc = "RULE_MAP_SETUP_THREE_RIVERS_STATUS_BATTLE_DESC"
 		allow_achievements = yes
 	}
 }

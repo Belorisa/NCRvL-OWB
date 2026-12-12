@@ -1232,10 +1232,15 @@ leader_traits = {
 	# TBH/ACH traits#
 	#####################################
 
-	stagnant_politician = {
+	texan_patriot = {
 		random = no
-		stability_factor = 0.05
+		stability_factor = 0.15
+		war_support_factor = 0.05
 		political_power_factor = -0.1
+		planning_speed = 0.1
+		hidden_modifier = {
+			ai_focus_aggressive_factor = 0.5
+		}
 		ai_will_do = {
 			factor = 1
 		}
@@ -4127,6 +4132,13 @@ leader_traits = {
 		}
 	}
 	####jacksons // ruminators
+	firefly_ranger = {
+		random = no
+		special_forces_min = 16
+		recon_factor = 0.15
+		army_morale_factor = 0.10
+		planning_speed = 0.1
+	}
 	jck_queen_of_business = {
 		random = no
 		consumer_goods_expected_value = -0.08
@@ -4142,6 +4154,18 @@ leader_traits = {
 		random = no
 		stability_factor = -0.05
 		political_power_factor = -0.05
+	}
+	actually_undefeated = {
+		random = no
+		stability_factor = 0.05
+		political_power_factor = 0.05
+	}
+	the_monster = {
+		random = no
+		army_org_factor = 0.12
+		justify_war_goal_time = -0.15
+		resistance_target = -0.1
+		compliance_gain = -0.03
 	}
 	red_rose = {
 		random = no
@@ -4996,7 +5020,58 @@ leader_traits = {
 		research_speed_factor = 0.05
 		experience_gain_army = 0.1
 	}
-
+	#SCA
+	chief_of_water = {
+		random = no
+		country_resource_water = 5
+		production_speed_industrial_complex_factor = 0.1
+		production_speed_infrastructure_factor = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	chief_of_circuitry = {
+		random = no
+		country_resource_circuitry = 5
+		conversion_cost_civ_to_mil_factor = -0.3
+		opinion_gain_monthly_same_ideology_factor = 1.0
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	chief_of_energy = {
+		random = no
+		country_resource_energy = 5
+		trade_opinion_factor = 0.25
+		license_purchase_cost = -0.25
+		political_power_factor = 0.10
+		opinion_gain_monthly_same_ideology_factor = 0.1
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	posidons_vessel = {
+		random = no
+		stability_factor = 0.1
+		army_morale_factor = 0.035
+		naval_damage_factor = 0.1
+		naval_defense_factor = 0.1
+		naval_morale_factor = 0.2
+		naval_speed_factor = 0.2
+		naval_critical_score_chance_factor = 1
+		navy_capital_ship_attack_factor = 0.1
+		navy_capital_ship_defence_factor = 0.1
+		country_resource_energy = 5
+		ai_focus_naval_factor = 0.5
+	}
+	#FVR
+	hopestill = {
+		random = no
+		stability_factor = 0.1
+		army_morale_factor = 0.05
+		compliance_growth = 0.1
+		resistance_activity = -0.1
+	}
 	###April Fools 2024
 	MIN_netherlord = {
 		random = no

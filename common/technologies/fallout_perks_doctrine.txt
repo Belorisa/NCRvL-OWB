@@ -1887,7 +1887,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			supply_consumption = -0.03
 		}
 
@@ -1951,7 +1951,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			supply_consumption = -0.03
 		}
 
@@ -2001,7 +2001,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			max_organisation = 2
 		}
 
@@ -2051,7 +2051,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			max_organisation = 2
 		}
 
@@ -2101,7 +2101,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			default_morale = 0.02
 		}
 
@@ -2151,7 +2151,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			default_morale = 0.02
 		}
 
@@ -2201,7 +2201,7 @@ technologies = {
 		}
 		custom_modifier_tooltip = creature_perk_tech_modifier_tt
 
-		category_creatures = {
+		category_standard_creatures = {
 			soft_attack = 0.05
 			hard_attack = 0.05
 		}

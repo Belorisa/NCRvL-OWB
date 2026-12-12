@@ -27,7 +27,7 @@ categories = {
 
 	forest = {
 		#59C755
-		color = { 89 199 85 }
+		color = { 99 209 95 }
 		movement_cost = 1.5
 		#combat_width = -0.20
 		combat_width = 120
@@ -49,7 +49,7 @@ categories = {
 	}
 
 	hills = {
-		color = { 248 255 153 }
+		color = { 240 240 160 }
 		##F8FF99
 		movement_cost = 1.5
 		#combat_width = -0.33
@@ -96,7 +96,7 @@ categories = {
 
 	plains = {
 		###FF8142
-		color = { 255 129 66 }
+		color = { 245 40 90 }
 		movement_cost = 1.0
 		ai_terrain_importance_factor = 0.1
 		combat_width = 120
@@ -107,7 +107,7 @@ categories = {
 
 	urban = {
 	#787878
-		color = { 120 120 120 }
+		color = { 50 50 50 }
 		movement_cost = 1.2
 		ai_terrain_importance_factor = 4.0
 		combat_width = 120
@@ -147,7 +147,7 @@ categories = {
 	jungle = {
 
 		#7FBF00
-		color = { 127 191 0 }
+		color = { 117 181 0 }
 		movement_cost = 1.5
 		attrition = 0.2
 		# combat_width = -0.25
@@ -174,7 +174,7 @@ categories = {
 
 	marsh = {
 		#4C6023
-		color = { 76 96 35 }
+		color = { 66 86 25 }
 		movement_cost = 2.0
 		attrition = 0.35
 		# combat_width = -0.25
@@ -198,7 +198,7 @@ categories = {
 
 	desert = {
 		#FF7F00
-		color = { 255 127 0 }
+		color = { 255 175 70 }
 		movement_cost = 1.05
 		attrition = 0.12
 		combat_width = 120
@@ -216,7 +216,7 @@ categories = {
 
 	radiation = {
 		#A2FF00
-		color = { 162 255 0 }
+		color = { 172 255 10 }
 		movement_cost = 1.2
 		attrition = 0.25
 		combat_width = 120
@@ -260,7 +260,7 @@ categories = {
 
 		navy_visibility = -0.2
 		positioning = -0.15
-				minimum_seazone_dominance = 50
+		minimum_seazone_dominance = 50
 	}
 
 	water_shallow_sea = {

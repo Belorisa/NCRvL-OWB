@@ -34,7 +34,7 @@ equipments = {
 		lend_lease_cost = 10
 
 		build_cost_ic = 60
-			resources = {
+		resources = {
 			composites = 4
 			advanced = 3
 			energy = 3

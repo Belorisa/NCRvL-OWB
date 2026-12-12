@@ -1078,6 +1078,44 @@ technologies = {
 
 	}
 
+	naval_invasion_support_tech_1 = {
+
+		enable_subunits = {
+			marine_support
+		}
+
+		xp_research_type = navy
+		xp_boost_cost = 50
+		xp_research_bonus = 0.3
+
+		research_cost = 1.4
+		start_year = 2278
+		folder = {
+			name = fallout_naval_folder
+			position = { x = @Row_6 y = @Col_4 }
+		}
+
+		dependencies = {
+			naval_tech_level_settler = 1
+			support_weaponry = 1
+		}
+
+		categories = {
+			naval_tech_category
+			spec_force_tech_category
+			naval_invasion_tech_category
+			civilized_tech_category
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				is_naval_tag = yes
+				factor = 3
+			}
+		}
+	}
+
 	brk_black_flag_ships_tech = {
 		research_cost = 1.0
 

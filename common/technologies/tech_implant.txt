@@ -37,13 +37,6 @@ technologies = {
 
 	implant_militia_supply_tech = {
 
-		heavy_infantry = {
-			max_organisation = 5
-			supply_consumption = 0.01
-			need = {
-				Implant_equipment = 25
-			}
-		}
 		militia = {
 			max_organisation = 5
 			supply_consumption = 0.01
@@ -65,6 +58,53 @@ technologies = {
 		folder = {
 			name = fallout_tech_implant_folder
 			position = { x = @Row_assignments y = @Col_1 }
+		}
+
+		dependencies = {
+			blocked_tech = 1
+		}
+
+		allow_branch = {
+			has_tech = implant_tech_visibility_tech
+		}
+
+		categories = {
+			support_medical_tech_category
+			implant_tech
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				date > "2276.1.1"
+			}
+		}
+	}
+
+	implant_enforcer_supply_tech = {
+
+		heavy_infantry = {
+			max_organisation = 5
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 25
+			}
+		}
+		motorized_heavy_infantry = {
+			max_organisation = 5
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 25
+			}
+		}
+
+		research_cost = 3
+		start_year = 2275
+
+		folder = {
+			name = fallout_tech_implant_folder
+			position = { x = @Row_assignments y = @Col_2 }
 		}
 
 		dependencies = {
@@ -131,6 +171,12 @@ technologies = {
 				Implant_equipment = 25
 			}
 		}
+		anti_armor_infantry = {
+			supply_consumption = 0.01
+			need = {
+				Implant_equipment = 25
+			}
+		}
 		fireteam_support = {
 			supply_consumption = 0.01
 			need = {
@@ -155,12 +201,12 @@ technologies = {
 				Implant_equipment = 15
 			}
 		}
-		#elite_infantry = {
-		#	supply_consumption = 0.01
-		#	need = {
-		#		Implant_equipment = 15
-		#	}
-		#}
+		hq_infantry = {
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 15
+			}
+		}
 
 		research_cost = 3
 		start_year = 2275
@@ -215,20 +261,20 @@ technologies = {
 				Implant_equipment = 25
 			}
 		}
-		#elite_spec_ops = {
-		#	max_organisation = 5
-		#	supply_consumption = 0.01
-		#	need = {
-		#		Implant_equipment = 25
-		#	}
-		#}
+		hq_elite_ops = {
+			max_organisation = 5
+			supply_consumption = 0.01
+			need = {
+				Implant_equipment = 25
+			}
+		}
 
 		research_cost = 3
 		start_year = 2275
 
 		folder = {
 			name = fallout_tech_implant_folder
-			position = { x = @Row_assignments y = @Col_5 }
+			position = { x = @Row_assignments y = @Col_7 }
 		}
 
 		dependencies = {
@@ -312,20 +358,20 @@ technologies = {
 				Implant_equipment = 25
 			}
 		}
-		#elite_power_armour = {
-		#	max_organisation = 5
-		#	supply_consumption = 0.01
-		#	need = {
-		#		Implant_equipment = 25
-		#	}
-		#}
+		hq_power_armour = {
+			max_organisation = 5
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 25
+			}
+		}
 
 		research_cost = 3
 		start_year = 2275
 
 		folder = {
 			name = fallout_tech_implant_folder
-			position = { x = @Row_assignments y = @Col_7 }
+			position = { x = @Row_assignments y = @Col_8 }
 		}
 
 		dependencies = {
@@ -354,7 +400,21 @@ technologies = {
 
 		motorized = {
 			max_organisation = 5
-			supply_consumption = 0.01
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 25
+			}
+		}
+		motorized_fireteam = {
+			max_organisation = 5
+			supply_consumption = 0.03
+			need = {
+				Implant_equipment = 25
+			}
+		}
+		motorized_demoteam = {
+			max_organisation = 5
+			supply_consumption = 0.03
 			need = {
 				Implant_equipment = 25
 			}
@@ -366,20 +426,14 @@ technologies = {
 				Implant_equipment = 50
 			}
 		}
-		motorized_heavy_infantry = {
+		hq_motorized = {
 			max_organisation = 5
 			supply_consumption = 0.03
 			need = {
 				Implant_equipment = 25
 			}
 		}
-		#elite_motorized = {
-		#	max_organisation = 5
-		#	supply_consumption = 0.03
-		#	need = {
-		#		Implant_equipment = 50
-		#	}
-		#}
+
 
 		research_cost = 3
 		start_year = 2275

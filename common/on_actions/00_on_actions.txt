@@ -1198,6 +1198,7 @@ on_actions = {
 									tag = PET
 								}
 								NOT = {
+									is_unit_leader = yes
 									is_character = PET_petronet
 								}
 							}

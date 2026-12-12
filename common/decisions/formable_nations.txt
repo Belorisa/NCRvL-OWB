@@ -1115,6 +1115,132 @@ formable_nations = {
 			}
 		}
 	}
+	form_rapid_cal = {
+		allowed = {
+			tag = RAP
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = form_rapid_cal_tt
+				controls_state = 350
+				controls_state = 591
+				controls_state = 63
+				controls_state = 866
+				controls_state = 1523
+				controls_state = 583
+				controls_state = 469
+				controls_state = 173
+				controls_state = 292
+				controls_state = 205
+				controls_state = 301
+				controls_state = 24
+				controls_state = 80
+				controls_state = 736
+				controls_state = 939
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				OR = {
+					state = 350
+					state = 591
+					state = 63
+					state = 866
+					state = 1523
+					state = 583
+					state = 469
+					state = 173
+					state = 292
+					state = 205
+					state = 301
+					state = 24
+					state = 80
+					state = 736
+					state = 939
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 200
+		}
+
+		complete_effect = {
+			set_cosmetic_tag = RAP_colorado_riders
+			custom_effect_tooltip = RAP_colorado_riders_tt
+			hidden_effect = {
+				NCR = {
+					remove_state_core = 350
+					remove_state_core = 591
+					remove_state_core = 63
+					remove_state_core = 866
+					remove_state_core = 1523
+					remove_state_core = 583
+					remove_state_core = 469
+					remove_state_core = 173
+					remove_state_core = 292
+					remove_state_core = 205
+					remove_state_core = 301
+					remove_state_core = 24
+					remove_state_core = 80
+					remove_state_core = 736
+					remove_state_core = 939
+				}
+				if = {
+					limit = {
+						NOT = {
+							country_exists = NCR
+						}
+					}
+					release_puppet = NCR
+					NCR = {
+						set_cosmetic_tag = RAP_california
+						load_focus_tree = gentribal
+					}
+					set_nationality = {
+						target_country = NCR
+						character = RAP_diana_wellby
+					}
+					promote_character = {
+						character = RAP_diana_wellby
+						ideology = chieftain
+					}
+				}
+				add_state_core = 350
+				add_state_core = 591
+				add_state_core = 63
+				add_state_core = 866
+				add_state_core = 1523
+				add_state_core = 583
+				add_state_core = 469
+				add_state_core = 173
+				add_state_core = 292
+				add_state_core = 205
+				add_state_core = 301
+				add_state_core = 24
+				add_state_core = 80
+				add_state_core = 736
+				add_state_core = 939
+				add_state_claim = 146
+				add_state_claim = 517
+				add_state_claim = 381
+				add_state_claim = 317
+				add_state_claim = 130
+				add_state_claim = 1524
+				add_state_claim = 553
+				add_state_claim = 438
+				add_state_claim = 252
+				add_state_claim = 613
+				add_state_claim = 137
+				add_state_claim = 67
+				add_state_claim = 620
+				add_state_claim = 106
+			}
+		}
+	}
 	form_lincoln_league = {
 		allowed = {
 			OR = {
@@ -2273,6 +2399,927 @@ formable_nations = {
 			}
 		}
 	}
+	reform_the_legion = {
+		allowed = {
+			OR = {
+				original_tag = BLK
+				original_tag = HUA
+				original_tag = TWI
+				original_tag = FLA
+				original_tag = WAP
+				original_tag = PHR
+				original_tag = TSI
+				original_tag = RSR
+			}
+		}
+		available = {
+			BLK = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			HUA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TWI = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			FLA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			WAP = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			PHR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TSI = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			owns_state = 522
+			CES = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = BLK
+						is_core_of = HUA
+						is_core_of = TWI
+						is_core_of = FLA
+						is_core_of = WAP
+						is_core_of = PHR
+						is_core_of = TSI
+						is_core_of = RSR
+						is_core_of = CES
+					}
+				}
+				add_core_of = ROOT
+			}
+			if = {
+				limit = {
+					original_tag = BLK
+				}
+				set_cosmetic_tag = BLK_legion
+				swap_ideas = {
+					remove_idea = BLK_the_remnants_of_the_legion
+					add_idea = BLK_the_remnants_of_the_legion_1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = HUA
+				}
+				set_cosmetic_tag = HUA_legion
+				swap_ideas = {
+					remove_idea = HUA_hold_against_outsiders
+					add_idea = HUA_hold_against_outsiders_1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = TWI
+				}
+				set_cosmetic_tag = TWI_legion
+				swap_ideas = {
+					remove_idea = TWI_the_bloodiest_tribe
+					add_idea = TWI_the_avenged_tribe
+				}
+			}
+			if = {
+				limit = {
+					original_tag = FLA
+				}
+				set_cosmetic_tag = FLA_legion
+				swap_ideas = {
+					remove_idea = FLA_an_economic_powerhouse
+					add_idea = FLA_an_economic_powerhouse_1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = WAP
+				}
+				set_cosmetic_tag = WAP_legion
+				swap_ideas = {
+					remove_idea = WAP_dzilghaaa
+					add_idea = WAP_dzilghaaa_1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = PHR
+				}
+				set_cosmetic_tag = PHR_legion
+				swap_ideas = {
+					remove_idea = PHR_the_phoenix_rises
+					add_idea = PHR_the_phoenix_rises_1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = TSI
+				}
+				set_cosmetic_tag = TSI_legion
+				swap_ideas = {
+					remove_idea = TSI_the_road_runners
+					add_idea = TSI_the_road_runners_1
+				}
+				set_technology = {
+					chariot_vehicle_tech = 1
+				}
+			}
+			if = {
+				limit = {
+					original_tag = RSR
+				}
+				set_cosmetic_tag = RSR_legion
+				swap_ideas = {
+					remove_idea = RSR_the_rio_grande_pitstop
+					add_idea = RSR_the_rio_grande_pitstop_1
+				}
+			}
+		}
+	}
+
+	form_BYE_collective = {
+		allowed = {
+			original_tag = BYE
+		}
+		available = {
+			STC = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			COM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			LOI = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BGR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = BYE_collective
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = STC
+						is_core_of = COM
+						is_core_of = LOI
+						is_core_of = BGR
+					}
+				}
+				add_core_of = ROOT
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = PAS
+						is_core_of = MDM
+						is_core_of = BAT
+						is_core_of = VSH
+						is_core_of = KIN
+						is_core_of = STA
+						is_core_of = IRC
+					}
+				}
+				add_claim_by = BYE
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = BYE
+			}
+			set_technology = {
+				infantry_tech_level_settler = 1
+				support_tech_level_settler = 1
+				vehicles_tech_level_settler = 1
+			}
+		}
+	}
+
+	form_KIN_greater = {
+		allowed = {
+			original_tag = KIN
+		}
+		available = {
+			STA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BAT = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			VSH = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			MDM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = KIN_greater
+			remove_trait = {
+				character = KIN_geraldine
+				ideology = benevolent_dictatorship
+				trait = the_not_so_undefeated
+			}
+			add_trait = {
+				character = KIN_geraldine
+				ideology = benevolent_dictatorship
+				trait = actually_undefeated
+			}
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = STA
+						is_core_of = BAT
+						is_core_of = VSH
+						is_core_of = MDM
+					}
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+
+	form_FVR_coaly = {
+		allowed = {
+			original_tag = FVR
+		}
+		available = {
+			CPK = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = FVR_coaly
+			every_state = {
+				limit = {
+					is_core_of = CPK
+				}
+				add_core_of = ROOT
+			}
+			set_technology = {
+				power_armour_tech_level_tribal = 1
+			}
+		}
+	}
+
+	form_FVR_montana = {
+		allowed = {
+			original_tag = FVR
+		}
+		available = {
+			has_cosmetic_tag = FVR_coaly
+			MCA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			STR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			MET = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = FVR_montana
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = MCA
+						is_core_of = STR
+						is_core_of = MET
+					}
+				}
+				add_core_of = ROOT
+			}
+			set_technology = {
+				midwest_pa_unlock_tech = 1
+				power_armour_tech_level_settler = 1
+			}
+			if = {
+				limit = {
+					borders_midnight_union = yes
+					at_peace_with_midnight_union = yes
+				}
+				ask_to_join_midnight_union = yes
+			}
+		}
+	}
+
+	form_noemens_land = {
+		allowed = {
+			original_tag = NOE
+		}
+		available = {
+			WEN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			RUB = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			RIP = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			GRA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = NOE_noemens_land
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = WEN
+						is_core_of = RUB
+						is_core_of = RIP
+						is_core_of = GRA
+					}
+				}
+				add_core_of = ROOT
+			}
+			add_ideas = NOE_freaks
+			set_technology = {
+				creatures_tech_level_scientific = 1
+			}
+		}
+	}
+
+	form_wendover_port = {
+		allowed = {
+			original_tag = WEN
+		}
+		available = {
+			WEN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			HAM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			EAS = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = WEN_wendover_port
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = NOE
+						is_core_of = HAM
+						is_core_of = EAS
+					}
+				}
+				add_core_of = ROOT
+			}
+			add_ideas = WEN_favorite_timekiller
+		}
+	}
+
+	unite_the_mojave = {
+		allowed = {
+			OR = {
+				original_tag = JCT
+				original_tag = BOO
+				original_tag = UTO
+				original_tag = MRA
+				original_tag = GKH
+			}
+		}
+		available = {
+			MOT = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			MOJ = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			MRA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			VEG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			FIE = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			JCT = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BOO = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			UTO = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			GKH = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					original_tag = MRA
+				}
+				set_cosmetic_tag = MRA_united_mojave
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = MOT
+							is_core_of = MOJ
+							is_core_of = VEG
+							is_core_of = FIE
+							is_core_of = JCT
+							is_core_of = BOO
+							is_core_of = UTO
+							is_core_of = GKH
+						}
+					}
+					add_core_of = ROOT
+					set_temp_variable = {
+						pop_add = -1000
+					}
+					add_state_population_no_state_name = yes
+				}
+				add_manpower = 10000
+				every_state = {
+					limit = {
+						is_core_of = SKY
+					}
+					add_claim_by = ROOT
+				}
+			}
+			if = {
+				limit = {
+					original_tag = UTO
+				}
+				set_cosmetic_tag = UTO_united_mojave
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = MOT
+							is_core_of = MOJ
+							is_core_of = MRA
+							is_core_of = VEG
+							is_core_of = FIE
+							is_core_of = JCT
+							is_core_of = BOO
+							is_core_of = UTO
+							is_core_of = GKH
+						}
+					}
+					add_core_of = ROOT
+				}
+				set_technology = {
+					special_forces_tech_level_settler = 1
+					special_forces_tech_level_scientific = 1
+				}
+				every_state = {
+					limit = {
+						is_core_of = SKY
+					}
+					add_claim_by = ROOT
+				}
+			}
+			if = {
+				limit = {
+					original_tag = JCT
+				}
+				set_cosmetic_tag = JCT_united_mojave
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = MOT
+							is_core_of = MOJ
+							is_core_of = MRA
+							is_core_of = VEG
+							is_core_of = FIE
+							is_core_of = JCT
+							is_core_of = BOO
+							is_core_of = UTO
+							is_core_of = GKH
+						}
+					}
+					add_core_of = ROOT
+				}
+				set_technology = {
+					special_forces_tech_level_scientific = 1
+				}
+				every_state = {
+					limit = {
+						is_core_of = SKY
+					}
+					add_claim_by = ROOT
+				}
+			}
+			if = {
+				limit = {
+					original_tag = BOO
+				}
+				set_cosmetic_tag = BOO_united_mojave
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = MOT
+							is_core_of = MOJ
+							is_core_of = MRA
+							is_core_of = VEG
+							is_core_of = FIE
+							is_core_of = JCT
+							is_core_of = BOO
+							is_core_of = UTO
+							is_core_of = GKH
+						}
+					}
+					add_core_of = ROOT
+				}
+				set_technology = {
+					support_tech_level_scientific = 1
+					air_tech_level_scientific = 1
+				}
+				every_state = {
+					limit = {
+						is_core_of = SKY
+					}
+					add_claim_by = ROOT
+				}
+			}
+			if = {
+				limit = {
+					original_tag = GKH
+				}
+				set_cosmetic_tag = GKH_united_mojave
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = MOT
+							is_core_of = MOJ
+							is_core_of = MRA
+							is_core_of = VEG
+							is_core_of = FIE
+							is_core_of = JCT
+							is_core_of = BOO
+							is_core_of = UTO
+							is_core_of = GKH
+						}
+					}
+					add_core_of = ROOT
+				}
+				set_technology = {
+					infantry_tech_level_settler = 1
+					support_tech_level_settler = 1
+					special_forces_tech_level_settler = 1
+					vehicles_tech_level_settler = 1
+					tools_tech_level_settler = 1
+					habitation_tech_level_settler = 1
+					exploitation_tech_level_settler = 1
+					electronics_tech_level_settler = 1
+				}
+				swap_ideas = {
+					remove_idea = GKH_dead_on_arrival
+					add_idea = GKH_death_defied
+				}
+				every_state = {
+					limit = {
+						is_core_of = SKY
+					}
+					add_claim_by = ROOT
+				}
+			}
+		}
+	}
+
+	form_frisco_territories = {
+		allowed = {
+			original_tag = FRI
+		}
+		available = {
+			WHT = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			CLK = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			WEN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			NOE = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TAR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = FRI_frisco_territories
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = WHT
+						is_core_of = CLK
+						is_core_of = WEN
+						is_core_of = NOE
+						is_core_of = TAR
+					}
+				}
+				add_core_of = ROOT
+			}
+			set_technology = {
+				vehicles_tech_level_scientific = 1
+			}
+			every_state =  {
+				limit = {
+					is_core_of = FRI
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	form_utah_terrors = {
+		allowed = {
+			original_tag = FAR
+		}
+		available = {
+			NCN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BRI = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TAR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			CRZ = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			UIN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			DEA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			SOR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			EAG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = FAR_utah_terrors
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = NCN
+						is_core_of = BRI
+						is_core_of = TAR
+						is_core_of = CRZ
+						is_core_of = UIN
+						is_core_of = DEA
+						is_core_of = SOR
+						is_core_of = EAG
+					}
+				}
+				add_core_of = ROOT
+			}
+			add_ideas = FAR_utah_terrors_idea
+		}
+	}
+
+	form_brigham_monopoly = {
+		allowed = {
+			original_tag = BRI
+		}
+		available = {
+			NCN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			ANO = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			LON = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			PRO = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			SIE = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			SLE = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			MUR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			HAM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = BRI_monopoly
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = NCN
+						is_core_of = ANO
+						is_core_of = LON
+						is_core_of = PRO
+						is_core_of = SIE
+						is_core_of = SLE
+						is_core_of = MUR
+						is_core_of = HAM
+					}
+				}
+				add_core_of = ROOT
+			}
+			add_ideas = BRI_monopoly_idea
+		}
+	}
+
+	form_north_forge = {
+		allowed = {
+			original_tag = GIM
+		}
+		available = {
+			WPG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			ARB = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			DMM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			IRC = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BRA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			DLN = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TPA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			RRR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = GIM_north_forge
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = WPG
+						is_core_of = ARB
+						is_core_of = DMM
+						is_core_of = IRC
+						is_core_of = BRA
+						is_core_of = DLN
+						is_core_of = TPA
+						is_core_of = RRR
+						is_core_of = GIM
+					}
+				}
+				add_core_of = ROOT
+			}
+			1172 = {
+				add_resource = {
+					type = metal
+					amount = 20
+				}
+			}
+		}
+	}
+
+	form_beekeepers = {
+		allowed = {
+			original_tag = STB
+		}
+		available = {
+			WPG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			ROL = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			RCK = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			ATM = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			VTS = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			DRA = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			TPL = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			base = 200
+		}
+		complete_effect = {
+			set_cosmetic_tag = STB_beekeepers
+			every_state = {
+				limit = {
+					OR = {
+						is_core_of = WPG
+						is_core_of = ROL
+						is_core_of = RCK
+						is_core_of = ATM
+						is_core_of = VTS
+						is_core_of = DRA
+						is_core_of = TPL
+					}
+				}
+				add_core_of = ROOT
+			}
+			set_country_flag = the_bees
+			custom_effect_tooltip = STB_bees_tt
+			STB_bees = {
+				set_can_be_fired_in_advisor_role = {
+					slot = economic_advisor
+					value = no
+				}
+			}
+			hidden_effect = {
+				add_advisor_role = {
+					character = STB_bees
+					activate = yes
+					advisor = {
+						slot = economic_advisor
+						idea_token = STB_bee_advisor
+						modifier = {
+							compliance_growth = 0.25
+							consumer_goods_factor = -0.1
+						}
+						cost = 0
+					}
+				}
+			}
+		}
+	}
 
 	form_union_machine = { #Big Grass Formable
 		allowed = {
@@ -2710,6 +3757,9 @@ formable_nations = {
 			}
 			set_cosmetic_tag = PER_hunting_coast
 			custom_effect_tooltip = PER_hunts_formable_tt
+			set_technology = {
+				creatures_tech_level_scientific = 1
+			}
 			hidden_effect = {
 				every_state = {
 					limit = {

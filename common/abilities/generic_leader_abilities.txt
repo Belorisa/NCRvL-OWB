@@ -788,4 +788,53 @@ ability = {
 			}
 		}
 	}
+
+	use_canyon_laser_cannon = {
+		name = ABILITY_USE_CANYON_LASER_CANNON
+		desc = ABILITY_USE_CANYON_LASER_CANNON_DESC
+
+		sound_effect = use_psycho
+
+		type = army_leader
+		cost = 0.20
+		allowed = {
+			OWNER = {
+				original_tag = CIP
+				has_country_flag = CIP_built_laser_canon
+			}
+			NOT = { has_trait = exhausted_order_trait}
+			is_leading_army_group = no
+		}
+		duration = 168
+
+		one_time_effect = {
+			add_timed_unit_leader_trait = {
+				trait = exhausted_order_trait
+				days = 20
+			}
+		}
+
+		unit_modifiers = {
+			offence = 0.10
+			defence = 0.25
+			combat_entrenchment = 0.3
+			org_damage_multiplier = -1.0
+			str_damage_multiplier = 0.5
+			war_support_reduction_on_damage = 0.2
+			cannot_retreat_while_defending = 1.0
+		}
+
+		ai_will_do = {
+			factor = -1
+			modifier = {
+				check_variable = { num_units_defensive_combats > 6 }
+
+				set_temp_variable = { temp = avg_defensive_combat_status }
+				check_variable = { temp < 0.40 }
+				check_variable = { ai_random > temp }
+
+				add = 2
+			}
+		}
+	}
 }

@@ -2697,6 +2697,10 @@ technologies = {
 			power_armour
 			power_armour_support
 		}
+		enable_subunits = {
+			limit = { has_dlc = "Thunder at Our Gates"}
+			hq_power_armour
+		}
 
 		enable_equipments = {
 			power_armor_equipment_0
@@ -3943,7 +3947,7 @@ technologies = {
 		dependencies = {
 			blocked_unit_tech = 1
 		}
-		
+
 		enable_subunits = {
 			skate_infantry
 		}

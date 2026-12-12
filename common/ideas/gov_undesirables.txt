@@ -328,6 +328,29 @@ ideas = {
 				factor = 0
 			}
 		}
+		# TBH/TEX
+		teu_undesirables_law_civilizing_crusade = {
+			picture = law_undesirables_army_commander
+			allowed = {
+				OR = {
+					original_tag = TBH
+					original_tag = LNS
+				}
+			}
+			allowed_to_remove = {
+				always = no
+			}
+			cost = 100
+			removal_cost = -1
+			level = 6
+			modifier = {
+				army_org_factor = 0.05 # 0.01 higehr than base
+				conscription_factor = -0.12 # 0.02 higher than base
+				resistance_target = -0.05 # 0.01 higher than base
+			}
+			default = no
+			cancel_if_invalid = no
+		}
 	}
 	mutant_recruitment_laws = {
 		law = yes
@@ -703,6 +726,26 @@ ideas = {
 			}
 			ai_will_do = {
 				factor = 0.1
+			}
+		}
+		# TEU
+		mutant_law_society_of_all = {
+			allowed = {
+				is_texan_economic_union_member = yes
+			}
+			allowed_to_remove = {
+				always = no
+			}
+			cost = 100
+			removal_cost = -1
+			level = 1
+			picture = tbh_unity_symbol_effects
+			modifier = {
+				supply_consumption_factor = -0.125 #.005 higher than base
+				attrition = -0.125 #.005 higher than base
+				army_morale_factor = -0.1 #-.01 higher than base
+				army_org_factor = -0.1 #-.01 higher than base
+				conscription_factor = 0.08 #.02 higher than base
 			}
 		}
 	}

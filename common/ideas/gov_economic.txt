@@ -440,7 +440,7 @@ ideas = {
 			}
 			cancel_if_invalid = no
 			ai_will_do = {
-				factor = 0
+				factor = 5
 				modifier = {
 					has_war = no
 					check_variable = {
@@ -503,7 +503,7 @@ ideas = {
 			}
 			cancel_if_invalid = no
 			ai_will_do = {
-				factor = 0
+				factor = 5
 				modifier = {
 					NOT = { has_idea = free_trade }
 					factor = 2
@@ -511,10 +511,19 @@ ideas = {
 				modifier = {
 					has_war = no
 					check_variable = {
-						resource@metal > 1
+						resource@metal > 5
 					}
 					check_variable = {
-						resource@circuitry > 1
+						resource@circuitry > 5
+					}
+					check_variable = {
+						resource@water > 5
+					}
+					check_variable = {
+						resource@energy > 5
+					}
+					check_variable = {
+						resource@advanced > 5
 					}
 					add = 499
 				}
@@ -536,6 +545,25 @@ ideas = {
 						resource@water > resource_consumed@water
 					}
 					factor = 0.5
+				}
+				modifier = {
+					has_idea = free_trade
+					check_variable = {
+						resource@metal < resource_consumed@metal
+					}
+					check_variable = {
+						resource@circuitry < resource_consumed@circuitry
+					}
+					check_variable = {
+						resource@energy < resource_consumed@energy
+					}
+					check_variable = {
+						resource@advanced < resource_consumed@advanced
+					}
+					check_variable = {
+						resource@water < resource_consumed@water
+					}
+					factor = 100
 				}
 				modifier = {
 					has_idea = limited_exports
@@ -599,12 +627,31 @@ ideas = {
 			}
 			cancel_if_invalid = no
 			ai_will_do = {
-				factor = 0
+				factor = 5
 				modifier = {
 					is_major = no
 					is_in_faction = yes
 					has_war = yes
 					add = 98
+				}
+				modifier = {
+					has_idea = free_trade
+					check_variable = {
+						resource@metal < resource_consumed@metal
+					}
+					check_variable = {
+						resource@circuitry < resource_consumed@circuitry
+					}
+					check_variable = {
+						resource@energy < resource_consumed@energy
+					}
+					check_variable = {
+						resource@advanced < resource_consumed@advanced
+					}
+					check_variable = {
+						resource@water < resource_consumed@water
+					}
+					factor = 150
 				}
 			}
 			allowed_to_remove = {
@@ -655,12 +702,43 @@ ideas = {
 			}
 			cancel_if_invalid = no
 			ai_will_do = {
-				factor = 0
+				factor = 5
 				modifier = {
+					check_variable = {
+						resource@metal > resource_consumed@metal
+					}
+					check_variable = {
+						resource@circuitry > resource_consumed@circuitry
+					}
+					check_variable = {
+						resource@energy > resource_consumed@energy
+					}
+					check_variable = {
+						resource@advanced > resource_consumed@advanced
+					}
+					check_variable = {
+						resource@water > resource_consumed@water
+					}
 					factor = 0
-					is_major = no
-					is_in_faction = yes
-					has_war = yes
+				}
+				modifier = {
+					has_idea = limited_exports
+					check_variable = {
+						resource@metal < resource_consumed@metal
+					}
+					check_variable = {
+						resource@circuitry < resource_consumed@circuitry
+					}
+					check_variable = {
+						resource@energy < resource_consumed@energy
+					}
+					check_variable = {
+						resource@advanced < resource_consumed@advanced
+					}
+					check_variable = {
+						resource@water < resource_consumed@water
+					}
+					factor = 250
 				}
 			}
 		}
@@ -676,6 +754,8 @@ ideas = {
 					}
 				}
 				NOT = {
+					has_idea = texas_sphere
+					has_idea = texas_sphere2
 					has_war_with = NCR
 				}
 				NCR = { exists = yes }
@@ -791,6 +871,8 @@ ideas = {
 			visible = {
 				has_country_flag = NCR_customs_union
 				NOT = {
+					has_idea = texas_sphere
+					has_idea = texas_sphere2
 					has_war_with = NCR
 				}
 				NCR = { exists = yes }
@@ -1190,6 +1272,345 @@ ideas = {
 				}
 			}
 		}
+		texas_sphere = {
+			picture = tbh_texas_economic_union
+			allowed = {
+				use_generic_trade_laws = yes
+			}
+			visible = {
+				OR = {
+					is_neighbor_of = TBH
+					is_neighbor_of = LNS
+					is_neighbor_of = UOA
+					any_neighbor_country = {
+						has_idea = texas_sphere
+					}
+				}
+				NOT = {
+					has_idea = ncr_sphere
+					has_idea = ncr_sphere2
+					has_war_with = TBH
+					has_war_with = LNS
+				}
+				TBH = {
+					exists = yes
+				}
+				LNS = {
+					exists = yes
+				}
+				OR = {
+					NOT = {
+						original_tag = CES
+						is_in_faction_with = CES
+					}
+					is_subject_of = TBH
+					is_subject_of = LNS
+				}
+				NOT = {
+					has_global_flag = texas_formed
+				}
+			}
+			available = {
+				TBH = {
+					exists = yes
+					NOT = {
+						has_completed_focus = tbh_nf_to_hell_with_texas
+					}
+				}
+			}
+			cost = 150
+			removal_cost = -1
+			on_add = {
+				if = {
+					limit = {
+						OR = {
+							TBH = {
+								has_idea = currencytexdollar
+							}
+							LNS = {
+								has_idea = currencytexdollar
+							}
+						}
+					}
+					if = {
+						limit = { has_idea = currencygenericcap }
+						swap_ideas = {
+							remove_idea = currencygenericcap
+							add_idea = currencytexdollar
+						}
+					}
+					else_if = {
+						limit = { has_idea = currencybawlsguarana }
+						swap_ideas = {
+							remove_idea = currencybawlsguarana
+							add_idea = currencytexdollar
+						}
+					}
+				}
+				# Doesn't apply on startup but thats handled via on action, this will work for any additional manipulation
+				hidden_effect = {
+					add_opinion_modifier = {
+						target = TBH
+						modifier = tbh_teu_law
+					}
+					reverse_add_opinion_modifier = {
+						target = TBH
+						modifier = tbh_teu_law
+					}
+					add_opinion_modifier = {
+						target = LNS
+						modifier = tbh_teu_law
+					}
+					reverse_add_opinion_modifier = {
+						target = LNS
+						modifier = tbh_teu_law
+					}
+				}
+			}
+			on_remove = {
+				if = {
+					limit = {
+						OR = {
+							TBH = {
+								has_idea = currencytexdollar
+							}
+							LNS = {
+								has_idea = currencytexdollar
+							}
+						}
+					}
+					swap_ideas = {
+						remove_idea = currencytexdollar
+						add_idea = currencygenericcap
+					}
+				}
+				hidden_effect = {
+					remove_opinion_modifier = {
+						target = TBH
+						modifier = tbh_teu_law
+					}
+					TBH = {
+						remove_opinion_modifier = {
+							target = PREV
+							modifier = tbh_teu_law
+						}
+					}
+					remove_opinion_modifier = {
+						target = LNS
+						modifier = tbh_teu_law
+					}
+					LNS = {
+						remove_opinion_modifier = {
+							target = PREV
+							modifier = tbh_teu_law
+						}
+					}
+				}
+			}
+			cancel = {
+				has_war_with = TBH
+				has_war_with = LNS
+			}
+			modifier = {
+				min_export = 0.45
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.05
+				civilian_intel_to_others = 20.0
+				navy_intel_to_others = 20.0
+				army_intel_to_others = 10.0
+				caps_country_trade_modifier = 0.15
+				caps_flat_income_modifier = 3
+			}
+			targeted_modifier = {
+				tag = TBH
+				mic_to_target_factor = 0.05
+				extra_trade_to_target_factor = 0.15
+				trade_cost_for_target_factor = -0.2
+			}
+			targeted_modifier = {
+				tag = LNS
+				cic_to_target_factor = 0.05
+				extra_trade_to_target_factor = 0.15
+				trade_cost_for_target_factor = -0.2
+			}
+			allowed_to_remove = {
+				OR = {
+					AND = {
+						TBH = {
+							OR = {
+								exists = no
+								has_completed_focus = tbh_nf_to_hell_with_texas
+							}
+						}
+					}
+					country_exists = HWB
+					has_war_with = TBH
+					has_war_with = LNS
+				}
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = {
+					has_war = no
+					check_variable = {
+						resource@metal > 5
+					}
+					check_variable = {
+						resource@circuitry > 5
+					}
+					check_variable = {
+						resource@energy > 5
+					}
+					check_variable = {
+						resource@advanced > 5
+					}
+					add = 100
+				}
+			}
+		}
+		texas_sphere2 = {
+			picture = tbh_texas_economic_union
+			allowed = {
+				use_generic_trade_laws = yes
+			}
+			visible = {
+				OR = {
+					is_neighbor_of = TBH
+					is_neighbor_of = LNS
+					any_neighbor_country = {
+						has_idea = texas_sphere2
+					}
+				}
+				NOT = {
+					has_idea = ncr_sphere
+					has_idea = ncr_sphere2
+					has_war_with = TBH
+					has_war_with = LNS
+				}
+				OR = {
+					NOT = {
+						original_tag = CES
+						is_in_faction_with = CES
+					}
+					is_subject_of = TBH
+					is_subject_of = LNS
+				}
+				has_global_flag = texas_formed
+			}
+			available = {
+				has_global_flag = texas_formed
+				OR = {
+					country_exists = TBH
+					country_exists = LNS
+				}
+			}
+			cost = 150
+			removal_cost = -1
+			on_add = {
+				if = {
+					limit = { has_idea = currencygenericcap }
+					swap_ideas = {
+						remove_idea = currencygenericcap
+						add_idea = currencytexdollar
+					}
+				}
+				else_if = {
+					limit = { has_idea = currencybawlsguarana }
+					swap_ideas = {
+						remove_idea = currencybawlsguarana
+						add_idea = currencytexdollar
+					}
+				}
+				# Doesn't apply on startup but thats handled via on action, this will work for any additional manipulation
+				add_opinion_modifier = {
+					target = TEX
+					modifier = tbh_teu_law
+				}
+				reverse_add_opinion_modifier = {
+					target = TEX
+					modifier = tbh_teu_law
+				}
+			}
+			on_remove = {
+				if = {
+					limit = {
+						OR = {
+							TBH = {
+								has_idea = currencytexdollar
+							}
+							LNS = {
+								has_idea = currencytexdollar
+							}
+						}
+					}
+					swap_ideas = {
+						remove_idea = currencytexdollar
+						add_idea = currencygenericcap
+					}
+				}
+				remove_opinion_modifier = {
+					target = TEX
+					modifier = tbh_teu_law
+				}
+				TEX = {
+					remove_opinion_modifier = {
+						target = PREV
+						modifier = tbh_teu_law
+					}
+				}
+			}
+			cancel = {
+				has_war_with = TEX
+			}
+			modifier = {
+				min_export = 0.45
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				production_speed_buildings_factor = 0.15
+				research_speed_factor = 0.05
+				civilian_intel_to_others = 20.0
+				navy_intel_to_others = 20.0
+				army_intel_to_others = 10.0
+				caps_country_trade_modifier = 0.15
+				caps_flat_income_modifier = 5
+			}
+			targeted_modifier = {
+				tag = TEX
+				cic_to_target_factor = 0.05
+				mic_to_target_factor = 0.05
+				extra_trade_to_target_factor = 0.4
+				trade_cost_for_target_factor = -0.2
+			}
+			allowed_to_remove = {
+				OR = {
+					NOT = {	country_exists = TEX }
+					has_war_with = TEX
+				}
+			}
+			cancel_if_invalid = no
+			ai_will_do = {
+				factor = 0
+				modifier = {
+					has_war = no
+					check_variable = {
+						resource@metal > 5
+					}
+					check_variable = {
+						resource@circuitry > 5
+					}
+					check_variable = {
+						resource@energy > 5
+					}
+					check_variable = {
+						resource@advanced > 5
+					}
+					add = 100
+				}
+			}
+		}
 	}
 	hidden_ideas = {
 		currencygenericcap = {
@@ -1365,7 +1786,6 @@ ideas = {
 					NOT = { is_possible_army_wages_disabled_tag = yes }
 					original_tag = TBH
 					original_tag = LNS
-					original_tag = TEX
 					original_tag = NEW
 					original_tag = VLT
 				}
@@ -1377,7 +1797,6 @@ ideas = {
 						OR = {
 							original_tag = LNS
 							original_tag = TBH
-							original_tag = TEX
 						}
 					}
 					NOT = { has_country_flag = army_wages_disabled }	# Every other tag does not have this flag changed dynamically. Limiting checks is good for CPU @Tran
@@ -1451,7 +1870,6 @@ ideas = {
 					NOT = { is_possible_army_wages_disabled_tag = yes }
 					original_tag = TBH
 					original_tag = LNS
-					original_tag = TEX
 					original_tag = NEW
 					original_tag = VLT
 				}
@@ -1463,7 +1881,6 @@ ideas = {
 						OR = {
 							original_tag = LNS
 							original_tag = TBH
-							original_tag = TEX
 						}
 					}
 					NOT = { has_country_flag = army_wages_disabled }	# Every other tag does not have this flag changed dynamically. Limiting checks is good for CPU @Tran
@@ -1541,7 +1958,6 @@ ideas = {
 					}
 					original_tag = TBH
 					original_tag = LNS
-					original_tag = TEX
 					original_tag = NEW
 					original_tag = VLT
 				}
@@ -1553,7 +1969,6 @@ ideas = {
 						OR = {
 							original_tag = LNS
 							original_tag = TBH
-							original_tag = TEX
 						}
 					}
 					NOT = { has_country_flag = army_wages_disabled }	# Every other tag does not have this flag changed dynamically. Limiting checks is good for CPU @Tran
@@ -1614,7 +2029,6 @@ ideas = {
 					NOT = { is_possible_army_wages_disabled_tag = yes }
 					original_tag = TBH
 					original_tag = LNS
-					original_tag = TEX
 					original_tag = NEW
 					original_tag = VLT
 				}
@@ -1626,7 +2040,6 @@ ideas = {
 						OR = {
 							original_tag = LNS
 							original_tag = TBH
-							original_tag = TEX
 						}
 					}
 					NOT = { has_country_flag = army_wages_disabled }	# Every other tag does not have this flag changed dynamically. Limiting checks is good for CPU @Tran
@@ -1698,7 +2111,6 @@ ideas = {
 					NOT = { is_possible_army_wages_disabled_tag = yes }
 					original_tag = TBH
 					original_tag = LNS
-					original_tag = TEX
 					original_tag = NEW
 					original_tag = VLT
 				}
@@ -1710,7 +2122,6 @@ ideas = {
 						OR = {
 							original_tag = LNS
 							original_tag = TBH
-							original_tag = TEX
 						}
 					}
 					NOT = { has_country_flag = army_wages_disabled }	# Every other tag does not have this flag changed dynamically. Limiting checks is good for CPU @Tran
@@ -1776,7 +2187,7 @@ ideas = {
 			}
 		}
 		mutant_wages_law = {
-			picture = gov_idea_bottle_cap
+			picture = animated_unity_symbol_long_effects
 			allowed = {
 				is_super_mutant_nation_allowed_block = yes
 			}
@@ -1892,6 +2303,7 @@ ideas = {
 			picture = gov_idea_bottle_cap
 			allowed = {
 				original_tag = URA
+				original_tag = NOE
 			}
 			removal_cost = -1
 			cost = 0
@@ -1901,6 +2313,34 @@ ideas = {
 			}
 			ai_will_do = {
 				base = 1
+			}
+			cancel_if_invalid = no
+		}
+		command_economy = {
+			picture = gov_wages_commander
+			allowed = {
+				original_tag = TBH
+			}
+			visible = {
+				has_idea = command_economy
+			}
+			allowed_to_remove = {
+				always = no
+			}
+			removal_cost = -1
+			cost = 0
+			modifier = {
+				caps_income_modifier = -0.95
+				caps_expense_modifier = -0.95
+				caps_node_trade_modifier = -0.5
+				caps_flat_income_modifier = 5.0
+				special_forces_min = 20
+				special_forces_cap = 0.05
+				training_time_factor = 0.25
+				experience_gain_army_unit_factor = 0.1
+			}
+			ai_will_do = {
+				base = 0
 			}
 			cancel_if_invalid = no
 		}

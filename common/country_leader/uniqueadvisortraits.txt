@@ -1,5 +1,5 @@
 leader_traits = {
-    #TTM Advisors
+	#TTM Advisors
 	TTM_on_vacation = {
 		random = no
 		targeted_modifier = {

@@ -314,6 +314,27 @@ technologies = {
 		}
 	}
 
+	hq_elite_ops_unlock_tech = {
+		research_cost = 6.0
+
+		dependencies = {
+			blocked_unit_tech = 1
+		}
+
+		folder = {
+			name = fallout_focus_tree_folder
+			position = { x = @Row_unit y = @Col_11 }
+		}
+
+		enable_subunits = {
+			hq_elite_ops
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
 	burrowing_tech_access_tech = {
 		research_cost = 5.0
 		dependencies = {
@@ -1179,7 +1200,7 @@ technologies = {
 
 		folder = {
 			name = fallout_focus_tree_folder
-			position = { x = @Row_cali y = @Col_13 }
+			position = { x = @Row_cali y = @Col_12 }
 		}
 
 		dependencies = {
@@ -1193,6 +1214,33 @@ technologies = {
 		burrowing_beast_creature = {
 			soft_attack = 0.05
 			defense = 0.05
+		}
+	}
+
+	###############################################
+	#SHI Tech
+	###############################################
+	super_plants = {
+
+		research_cost = 1
+
+		folder = {
+			name = fallout_focus_tree_folder
+			position = { x = @Row_cali y = @Col_13 }
+		}
+
+		dependencies = {
+			blocked_tech = 1
+		}
+
+		allow = {
+			always = no
+		}
+
+		plant_support = {
+			soft_attack = 0.15
+			hard_attack = 0.1
+			max_organisation = 10
 		}
 	}
 
@@ -2524,7 +2572,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	wattz_company_unlock_tech = {
+	red_raptor_firearms_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2546,7 +2594,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	handhtools_unlock_tech = {
+	wattz_company_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2568,7 +2616,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	poseidon_unlock_tech = {
+	handhtools_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2590,7 +2638,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	lockreed_unlock_tech = {
+	poseidon_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2612,7 +2660,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	arcjetsystems_unlock_tech = {
+	lockreed_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2634,7 +2682,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	westtek_unlock_tech = {
+	arcjetsystems_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2656,7 +2704,7 @@ technologies = {
 		custom_modifier_tooltip = scav_unlock_business_tt
 	}
 
-	robco_unlock_tech = {
+	westtek_unlock_tech = {
 		research_cost = 1.0
 
 		dependencies = {
@@ -2670,6 +2718,28 @@ technologies = {
 		folder = {
 			name = fallout_focus_tree_folder
 			position = { x = @Row_unlock2 y = @Col_9 }
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+		custom_modifier_tooltip = scav_unlock_business_tt
+	}
+
+	robco_unlock_tech = {
+		research_cost = 1.0
+
+		dependencies = {
+			blocked_tech = 1
+		}
+
+		allow = {
+			always = no
+		}
+
+		folder = {
+			name = fallout_focus_tree_folder
+			position = { x = @Row_unlock2 y = @Col_10 }
 		}
 
 		ai_will_do = {

@@ -128,6 +128,12 @@ shared_focus = {
 		}
 		custom_effect_tooltip = gentribal_pathfinders_tt
 		hidden_effect = { set_technology = { pathfinders = 1 } }
+		add_tech_bonus = {
+			name = tech_bonus_tree_tt
+			bonus = 0.5
+			uses = 1
+			category = infantry_tech_category
+		}
 		if = {
 			limit = { has_global_flag = debug_logs }
 			log = "[GetDateText]: [Root.GetName] gentribal_pathfinders exited"
@@ -196,6 +202,12 @@ shared_focus = {
 		}
 		custom_effect_tooltip = gentribal_martialarts_tt
 		hidden_effect = { set_technology = { clanfightingstyles = 1 } }
+		add_tech_bonus = {
+			name = tech_bonus_tree_tt
+			bonus = 0.5
+			uses = 1
+			category = cat_land_doctrine
+		}
 		if = {
 			limit = { has_global_flag = debug_logs }
 			log = "[GetDateText]: [Root.GetName] gentribal_martialarts exited"
@@ -434,6 +446,7 @@ shared_focus = {
 		}
 		else = {
 			add_tech_bonus = {
+				name = tech_bonus_tree_tt
 				uses = 1
 				bonus = 0.25
 				category = infantry_tech_category
@@ -459,6 +472,7 @@ shared_focus = {
 		}
 		else = {
 			add_tech_bonus = {
+				name = tech_bonus_tree_tt
 				uses = 1
 				bonus = 0.25
 				category = infantry_tech_category
@@ -890,7 +904,7 @@ shared_focus = {
 			}
 			add_resource = {
 				type = water
-				amount = 1
+				amount = 3
 			}
 		}
 		random_owned_controlled_state = {
@@ -905,7 +919,7 @@ shared_focus = {
 			}
 			add_resource = {
 				type = metal
-				amount = 1
+				amount = 3
 			}
 		}
 		if = {
@@ -1052,6 +1066,7 @@ shared_focus = {
 		if = {
 			limit = {
 				has_tech = flamer_demolitions_weaponry_tech_2
+				NOT = { has_tech = flamer_demolitions_weaponry_tech_3 }
 			}
 			set_technology = {
 				flamer_demolitions_weaponry_tech_3 = 1
@@ -1060,9 +1075,24 @@ shared_focus = {
 		if = {
 			limit = {
 				has_tech = explosive_demolitions_weaponry_tech_2
+				NOT = { has_tech = explosive_demolitions_weaponry_tech_3 }
 			}
 			set_technology = {
 				explosive_demolitions_weaponry_tech_3 = 1
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					has_tech = flamer_demolitions_weaponry_tech_3
+					has_tech = explosive_demolitions_weaponry_tech_3
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				uses = 1
+				bonus = 0.75
+				category = support_tech_category
 			}
 		}
 		if = {

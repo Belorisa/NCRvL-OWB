@@ -1620,6 +1620,11 @@ technologies = {
 			position = { x = @Row_9 y = @Col_10 }
 		}
 
+		path = {
+			leads_to_tech = extraction_industry_tech_6
+			research_cost_coeff = 0.8
+		}
+
 		dependencies = {
 			construction_industry_tech_5 = 1
 			habitation_tech_level_scientific = 1
@@ -1637,6 +1642,65 @@ technologies = {
 			modifier = {
 				factor = 0
 				date < "2282.1.1"
+			}
+			modifier = {
+				factor = 5.0
+				OR = {
+					composites > 4
+					metal > 4
+					water > 4
+					energy > 4
+					circuitry > 4
+					advanced > 4
+				}
+			}
+
+			modifier = {
+				factor = 1.5
+				OR = {
+					composites > 8
+					metal > 8
+					water > 8
+					energy > 8
+					circuitry > 8
+					advanced > 8
+				}
+			}
+		}
+	}
+
+	extraction_industry_tech_6 = {
+		local_resources_factor = 0.12
+		production_speed_metal_generator_factor = 0.05
+		production_speed_water_generator_factor = 0.05
+		production_speed_electricity_generator_factor = 0.05
+		production_speed_circuitry_generator_factor = 0.05
+
+		research_cost = 2.5
+		start_year = 2284
+
+		folder = {
+			name = fallout_industry_folder
+			position = { x = @Row_9 y = @Col_12 }
+		}
+
+		dependencies = {
+			construction_industry_tech_6 = 1
+			habitation_tech_level_scientific = 1
+		}
+
+		categories = {
+			industry
+			extraction_category
+			resource_and_agriculture_category
+			scientific_tech_category
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				date < "2284.1.1"
 			}
 			modifier = {
 				factor = 5.0
@@ -1940,6 +2004,10 @@ technologies = {
 
 		path = {
 			leads_to_tech = habitation_industry_tech_6
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = extraction_industry_tech_6
 			research_cost_coeff = 1
 		}
 
@@ -3064,7 +3132,6 @@ technologies = {
 		dependencies = {
 			exploitation_tech_level_scientific = 1
 		}
-
 		research_cost = 1.4
 		start_year = 2281
 		folder = {
