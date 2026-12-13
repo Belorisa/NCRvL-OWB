@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		attis_industry_texas_to_ces = {
-			picture = kha_idea_legion_trade
+			picture = KHA_idea_legion_trade
 			removal_cost = -1
 			allowed_civil_war = {
 				always = yes

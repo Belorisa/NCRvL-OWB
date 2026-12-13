@@ -1283,7 +1283,7 @@ focus_tree = {
 			focus = wht_lords_tar
 		}
 		mutually_exclusive = {
-			focus = wht_wives_tar
+			focus = wht_wisdom_tar
 		}
 		available = {
 			#owns_state = 138
@@ -1325,7 +1325,7 @@ focus_tree = {
 			focus = wht_enslave_tar
 		}
 		mutually_exclusive = {
-			focus = wht_wives_tar
+			focus = wht_wisdom_tar
 		}
 		relative_position_id = wht_tar_walking
 		completion_reward = {
@@ -1343,7 +1343,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = wht_wives_tar
+		id = wht_wisdom_tar # NCRvL: was wht_wives_tar, renamed to OWB's id for its name/description
 		icon = GFX_goal_BRK_wife_strength
 		cost = 40
 		x = 0
@@ -1410,12 +1410,12 @@ focus_tree = {
 		prerequisite = {
 			focus = wht_lords_tar
 			focus = wht_enslave_tar
-			focus = wht_wives_tar
+			focus = wht_wisdom_tar
 		}
 		available = {
 			owns_state = 138
 		}
-		relative_position_id = wht_wives_tar
+		relative_position_id = wht_wisdom_tar
 		completion_reward = {
 			138 = {
 				add_core_of = WHT
@@ -1459,7 +1459,7 @@ focus_tree = {
 		prerequisite = {
 			focus = wht_lords_tar
 			focus = wht_enslave_tar
-			focus = wht_wives_tar
+			focus = wht_wisdom_tar
 		}
 		will_lead_to_war_with = NOE
 		relative_position_id = wht_break_clock

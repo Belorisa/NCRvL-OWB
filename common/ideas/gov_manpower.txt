@@ -3562,7 +3562,7 @@ ideas = {
 		}
 		#Commie
 		recruitment_communist_stealth_law = {
-			picture = recruitment_chinese_stealth_armour
+			picture = chinese_stealth_armour # NCRvL: was recruitment_chinese_stealth_armour (no such icon)
 			cost = 150
 			removal_cost = -1
 			level = 1

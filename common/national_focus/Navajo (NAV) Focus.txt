@@ -620,6 +620,7 @@ focus_tree = {
 
 	focus = {
 		id = NAV_happiness_servitude
+		text = NAV_happiness_servitude_focus # NCRvL: OWB renamed this focus; use its text
 		icon = GFX_goal_CES_friends_legion
 		cost = 45
 		x = 1

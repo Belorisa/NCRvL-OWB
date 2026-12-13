@@ -291,7 +291,7 @@ ideas = {
 		}
 		## Collapse Ideas
 		ncr_idea_constitutional_uncertainty = {
-			picture = moj_idea_settlements_raided_ncr
+			picture = MOJ_idea_settlements_raided_ncr
 			modifier = {
 				stability_weekly = -0.03
 				political_power_factor = -0.333
@@ -923,7 +923,7 @@ ideas = {
 		}
 		ncr_garrison_rangers = {
 
-			picture = hea_idea_conscription
+			picture = HEA_idea_conscription
 
 			allowed = {
 				always = no
@@ -941,7 +941,7 @@ ideas = {
 		}
 		ncr_wartime_administration = {
 
-			picture = hea_idea_conscription
+			picture = HEA_idea_conscription
 
 			allowed = {
 			}
@@ -967,7 +967,7 @@ ideas = {
 		}
 		ncr_remove_checks_and_balances = {
 
-			picture = hea_idea_conscription
+			picture = HEA_idea_conscription
 
 			allowed = {
 			}

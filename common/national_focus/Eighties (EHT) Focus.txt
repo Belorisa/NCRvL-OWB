@@ -2344,6 +2344,7 @@ focus_tree = {
 	}
 	focus = {
 		id = EHT_Mormon_conquest
+		text = EHT_Mormon_Conquest # NCRvL: loc key is spelled with a capital C
 		icon = GFX_goal_WHT_generic_flag
 		cost  = 30
 		available = {	
@@ -2362,12 +2363,18 @@ focus_tree = {
 			CLK = {
 				ROOT = {
 					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
 			TAR = {
 				ROOT = {
 					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
 			NCN = {
 				ROOT = {
 					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
 			ANO = {
 				ROOT = {
 					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
@@ -2375,3 +2382,4 @@ focus_tree = {
 			}
 		}
 	}
+}  # NCRvL: closing focus_tree (was missing)

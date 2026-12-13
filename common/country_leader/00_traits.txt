@@ -408,31 +408,6 @@ leader_traits = {
 		}
 	}
 
-	papa_khan = {
-		random = no
-		sprite = 5
-		justify_war_goal_time = -0.3
-		army_attack_factor = 0.1
-		attrition = -0.02
-		ruler_drift = 0.10
-		non_core_manpower = -0.01
-		ai_will_do = {
-			factor = 3
-		}
-	}
-
-	regis_trait = {
-		random = no
-		sprite = 5
-		justify_war_goal_time = -0.1
-		army_defence_factor = 0.05
-		max_planning = 0.05
-		elites_drift = 0.10
-		ai_will_do = {
-			factor = 3
-		}
-	}
-
 	majorie_trait = {
 		random = no
 		sprite = 5
@@ -1405,17 +1380,6 @@ leader_traits = {
 
 		ai_will_do = {
 			factor = 2
-		}
-	}
-
-	captain_of_industry = {
-		sprite = 10
-		random = yes
-		production_speed_industrial_complex_factor = 0.1
-		production_speed_infrastructure_factor = 0.1
-
-		ai_will_do = {
-			factor = 1
 		}
 	}
 
@@ -3852,11 +3816,6 @@ leader_traits = {
 		experience_loss_factor = -0.1
 		experience_gain_army_factor = 0.1
 	}
-	beloved_duchess = {
-		random = no
-		stability_factor = 0.20
-	}
-
 	pilot_awesome = {
 		random = no
 		equipment_bonus = {
