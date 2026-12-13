@@ -7596,7 +7596,7 @@ focus = {
 				limit = {
 					has_global_flag = MLP_harmony_and_unity_enabled_global_flag
 				}
-				MLP = { has_completed_focus = mlp_recruit_human_generals }
+				always = no # NCRvL: was MLP = { has_completed_focus = mlp_recruit_human_generals } (focus no longer exists in OWB)
 			}
 			else = {
 				hidden_trigger = { always = no }

@@ -838,16 +838,6 @@ on_actions = {
 				update_ncn_decadence = yes
 				country_event = { id = nf_ncn.42 days = 204 }
 			}
-			# TEU Setup
-			every_country = {
-				limit = {
-					has_dynamic_modifier = {
-						modifier = texan_economic_union
-					}
-				}
-				set_variable = { tep_positive = 0.02 }
-				set_variable = { tep_negative = -0.02 }
-			}
 			#MOJ/MOT Fiddling
 			MOJ = {
 				set_variable = { global.op_sun_countdown = 460 }

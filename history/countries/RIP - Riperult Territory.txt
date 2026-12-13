@@ -1,4 +1,4 @@
-﻿capital = 462
+﻿capital = 219 # NCRvL: was 462, which this submod gives to SLN
 oob = "RIP_2275"
 
 set_technology = {

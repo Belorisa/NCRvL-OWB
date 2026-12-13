@@ -1752,6 +1752,7 @@ focus_tree = {
 
 	focus = {
 		id = mot_we_can_refuse
+		mutually_exclusive = { focus = mot_an_offer } # NCRvL: OWB link restored
 		x = 1
 		y = 1
 		relative_position_id = mot_appoint_ambassador_crocker
@@ -1932,6 +1933,7 @@ focus_tree = {
 
 	focus = {
 		id = mot_on_our_own
+		mutually_exclusive = { focus = mot_merits_of_diplomacy } # NCRvL: OWB link restored
 		x = 1
 		y = 2
 		relative_position_id = mot_hoover_fob
@@ -2388,6 +2390,7 @@ focus_tree = {
 
 	focus = {
 		id = mot_operation_rollup
+		mutually_exclusive = { focus = mot_live_and_let_live } # NCRvL: OWB link restored
 		x = 1
 		y = 1
 		relative_position_id = mot_camp_maccaren_primacy

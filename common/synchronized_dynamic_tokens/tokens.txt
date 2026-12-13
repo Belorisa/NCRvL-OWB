@@ -287,3 +287,4 @@ war_support_non_core_defence_factor
 motorized_anti_tank
 anti_tank_infantry
 power_armour_anti_tank_infantry
+ton_farm_output_factor # NCRvL: from OWB

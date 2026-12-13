@@ -1,0 +1,178 @@
+# NCRvL: OWB's file; checks on a focus our tree removed replaced by always = no
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+
+#Build crummy robots until 2279
+default_unit_production = {
+
+	allowed = {
+		original_tag = ROB
+	}
+	enable = {
+		date < 2279.1.1
+	}
+	abort = {
+		date > 2279.1.1
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = unique_mainline
+		value = 500
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = unique_special_forces
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = artillery
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = motorized
+		value = -500
+	}
+
+	ai_strategy = {
+		type = build_army
+		id = mechanized
+		value = -500
+	}
+
+	ai_strategy = {
+		type = build_army
+		id = special_mutants
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = marines
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = mountaineers
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = robot
+		value = -500
+	}
+	ai_strategy = {
+		type = build_army
+		id = suppression
+		value = -500
+	}
+
+	ai_strategy = {
+		type = build_army
+		id = armor
+		value = -500
+	}
+
+	ai_strategy = {
+		type = build_army
+		id = infantry
+		value = -500
+	}
+}
+
+ROB_we_want_to_build_scrap_bots_yay = {
+	allowed = {
+		tag = ROB
+	}
+	enable = {
+		date < 2279.1.1
+	}
+	abort = {
+		date > 2279.1.1
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_scrap_equipment
+		value = 999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_two_legs_equipment_1
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_two_legs_equipment_2
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_two_legs_equipment_3
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_two_legs_equipment_4
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_thruster_equipment_1
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_thruster_equipment_2
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_thruster_equipment_3
+		value = -999
+	}
+
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = support_robot_thruster_equipment_4
+		value = -999
+	}
+}
+
+ROB_dont_die_to_MXC = {
+	allowed = {
+		original_tag = ROB
+	}
+	enable = { ##The ally path has broken the prepare_for_war flags in the focus tree. We recreate it in essence through this strategy, which we also apply to MXC in their file.
+		AND = {
+			MXC = {
+				has_country_flag = maxson_bos_robot_city_question_begun ##Because completed is too late
+				NOT = {
+					always = no # NCRvL: was has_completed_focus = maxson_bos_robot_ally_a (focus not in our tree; same result)
+				}
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = prepare_for_war
+		id = MXC
+		value = 100
+	}
+}

@@ -2,7 +2,7 @@ state = {
 	id = 187
 	name = "STATE_187"
 	manpower = 3500
-	state_category = rural
+	state_category = shanty # NCRvL: was rural
 
 	history = {
 		owner = SKY

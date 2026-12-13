@@ -1,0 +1,120 @@
+# NCRvL: OWB's file; checks on a focus our tree removed replaced by always = no
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+
+MXC_hates_HAN = {
+	allowed = {
+		original_tag = MXC
+	}
+	enable = {
+		NOT = { is_ally_with = HAN }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = antagonize
+		id = HAN
+		value = 100
+	}
+}
+
+MXC_lategame_conquering = {
+	allowed = {
+		original_tag = MXC
+	}
+	enable = {
+		has_completed_focus = maxson_bos_expedition_colorado1
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = conquer
+		id = SLE
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = FOR
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = CLJ
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = INR
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = ORO
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = SUN
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = TOB
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = TTM
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = BLC
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = PNT
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = BCR
+		value = 200
+	}
+	ai_strategy = {
+		type = conquer
+		id = YMP
+		value = 200
+	}
+}
+
+MXC_dont_die_to_ROB = {
+	allowed = {
+		original_tag = MXC
+	}
+	enable = { ##The ally path has broken the prepare_for_war flags in the focus tree. We recreate it in essence through this strategy, which we also apply to ROB in their file.
+		AND = {
+			MXC = {
+				has_country_flag = maxson_bos_robot_city_question_begun ##Because completed is too late
+				NOT = {
+					always = no # NCRvL: was has_completed_focus = maxson_bos_robot_ally_a (focus not in our tree; same result)
+				}
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = prepare_for_war
+		id = ROB
+		value = 100
+	}
+}

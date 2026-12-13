@@ -266,7 +266,7 @@ country_event = {
 	is_triggered_only = yes
 	picture = GFX_event_ranger_unification_treaty_monument
 
-
+	option = { name = nf_COW.14.a } # NCRvL: original option disabled; an event needs at least one
 	# option = {
 	# 	name = nf_COW.14.a
 	# 	if = {

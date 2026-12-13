@@ -2,7 +2,7 @@ state = {
 	id = 936
 	name = "STATE_936"
 	manpower = 23500
-	state_category = large_city
+	state_category = metropolis # NCRvL: was large_city
 
 	resources = {
 		metal = 12

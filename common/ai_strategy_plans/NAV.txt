@@ -1,0 +1,74 @@
+# NCRvL: OWB's plan minus 4 focuses our Navajo rework removed
+NAV_loyal = {
+	name = "The Faithful Amici of the Navajo"
+	desc = "The Navajo will prioritize focuses that grant aid to the Legion."
+
+	enable = {
+		original_tag = NAV
+		has_country_flag = NAV_ai_behavior_loyal
+	}
+
+	abort = {
+	}
+
+	ai_national_focuses = {
+		NAV_history_of_the_people
+		NAV_before_the_great_war
+		NAV_caesar_legion
+		NAV_military_start
+		NAV_lessons_from_caesar
+		NAV_silversmiths
+		NAV_warrior_traditions
+		NAV_skinwalkers
+		NAV_uranium_mines
+		NAV_brahmin_herds
+		NAV_reservation_system
+		NAV_true_friend
+	}
+
+	focus_factors = {
+		NAV_bust_the_armour_open = 0
+		NAV_weaving = 0
+		NAV_women_warriors = 0
+	}
+}
+NAV_Independence = {
+	name = "The Unloyal Amici of the Navajo"
+	desc = "The Navajo will rebel against the Leigon."
+
+	enable = {
+		original_tag = NAV
+		has_country_flag = NAV_ai_behavior_independence
+	}
+	abort = {
+	}
+
+	ai_national_focuses = {
+		NAV_history_of_the_people
+		NAV_before_the_great_war
+		NAV_caesar_legion
+		NAV_navajo_economy_start
+		NAV_windmills
+		NAV_hogans
+		NAV_brahmin_herds
+		NAV_weaving
+		NAV_women_warriors
+		NAV_rainbow_arrows
+		NAV_fight_some_more_forever
+		NAV_sign_language
+		NAV_hopi_coal_mines
+		NAV_mormon_missionaries
+		NAV_brahmin_herds
+		NAV_reservation_system
+		NAV_bust_the_armour_open
+	}
+
+	focus_factors = {
+		NAV_true_friend = 0
+		NAV_warrior_traditions = 0
+		NAV_skinwalkers = 0
+	}
+}
+
+
+# vim: set ft=pdx ts=2 sw=2 tw=79 :

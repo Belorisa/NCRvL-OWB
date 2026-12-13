@@ -1,0 +1,209 @@
+# NCRvL: OWB's file; checks on a focus our tree removed replaced by always = no
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+
+# befriend
+# conquer
+# antagonize
+# build_ship
+# build_army
+# unit_ratio
+# build_building
+# research_tech
+# garrison
+# protect
+# influence
+
+default_unit_production = {
+
+	allowed = {
+		original_tag = EHT
+	}
+	enable = {
+		NOT = { always = no } # NCRvL: was has_completed_focus = EHT_second_nevada_road_war (focus not in our tree; same result)
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = role_ratio
+		id = unique_mainline
+		value = 500
+	}
+	#ai_strategy = {
+	#	type = role_ratio
+	#	id = unique_special_forces
+	#	value = 80
+	#}
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -250
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = -250
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = motorized
+		value = -250
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = -250
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = -250
+	}
+}
+
+default_unit_thn = {
+
+	allowed = {
+		original_tag = EHT
+	}
+	enable = {
+		always = no # NCRvL: was has_completed_focus = EHT_second_nevada_road_war (focus not in our tree; same result)
+	}
+	abort = { always = no }
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = 50
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = motorized
+		value = 50
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 20
+	}
+	ai_strategy = {
+		type = force_build_armies
+		value = 100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = -250
+	}
+}
+
+EHT_area_priority = {
+	allowed = {
+		original_tag = EHT
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+	ai_strategy = {
+		type = area_priority
+		id = nevada
+		value = 120
+	}
+	ai_strategy = {
+		type = area_priority
+		id = utah
+		value = 120
+	}
+	ai_strategy = {
+		type = area_priority
+		id = north_california
+		value = 100
+	}
+	ai_strategy = {
+		type = area_priority
+		id = new_vegas
+		value = 80
+	}
+	ai_strategy = {
+		type = area_priority
+		id = south_california
+		value = 60
+	}
+	ai_strategy = {
+		type = area_priority
+		id = idaho
+		value = 40
+	}
+	ai_strategy = {
+		type = area_priority
+		id = oregon
+		value = 30
+	}
+	ai_strategy = {
+		type = area_priority
+		id = colorado_newmexico
+		value = 20
+	}
+	ai_strategy = {
+		type = area_priority
+		id = arizona_sonora
+		value = 15
+	}
+	ai_strategy = {
+		type = area_priority
+		id = washington_british_columbia
+		value = 10
+	}
+	ai_strategy = {
+		type = area_priority
+		id = north_mexico
+		value = 10
+	}
+	ai_strategy = {
+		type = area_priority
+		id = south_mexico
+		value = 5
+	}
+	ai_strategy = {
+		type = area_priority
+		id = texas
+		value = 5
+	}
+	ai_strategy = {
+		type = area_priority
+		id = out_of_bounds
+		value = 1
+	}
+}
+
+EHT_deploy_after_split = {
+	allowed = {
+		original_tag = EHT
+	}
+	enable = {
+		has_country_flag = EHT_force_deploy_ai_flag
+	}
+
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = force_build_armies
+		value = 30
+	}
+}
+# vim: set ft=pdx ts=2 sw=2 tw=79 :

@@ -24,41 +24,6 @@
 #####################
 # REGIONAL UNIFIERS #
 #####################
-NCR_players = {
-	name = "RULE_NCR_PLAYERS"
-	group = "RULE_GROUP_UNIFIERS"
-	default = {
-		name = "NONE"
-		text = "RULE_UNIFIERS_NCR_DEFAULT"
-		desc = "RULE_UNIFIERS_NCR_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "FIVE"
-		text = "RULE_UNIFIERS_NCR_FIVE_PLAYER"
-		desc = "RULE_UNIFIERS_NCR_FIVE_PLAYER_DESC"
-		allow_achievements = yes
-	}
-}
-
-legion_players = {
-	name = "RULE_LEGION_PLAYERS"
-	group = "RULE_GROUP_UNIFIERS"
-	default = {
-		name = "None"
-		text = "RULE_UNIFIERS_LEGION_DEFAULT"
-		desc = "RULE_UNIFIERS_LEGION_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "FIVE"
-		text = "RULE_UNIFIERS_LEGION_FIVE_PLAYER"
-		desc = "RULE_UNIFIERS_LEGION_FIVE_PLAYER_DESC"
-		allow_achievements = yes
-	}
-}
-
-
 
 canada_unifier = {
 	name = "RULE_CANADA_UNIFIER"
@@ -795,6 +760,30 @@ montana_unifier = {
 # AI BEHAVIOR #
 ###############
 
+# Arborg Junta
+ARB_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_ARB"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_ARB_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_ARB_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LOYAL"
+		text = "RULE_AI_BEHAVIOR_ARB_LOYAL"
+		desc = "RULE_AI_BEHAVIOR_ARB_LOYAL_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "REBEL"
+		text = "RULE_AI_BEHAVIOR_ARB_REBEL"
+		desc = "RULE_AI_BEHAVIOR_ARB_REBEL_DESC"
+		allow_achievements = yes
+	}
+}
+
 # Arroyo
 ARR_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_ARR"
@@ -821,6 +810,96 @@ ARR_ai_behavior = {
 		name = "BAD"
 		text = "RULE_AI_BEHAVIOR_ARR_BAD"
 		desc = "RULE_AI_BEHAVIOR_ARR_BAD_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Baggers
+BAG_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_BAG"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_BAG_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_BAG_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ACADEMICS"
+		text = "RULE_AI_BEHAVIOR_BAG_ACADEMICS"
+		desc = "RULE_AI_BEHAVIOR_BAG_ACADEMICS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PEOPLE"
+		text = "RULE_AI_BEHAVIOR_BAG_PEOPLE"
+		desc = "RULE_AI_BEHAVIOR_BAG_PEOPLE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ARMY"
+		text = "RULE_AI_BEHAVIOR_BAG_ARMY"
+		desc = "RULE_AI_BEHAVIOR_BAG_ARMY_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Baron's Eyrie
+WYR_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_WYR"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_WYR_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_WYR_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "AUGUSTUS"
+		text = "RULE_AI_BEHAVIOR_WYR_AUGUSTUS"
+		desc = "RULE_AI_BEHAVIOR_WYR_AUGUSTUS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ANNETTE"
+		text = "RULE_AI_BEHAVIOR_WYR_ANNETTE"
+		desc = "RULE_AI_BEHAVIOR_WYR_ANNETTE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Black Canyon
+BLC_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_BLC"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_BLC_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_BLC_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BLACKROCK"
+		text = "RULE_AI_BEHAVIOR_BLC_BLACKROCK"
+		desc = "RULE_AI_BEHAVIOR_BLC_BLACKROCK_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NCR"
+		text = "RULE_AI_BEHAVIOR_BLC_NCR"
+		desc = "RULE_AI_BEHAVIOR_BLC_NCR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "OGDEN"
+		text = "RULE_AI_BEHAVIOR_BLC_OGDEN"
+		desc = "RULE_AI_BEHAVIOR_BLC_OGDEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "MIDNIGHT"
+		text = "RULE_AI_BEHAVIOR_BLC_MIDNIGHT"
+		desc = "RULE_AI_BEHAVIOR_BLC_MIDNIGHT_DESC"
 		allow_achievements = yes
 	}
 }
@@ -951,6 +1030,54 @@ Cartel_ai_behavior = {
 	}
 }
 
+# The Cause
+TCA_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_TCA"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_TCA_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_TCA_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "DAN"
+		text = "RULE_AI_BEHAVIOR_TCA_DAN"
+		desc = "RULE_AI_BEHAVIOR_TCA_DAN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ABEL"
+		text = "RULE_AI_BEHAVIOR_TCA_ABEL"
+		desc = "RULE_AI_BEHAVIOR_TCA_ABEL_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BETTY"
+		text = "RULE_AI_BEHAVIOR_TCA_BETTY"
+		desc = "RULE_AI_BEHAVIOR_TCA_BETTY_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Operation Snowstorm
+TCA_Snowstorm = {
+	name = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LATE_WAR"
+		text = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_LATE_WAR"
+		desc = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_LATE_WAR_DESC"
+		allow_achievements = yes
+	}
+}
+
 # Chained Choir
 CHC_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_CHC"
@@ -1001,6 +1128,30 @@ ITZ_ai_behavior = {
 		name = "KALOMTE"
 		text = "RULE_AI_BEHAVIOR_ITZ_KALOMTE"
 		desc = "RULE_AI_BEHAVIOR_ITZ_KALOMTE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Ciphers
+CIP_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_CIP"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_CIP_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_CIP_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PEOPLE"
+		text = "RULE_AI_BEHAVIOR_CIP_PEOPLE"
+		desc = "RULE_AI_BEHAVIOR_CIP_PEOPLE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RULER"
+		text = "RULE_AI_BEHAVIOR_CIP_RULER"
+		desc = "RULE_AI_BEHAVIOR_CIP_RULER_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1103,6 +1254,36 @@ EAG_ai_behavior = {
 		name = "AIR_MARSHALL"
 		text = "RULE_AI_BEHAVIOR_EAG_AIR_MARSHALL"
 		desc = "RULE_AI_BEHAVIOR_EAG_AIR_MARSHALL_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Eden
+EDN_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_EDN"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_EDN_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_EDN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RIO"
+		text = "RULE_AI_BEHAVIOR_EDN_RIO"
+		desc = "RULE_AI_BEHAVIOR_EDN_RIO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "EDEN"
+		text = "RULE_AI_BEHAVIOR_EDN_EDEN"
+		desc = "RULE_AI_BEHAVIOR_EDN_EDEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TEXAS"
+		text = "RULE_AI_BEHAVIOR_EDN_TEXAS"
+		desc = "RULE_AI_BEHAVIOR_EDN_TEXAS_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1263,6 +1444,60 @@ GDH_ai_behavior = {
 	}
 }
 
+# Gente Del Sol Election
+GDH_ELECTION_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_GDH_ELECTION"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_GDH_ELECTION_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_GDH_ELECTION_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RULER"
+		text = "RULE_AI_BEHAVIOR_GDH_ELECTION_RULER"
+		desc = "RULE_AI_BEHAVIOR_GDH_ELECTION_RULER_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PEOPLE"
+		text = "RULE_AI_BEHAVIOR_GDH_ELECTION_PEOPLE"
+		desc = "RULE_AI_BEHAVIOR_GDH_ELECTION_PEOPLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Glowbugs
+GLW_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_GLW"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_GLW_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_GLW_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PATCHES"
+		text = "RULE_AI_BEHAVIOR_GLW_PATCHES"
+		desc = "RULE_AI_BEHAVIOR_GLW_PATCHES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "STITCHES"
+		text = "RULE_AI_BEHAVIOR_GLW_STITCHES"
+		desc = "RULE_AI_BEHAVIOR_GLW_STITCHES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BOTH"
+		text = "RULE_AI_BEHAVIOR_GLW_BOTH"
+		desc = "RULE_AI_BEHAVIOR_GLW_BOTH_DESC"
+		allow_achievements = yes
+	}
+}
+
 # Heaven's Guard (Heaven's Gate)
 HEA_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_HEA"
@@ -1289,6 +1524,60 @@ HEA_ai_behavior = {
 		name = "GIDEON"
 		text = "RULE_AI_BEHAVIOR_HEA_GIDEON"
 		desc = "RULE_AI_BEHAVIOR_HEA_GIDEON_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Highland Watch
+SIE_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_SIE"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_SIE_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_SIE_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "COALITION"
+		text = "RULE_AI_BEHAVIOR_SIE_COALITION"
+		desc = "RULE_AI_BEHAVIOR_SIE_COALITION_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "COWBOYS"
+		text = "RULE_AI_BEHAVIOR_SIE_COWBOYS"
+		desc = "RULE_AI_BEHAVIOR_SIE_COWBOYS_DESC"
+		allow_achievements = yes
+	}
+}
+
+# The Iron Alliance
+IRN_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_IRN"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_IRN_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_IRN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LEGION"
+		text = "RULE_AI_BEHAVIOR_IRN_LEGION"
+		desc = "RULE_AI_BEHAVIOR_IRN_LEGION_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BLACKROCK"
+		text = "RULE_AI_BEHAVIOR_IRN_BLACKROCK"
+		desc = "RULE_AI_BEHAVIOR_IRN_BLACKROCK_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "REAVERS"
+		text = "RULE_AI_BEHAVIOR_IRN_REAVERS"
+		desc = "RULE_AI_BEHAVIOR_IRN_REAVERS_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1377,6 +1666,54 @@ LOI_ai_behavior = {
 	}
 }
 
+# Lost Hills
+BOS_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_BOS"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_BOS_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_BOS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RANGERS"
+		text = "RULE_AI_BEHAVIOR_BOS_RANGERS"
+		desc = "RULE_AI_BEHAVIOR_BOS_RANGERS_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Luminous Ones
+LUM_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_LUM"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_LUM_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_LUM_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PATIENCE"
+		text = "RULE_AI_BEHAVIOR_LUM_PATIENCE"
+		desc = "RULE_AI_BEHAVIOR_LUM_PATIENCE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "FAITH"
+		text = "RULE_AI_BEHAVIOR_LUM_FAITH"
+		desc = "RULE_AI_BEHAVIOR_LUM_FAITH_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WRATH"
+		text = "RULE_AI_BEHAVIOR_LUM_WRATH"
+		desc = "RULE_AI_BEHAVIOR_LUM_WRATH_DESC"
+		allow_achievements = yes
+	}
+}
+
 # MacArthur
 MCA_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_MCA"
@@ -1403,6 +1740,30 @@ MCA_ai_behavior = {
 		name = "ENCLAVE"
 		text = "RULE_AI_BEHAVIOR_MCA_ENCLAVE"
 		desc = "RULE_AI_BEHAVIOR_MCA_ENCLAVE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Maxson Expedition
+MXC_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_MXC"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_MXC_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_MXC_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "FRIEND"
+		text = "RULE_AI_BEHAVIOR_MXC_FRIEND"
+		desc = "RULE_AI_BEHAVIOR_MXC_FRIEND_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "FOE"
+		text = "RULE_AI_BEHAVIOR_MXC_FOE"
+		desc = "RULE_AI_BEHAVIOR_MXC_FOE_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1437,6 +1798,29 @@ MTC_ai_behavior = {
 	}
 }
 
+MDM_second_ai_behavior = {
+	name = "RULE_SECOND_AI_BEHAVIOR_MDM"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_SECOND_AI_BEHAVIOR_MDM_DEFAULT"
+		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "MISCOUNTS"
+		text = "RULE_SECOND_AI_BEHAVIOR_MDM_MISCOUNTS"
+		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_MISCOUNTS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SHAREHOLDERS"
+		text = "RULE_SECOND_AI_BEHAVIOR_MDM_SHAREHOLDERS"
+		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_SHAREHOLDERS_DESC"
+		allow_achievements = yes
+	}
+}
+
 # MiddleMark
 MDM_first_ai_behavior = {
 	name = "RULE_FIRST_AI_BEHAVIOR_MDM"
@@ -1457,29 +1841,6 @@ MDM_first_ai_behavior = {
 		name = "TRIBAL"
 		text = "RULE_FIRST_AI_BEHAVIOR_MDM_TRIBAL"
 		desc = "RULE_FIRST_AI_BEHAVIOR_MDM_TRIBAL_DESC"
-		allow_achievements = yes
-	}
-}
-
-MDM_second_ai_behavior = {
-	name = "RULE_SECOND_AI_BEHAVIOR_MDM"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_SECOND_AI_BEHAVIOR_MDM_DEFAULT"
-		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "MISCOUNTS"
-		text = "RULE_SECOND_AI_BEHAVIOR_MDM_MISCOUNTS"
-		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_MISCOUNTS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "SHAREHOLDERS"
-		text = "RULE_SECOND_AI_BEHAVIOR_MDM_SHAREHOLDERS"
-		desc = "RULE_SECOND_AI_BEHAVIOR_MDM_SHAREHOLDERS_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1592,36 +1953,6 @@ NAV_ai_behavior = {
 	}
 }
 
-# New Canaan
-NCN_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_NCN"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_NCN_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_NCN_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "JEREMIAH"
-		text = "RULE_AI_BEHAVIOR_NCN_JEREMIAH"
-		desc = "RULE_AI_BEHAVIOR_NCN_JEREMIAH_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "DANIEL"
-		text = "RULE_AI_BEHAVIOR_NCN_DANIEL"
-		desc = "RULE_AI_BEHAVIOR_NCN_DANIEL_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "JOSHUA"
-		text = "RULE_AI_BEHAVIOR_NCN_JOSHUA"
-		desc = "RULE_AI_BEHAVIOR_NCN_JOSHUA_DESC"
-		allow_achievements = yes
-	}
-}
-
 # New California Republic
 NCR_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_NCR"
@@ -1658,6 +1989,36 @@ NCR_ai_behavior = {
 	}
 }
 
+# New Canaan
+NCN_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_NCN"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_NCN_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_NCN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "JEREMIAH"
+		text = "RULE_AI_BEHAVIOR_NCN_JEREMIAH"
+		desc = "RULE_AI_BEHAVIOR_NCN_JEREMIAH_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "DANIEL"
+		text = "RULE_AI_BEHAVIOR_NCN_DANIEL"
+		desc = "RULE_AI_BEHAVIOR_NCN_DANIEL_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "JOSHUA"
+		text = "RULE_AI_BEHAVIOR_NCN_JOSHUA"
+		desc = "RULE_AI_BEHAVIOR_NCN_JOSHUA_DESC"
+		allow_achievements = yes
+	}
+}
+
 # New Reno
 NEW_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_NEW"
@@ -1690,144 +2051,6 @@ NEW_ai_behavior = {
 		name = "THRADD"
 		text = "RULE_AI_BEHAVIOR_NEW_THRADD"
 		desc = "RULE_AI_BEHAVIOR_NEW_THRADD_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Passkeepers
-PAS_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_PAS"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_PAS_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_PAS_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "PASSKEEPERS"
-		text = "RULE_AI_BEHAVIOR_PAS_PASSKEEPERS"
-		desc = "RULE_AI_BEHAVIOR_PAS_PASSKEEPERS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "WARDENS"
-		text = "RULE_AI_BEHAVIOR_PAS_WARDENS"
-		desc = "RULE_AI_BEHAVIOR_PAS_WARDENS_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Pleasantdale
-PLT_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_PLT"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_PLT_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_PLT_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "HOPE"
-		text = "RULE_AI_BEHAVIOR_PLT_HOPE"
-		desc = "RULE_AI_BEHAVIOR_PLT_HOPE_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "SENSE"
-		text = "RULE_AI_BEHAVIOR_PLT_SENSE"
-		desc = "RULE_AI_BEHAVIOR_PLT_SENSE_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Safehaven
-VSH_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_VSH"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_VSH_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_VSH_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "INITIATIVE"
-		text = "RULE_AI_BEHAVIOR_VSH_INITIATIVE"
-		desc = "RULE_AI_BEHAVIOR_VSH_INITIATIVE_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "WARDENS"
-		text = "RULE_AI_BEHAVIOR_VSH_WARDENS"
-		desc = "RULE_AI_BEHAVIOR_VSH_WARDENS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "PASSKEEPERS"
-		text = "RULE_AI_BEHAVIOR_VSH_PASSKEEPERS"
-		desc = "RULE_AI_BEHAVIOR_VSH_PASSKEEPERS_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Strathcommune
-STC_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_STC"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_STC_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_STC_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "TERESEE"
-		text = "RULE_AI_BEHAVIOR_STC_TERESEE"
-		desc = "RULE_AI_BEHAVIOR_STC_TERESEE_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "THAO"
-		text = "RULE_AI_BEHAVIOR_STC_THAO"
-		desc = "RULE_AI_BEHAVIOR_STC_THAO_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "SOREL"
-		text = "RULE_AI_BEHAVIOR_STC_SOREL"
-		desc = "RULE_AI_BEHAVIOR_STC_SOREL_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "BLACK_FLAG"
-		text = "RULE_AI_BEHAVIOR_STC_BLACK_FLAG"
-		desc = "RULE_AI_BEHAVIOR_STC_BLACK_FLAG_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Summers Federation
-SUF_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_SUF"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_SUF_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_SUF_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "NCR"
-		text = "RULE_AI_BEHAVIOR_SUF_NCR"
-		desc = "RULE_AI_BEHAVIOR_SUF_NCR_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "TEU"
-		text = "RULE_AI_BEHAVIOR_SUF_TEU"
-		desc = "RULE_AI_BEHAVIOR_SUF_TEU_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1928,6 +2151,152 @@ ATE_ai_behavior = {
 	}
 }
 
+# The Old Bones
+TOB_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_TOB"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_TOB_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_TOB_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "HOMESTEAD"
+		text = "RULE_AI_BEHAVIOR_TOB_HOMESTEAD"
+		desc = "RULE_AI_BEHAVIOR_TOB_HOMESTEAD_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LEGION"
+		text = "RULE_AI_BEHAVIOR_TOB_LEGION"
+		desc = "RULE_AI_BEHAVIOR_TOB_LEGION_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "HUBRIS"
+		text = "RULE_AI_BEHAVIOR_TOB_HUBRIS"
+		desc = "RULE_AI_BEHAVIOR_TOB_HUBRIS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RESTING"
+		text = "RULE_AI_BEHAVIOR_TOB_RESTING"
+		desc = "RULE_AI_BEHAVIOR_TOB_RESTING_DESC"
+		allow_achievements = yes
+	}
+}
+
+# The Old Country
+TOC_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_TOC"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_TOC_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_TOC_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WARDENS"
+		text = "RULE_AI_BEHAVIOR_TOC_WARDENS"
+		desc = "RULE_AI_BEHAVIOR_TOC_WARDENS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SPOKANE"
+		text = "RULE_AI_BEHAVIOR_TOC_SPOKANE"
+		desc = "RULE_AI_BEHAVIOR_TOC_SPOKANE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Passkeepers
+PAS_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_PAS"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_PAS_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_PAS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PASSKEEPERS"
+		text = "RULE_AI_BEHAVIOR_PAS_PASSKEEPERS"
+		desc = "RULE_AI_BEHAVIOR_PAS_PASSKEEPERS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WARDENS"
+		text = "RULE_AI_BEHAVIOR_PAS_WARDENS"
+		desc = "RULE_AI_BEHAVIOR_PAS_WARDENS_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Paullus Warband
+
+PLS_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_PLS"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_PLS_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_PLS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CAESAR"
+		text = "RULE_AI_BEHAVIOR_PLS_CAESAR"
+		desc = "RULE_AI_BEHAVIOR_PLS_CAESAR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CENTURION"
+		text = "RULE_AI_BEHAVIOR_PLS_CENTURION"
+		desc = "RULE_AI_BEHAVIOR_PLS_CENTURION_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "IMPERIUM"
+		text = "RULE_AI_BEHAVIOR_PLS_IMPERIUM"
+		desc = "RULE_AI_BEHAVIOR_PLS_IMPERIUM_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LEAGUE"
+		text = "RULE_AI_BEHAVIOR_PLS_LEAGUE"
+		desc = "RULE_AI_BEHAVIOR_PLS_LEAGUE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Petro Chico
+
+PET_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_PET"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_PET_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_PET_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PROPHET"
+		text = "RULE_AI_BEHAVIOR_PET_PROPHET"
+		desc = "RULE_AI_BEHAVIOR_PET_PROPHET_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "VIRUS"
+		text = "RULE_AI_BEHAVIOR_PET_VIRUS"
+		desc = "RULE_AI_BEHAVIOR_PET_VIRUS_DESC"
+		allow_achievements = yes
+	}
+}
+
 # Pioneer Company
 COM_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_COM"
@@ -1954,6 +2323,30 @@ COM_ai_behavior = {
 		name = "ENCLAVE"
 		text = "RULE_AI_BEHAVIOR_COM_ENCLAVE"
 		desc = "RULE_AI_BEHAVIOR_COM_ENCLAVE_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Pleasantdale
+PLT_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_PLT"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_PLT_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_PLT_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "HOPE"
+		text = "RULE_AI_BEHAVIOR_PLT_HOPE"
+		desc = "RULE_AI_BEHAVIOR_PLT_HOPE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SENSE"
+		text = "RULE_AI_BEHAVIOR_PLT_SENSE"
+		desc = "RULE_AI_BEHAVIOR_PLT_SENSE_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2024,6 +2417,36 @@ WPG_ai_behavior = {
 	}
 }
 
+# Reservation
+RES_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_RES"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_RES_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_RES_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CLARK"
+		text = "RULE_AI_BEHAVIOR_RES_CLARK"
+		desc = "RULE_AI_BEHAVIOR_RES_CLARK_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LOYAL_GREEN"
+		text = "RULE_AI_BEHAVIOR_RES_LOYAL_GREEN"
+		desc = "RULE_AI_BEHAVIOR_RES_LOYAL_GREEN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "REBEL_GREEN"
+		text = "RULE_AI_BEHAVIOR_RES_REBEL_GREEN"
+		desc = "RULE_AI_BEHAVIOR_RES_REBEL_GREEN_DESC"
+		allow_achievements = yes
+	}
+}
+
 # Roach King
 RCK_roach_swarm = {
 	name = RULE_AI_BEHAVIOR_RCK
@@ -2052,7 +2475,30 @@ RCK_roach_swarm = {
 		desc = RULE_AI_BEHAVIOR_RCK_SURVIVAL_DESC
 		allow_achievements = yes
 	}
+}
 
+# Rogue Rangers
+DES_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_DES"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_DES_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_DES_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "DES_WASTELAND"
+		text = "RULE_AI_BEHAVIOR_DES_WASTELAND"
+		desc = "RULE_AI_BEHAVIOR_DES_WASTELAND_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "DES_NCR"
+		text = "RULE_AI_BEHAVIOR_DES_NCR"
+		desc = "RULE_AI_BEHAVIOR_DES_NCR_DESC"
+		allow_achievements = yes
+	}
 }
 
 # Rotpurgers
@@ -2085,26 +2531,62 @@ ROT_ai_behavior = {
 	}
 }
 
-# Rogue Rangers
-DES_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_DES"
+# Ruminators
+BTH_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_BTH"
 	group = "RULE_GROUP_AI_BEHAVIOR"
 	default = {
 		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_DES_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_DES_DEFAULT_DESC"
+		text = "RULE_AI_BEHAVIOR_BTH_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_BTH_DEFAULT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = "DES_WASTELAND"
-		text = "RULE_AI_BEHAVIOR_DES_WASTELAND"
-		desc = "RULE_AI_BEHAVIOR_DES_WASTELAND_DESC"
+		name = "FIREFLIES"
+		text = "RULE_AI_BEHAVIOR_BTH_FIREFLIES"
+		desc = "RULE_AI_BEHAVIOR_BTH_FIREFLIES_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = "DES_NCR"
-		text = "RULE_AI_BEHAVIOR_DES_NCR"
-		desc = "RULE_AI_BEHAVIOR_DES_NCR_DESC"
+		name = "RUMINATORS"
+		text = "RULE_AI_BEHAVIOR_BTH_RUMINATORS"
+		desc = "RULE_AI_BEHAVIOR_BTH_RUMINATORS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BROTHERHOOD"
+		text = "RULE_AI_BEHAVIOR_BTH_BROTHERHOOD"
+		desc = "RULE_AI_BEHAVIOR_BTH_BROTHERHOOD_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Safehaven
+VSH_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_VSH"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_VSH_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_VSH_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "INITIATIVE"
+		text = "RULE_AI_BEHAVIOR_VSH_INITIATIVE"
+		desc = "RULE_AI_BEHAVIOR_VSH_INITIATIVE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WARDENS"
+		text = "RULE_AI_BEHAVIOR_VSH_WARDENS"
+		desc = "RULE_AI_BEHAVIOR_VSH_WARDENS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PASSKEEPERS"
+		text = "RULE_AI_BEHAVIOR_VSH_PASSKEEPERS"
+		desc = "RULE_AI_BEHAVIOR_VSH_PASSKEEPERS_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2139,6 +2621,61 @@ SHI_ai_behavior = {
 	}
 }
 
+# Slags
+SLA_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_SLA"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_SLA_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_SLA_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NEVADA"
+		text = "RULE_AI_BEHAVIOR_SLA_NEVADA"
+		desc = "RULE_AI_BEHAVIOR_SLA_NEVADA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SLAGS"
+		text = "RULE_AI_BEHAVIOR_SLA_SLAGS"
+		desc = "RULE_AI_BEHAVIOR_SLA_SLAGS_DESC"
+		allow_achievements = yes
+	}
+}
+
+# S'lanter
+SLN_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_SLN"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_SLN_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_SLN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "PEOPLE"
+		text = "RULE_AI_BEHAVIOR_SLN_PEOPLE"
+		desc = "RULE_AI_BEHAVIOR_SLN_PEOPLE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RULER"
+		text = "RULE_AI_BEHAVIOR_SLN_RULER"
+		desc = "RULE_AI_BEHAVIOR_SLN_RULER_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ELITES"
+		text = "RULE_AI_BEHAVIOR_SLN_ELITES"
+		desc = "RULE_AI_BEHAVIOR_SLN_ELITES_DESC"
+		allow_achievements = yes
+	}
+}
+	
+
 # Stoon Dandies
 STN_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_STN"
@@ -2150,21 +2687,111 @@ STN_ai_behavior = {
 		allow_achievements = yes
 	}
 	option = {
-		name = "RULE_AI_BEHAVIOR_STN_BEYA"
+		name = "PIERRE"
+		text = "RULE_AI_BEHAVIOR_STN_PIERRE"
+		desc = "RULE_AI_BEHAVIOR_STN_PIERRE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BEYA"
 		text = "RULE_AI_BEHAVIOR_STN_BEYA"
 		desc = "RULE_AI_BEHAVIOR_STN_BEYA_DESC"
 		allow_achievements = yes
 	}
-	option = {
-		name = "RULE_AI_BEHAVIOR_STN_DANIEL"
+		option = {
+		name = "DANIEL"
 		text = "RULE_AI_BEHAVIOR_STN_DANIEL"
 		desc = "RULE_AI_BEHAVIOR_STN_DANIEL_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = "RULE_AI_BEHAVIOR_STN_FREEDOM"
+		name = "FREEDOM"
 		text = "RULE_AI_BEHAVIOR_STN_FREEDOM"
 		desc = "RULE_AI_BEHAVIOR_STN_FREEDOM_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Strathcommune
+STC_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_STC"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_STC_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_STC_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TERESEE"
+		text = "RULE_AI_BEHAVIOR_STC_TERESEE"
+		desc = "RULE_AI_BEHAVIOR_STC_TERESEE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "THAO"
+		text = "RULE_AI_BEHAVIOR_STC_THAO"
+		desc = "RULE_AI_BEHAVIOR_STC_THAO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SOREL"
+		text = "RULE_AI_BEHAVIOR_STC_SOREL"
+		desc = "RULE_AI_BEHAVIOR_STC_SOREL_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BLACK_FLAG"
+		text = "RULE_AI_BEHAVIOR_STC_BLACK_FLAG"
+		desc = "RULE_AI_BEHAVIOR_STC_BLACK_FLAG_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Summers Federation
+SUF_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_SUF"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_SUF_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_SUF_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NCR"
+		text = "RULE_AI_BEHAVIOR_SUF_NCR"
+		desc = "RULE_AI_BEHAVIOR_SUF_NCR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TEU"
+		text = "RULE_AI_BEHAVIOR_SUF_TEU"
+		desc = "RULE_AI_BEHAVIOR_SUF_TEU_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Sun Dogs
+SUN_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_SUN"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_SUN_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_SUN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "GOLDHOUND"
+		text = "RULE_AI_BEHAVIOR_SUN_GOLDHOUND"
+		desc = "RULE_AI_BEHAVIOR_SUN_GOLDHOUND_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LUPA"
+		text = "RULE_AI_BEHAVIOR_SUN_LUPA"
+		desc = "RULE_AI_BEHAVIOR_SUN_LUPA_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2189,77 +2816,6 @@ TBH_ai_behavior = {
 		name = "BROTHERHOOD"
 		text = "RULE_AI_BEHAVIOR_TBH_BROTHERHOOD"
 		desc = "RULE_AI_BEHAVIOR_TBH_BROTHERHOOD_DESC"
-		allow_achievements = yes
-	}
-}
-
-# The Cause
-TCA_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_TCA"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_TCA_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_TCA_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "DAN"
-		text = "RULE_AI_BEHAVIOR_TCA_DAN"
-		desc = "RULE_AI_BEHAVIOR_TCA_DAN_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "ABEL"
-		text = "RULE_AI_BEHAVIOR_TCA_ABEL"
-		desc = "RULE_AI_BEHAVIOR_TCA_ABEL_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "BETTY"
-		text = "RULE_AI_BEHAVIOR_TCA_BETTY"
-		desc = "RULE_AI_BEHAVIOR_TCA_BETTY_DESC"
-		allow_achievements = yes
-	}
-}
-
-TCA_Snowstorm = {
-	name = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "LATE_WAR"
-		text = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_LATE_WAR"
-		desc = "RULE_AI_BEHAVIOR_TCA_SNOWSTORM_LATE_WAR_DESC"
-		allow_achievements = yes
-	}
-}
-
-# The Old Country
-TOC_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_TOC"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_TOC_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_TOC_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "WARDENS"
-		text = "RULE_AI_BEHAVIOR_TOC_WARDENS"
-		desc = "RULE_AI_BEHAVIOR_TOC_WARDENS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "SPOKANE"
-		text = "RULE_AI_BEHAVIOR_TOC_SPOKANE"
-		desc = "RULE_AI_BEHAVIOR_TOC_SPOKANE_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2342,6 +2898,30 @@ TRL_ai_behavior = {
 	}
 }
 
+# Vault 37
+VTS_ai_behavior = {
+	name = RULE_AI_BEHAVIOR_VTS
+	group = RULE_GROUP_AI_BEHAVIOR
+	default = {
+		name = DEFAULT
+		text = RULE_AI_BEHAVIOR_VTS_DEFAULT
+		desc = RULE_AI_BEHAVIOR_VTS_DEFAULT_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = OVERSEER_THOMAS
+		text = RULE_AI_BEHAVIOR_VTS_THOMAS
+		desc = RULE_AI_BEHAVIOR_VTS_THOMAS_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = BROTHER_JAN
+		text = RULE_AI_BEHAVIOR_VTS_JAN
+		desc = RULE_AI_BEHAVIOR_VTS_JAN_DESC
+		allow_achievements = yes
+	}
+}
+
 # Vault City
 VLT_ai_behavior = {
 	name = "RULE_AI_BEHAVIOR_VLT"
@@ -2370,37 +2950,12 @@ VLT_ai_behavior = {
 		desc = "RULE_AI_BEHAVIOR_VLT_GORDON_DESC"
 		allow_achievements = yes
 	}
-		option = {
+	option = {
 		name = BRAIN
 		text = "RULE_AI_BEHAVIOR_VLT_BRAIN"
 		desc = "RULE_AI_BEHAVIOR_VLT_BRAIN_DESC"
 		allow_achievements = yes
 	}
-}
-
-# Vault 37
-VTS_ai_behavior = {
-	name = RULE_AI_BEHAVIOR_VTS
-	group = RULE_GROUP_AI_BEHAVIOR
-	default = {
-		name = DEFAULT
-		text = RULE_AI_BEHAVIOR_VTS_DEFAULT
-		desc = RULE_AI_BEHAVIOR_VTS_DEFAULT_DESC
-		allow_achievements = yes
-	}
-	option = {
-		name = OVERSEER_THOMAS
-		text = RULE_AI_BEHAVIOR_VTS_THOMAS
-		desc = RULE_AI_BEHAVIOR_VTS_THOMAS_DESC
-		allow_achievements = yes
-	}
-	option = {
-		name = BROTHER_JAN
-		text = RULE_AI_BEHAVIOR_VTS_JAN
-		desc = RULE_AI_BEHAVIOR_VTS_JAN_DESC
-		allow_achievements = yes
-	}
-
 }
 
 # White Legs
@@ -2433,6 +2988,35 @@ WHT_ai_behavior = {
 	}
 }
 
+# Withered Dogs
+WHD_ai_behavior = {
+	name = "RULE_AI_BEHAVIOR_WHD"
+	group = "RULE_GROUP_AI_BEHAVIOR"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_AI_BEHAVIOR_WHD_DEFAULT"
+		desc = "RULE_AI_BEHAVIOR_WHD_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ZHANG"
+		text = "RULE_AI_BEHAVIOR_WHD_ZHANG"
+		desc = "RULE_AI_BEHAVIOR_WHD_ZHANG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ANGRYDOG"
+		text = "RULE_AI_BEHAVIOR_WHD_ANGRYDOG"
+		desc = "RULE_AI_BEHAVIOR_WHD_ANGRYDOG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CHARMINGDOG"
+		text = "RULE_AI_BEHAVIOR_WHD_CHARMINGDOG"
+		desc = "RULE_AI_BEHAVIOR_WHD_CHARMINGDOG_DESC"
+		allow_achievements = yes
+	}
+}
 
 # Yellowstone
 ROS_ai_behavior = {
@@ -2794,282 +3378,6 @@ WPG_status = {
 	}
 }
 
-# Baggers
-BAG_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_BAG"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_BAG_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_BAG_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "ACADEMICS"
-		text = "RULE_AI_BEHAVIOR_BAG_ACADEMICS"
-		desc = "RULE_AI_BEHAVIOR_BAG_ACADEMICS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "PEOPLE"
-		text = "RULE_AI_BEHAVIOR_BAG_PEOPLE"
-		desc = "RULE_AI_BEHAVIOR_BAG_PEOPLE_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "ARMY"
-		text = "RULE_AI_BEHAVIOR_BAG_ARMY"
-		desc = "RULE_AI_BEHAVIOR_BAG_ARMY_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Luminous Ones
-LUM_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_LUM"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_LUM_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_LUM_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "PATIENCE"
-		text = "RULE_AI_BEHAVIOR_LUM_PATIENCE"
-		desc = "RULE_AI_BEHAVIOR_LUM_PATIENCE_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "FAITH"
-		text = "RULE_AI_BEHAVIOR_LUM_FAITH"
-		desc = "RULE_AI_BEHAVIOR_LUM_FAITH_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "WRATH"
-		text = "RULE_AI_BEHAVIOR_LUM_WRATH"
-		desc = "RULE_AI_BEHAVIOR_LUM_WRATH_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Withered Dogs
-WHD_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_WHD"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_WHD_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_WHD_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "ZHANG"
-		text = "RULE_AI_BEHAVIOR_WHD_ZHANG"
-		desc = "RULE_AI_BEHAVIOR_WHD_ZHANG_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "ANGRYDOG"
-		text = "RULE_AI_BEHAVIOR_WHD_ANGRYDOG"
-		desc = "RULE_AI_BEHAVIOR_WHD_ANGRYDOG_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "CHARMINGDOG"
-		text = "RULE_AI_BEHAVIOR_WHD_CHARMINGDOG"
-		desc = "RULE_AI_BEHAVIOR_WHD_CHARMINGDOG_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Black Canyon
-BLC_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_BLC"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_BLC_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_BLC_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "BLACKROCK"
-		text = "RULE_AI_BEHAVIOR_BLC_BLACKROCK"
-		desc = "RULE_AI_BEHAVIOR_BLC_BLACKROCK_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "NCR"
-		text = "RULE_AI_BEHAVIOR_BLC_NCR"
-		desc = "RULE_AI_BEHAVIOR_BLC_NCR_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "OGDEN"
-		text = "RULE_AI_BEHAVIOR_BLC_OGDEN"
-		desc = "RULE_AI_BEHAVIOR_BLC_OGDEN_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "MIDNIGHT"
-		text = "RULE_AI_BEHAVIOR_BLC_MIDNIGHT"
-		desc = "RULE_AI_BEHAVIOR_BLC_MIDNIGHT_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Glowbugs
-GLW_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_GLW"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_GLW_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_GLW_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "PATCHES"
-		text = "RULE_AI_BEHAVIOR_GLW_PATCHES"
-		desc = "RULE_AI_BEHAVIOR_GLW_PATCHES_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "STITCHES"
-		text = "RULE_AI_BEHAVIOR_GLW_STITCHES"
-		desc = "RULE_AI_BEHAVIOR_GLW_STITCHES_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "BOTH"
-		text = "RULE_AI_BEHAVIOR_GLW_BOTH"
-		desc = "RULE_AI_BEHAVIOR_GLW_BOTH_DESC"
-		allow_achievements = yes
-	}
-}
-
-# The Iron Alliance
-IRN_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_IRN"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_IRN_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_IRN_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "LEGION"
-		text = "RULE_AI_BEHAVIOR_IRN_LEGION"
-		desc = "RULE_AI_BEHAVIOR_IRN_LEGION_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "BLACKROCK"
-		text = "RULE_AI_BEHAVIOR_IRN_BLACKROCK"
-		desc = "RULE_AI_BEHAVIOR_IRN_BLACKROCK_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "REAVERS"
-		text = "RULE_AI_BEHAVIOR_IRN_REAVERS"
-		desc = "RULE_AI_BEHAVIOR_IRN_REAVERS_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Reservation
-RES_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_RES"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_RES_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_RES_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "CLARK"
-		text = "RULE_AI_BEHAVIOR_RES_CLARK"
-		desc = "RULE_AI_BEHAVIOR_RES_CLARK_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "LOYAL_GREEN"
-		text = "RULE_AI_BEHAVIOR_RES_LOYAL_GREEN"
-		desc = "RULE_AI_BEHAVIOR_RES_LOYAL_GREEN_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "REBEL_GREEN"
-		text = "RULE_AI_BEHAVIOR_RES_REBEL_GREEN"
-		desc = "RULE_AI_BEHAVIOR_RES_REBEL_GREEN_DESC"
-		allow_achievements = yes
-	}
-}
-
-# Highland Watch
-SIE_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_SIE"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_SIE_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_SIE_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "COALITION"
-		text = "RULE_AI_BEHAVIOR_SIE_COALITION"
-		desc = "RULE_AI_BEHAVIOR_SIE_COALITION_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "COWBOYS"
-		text = "RULE_AI_BEHAVIOR_SIE_COWBOYS"
-		desc = "RULE_AI_BEHAVIOR_SIE_COWBOYS_DESC"
-		allow_achievements = yes
-	}
-}
-
-# The Old Bones
-TOB_ai_behavior = {
-	name = "RULE_AI_BEHAVIOR_TOB"
-	group = "RULE_GROUP_AI_BEHAVIOR"
-	default = {
-		name = "DEFAULT"
-		text = "RULE_AI_BEHAVIOR_TOB_DEFAULT"
-		desc = "RULE_AI_BEHAVIOR_TOB_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "HOMESTEAD"
-		text = "RULE_AI_BEHAVIOR_TOB_HOMESTEAD"
-		desc = "RULE_AI_BEHAVIOR_TOB_HOMESTEAD_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "LEGION"
-		text = "RULE_AI_BEHAVIOR_TOB_LEGION"
-		desc = "RULE_AI_BEHAVIOR_TOB_LEGION_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "HUBRIS"
-		text = "RULE_AI_BEHAVIOR_TOB_HUBRIS"
-		desc = "RULE_AI_BEHAVIOR_TOB_HUBRIS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = "RESTING"
-		text = "RULE_AI_BEHAVIOR_TOB_RESTING"
-		desc = "RULE_AI_BEHAVIOR_TOB_RESTING_DESC"
-		allow_achievements = yes
-	}
-}
-
 ##########################
 # COUNTRY SPECIFIC RULES #
 ##########################
@@ -3424,6 +3732,7 @@ allow_base_game_improve_relations_system = {
 	}
 }
 
+# NCRvL: our multiplayer default (unlimited)
 change_base_diplomacy = {
 	name = "RULE_CHANGE_BASE_DIPLOMACY"
 	group = "RULE_GROUP_GENERAL_FOREIGN_POLICY"
@@ -3953,19 +4262,36 @@ EAS_haki_april_fools = {
 	}
 }
 
-TON_its_farming = {
-	name = "RULE_EVENTS_TON_FOCUS_TREE"
+# TON_its_farming = {
+# 	name = "RULE_EVENTS_TON_FOCUS_TREE"
+# 	group = "RULE_GROUP_EVENTS"
+# 	default = {
+# 		name = "DISABLED"
+# 		text = "RULE_EVENTS_TON_FOCUS_DISABLED"
+# 		desc = "RULE_EVENTS_TON_FOCUS_DISABLED_DESC"
+# 		allow_achievements = yes
+# 	}
+# 	option = {
+# 		name = "ENABLED"
+# 		text = "RULE_EVENTS_TON_FOCUS_ENABLED"
+# 		desc = "RULE_EVENTS_TON_FOCUS_ENABLED_DESC"
+# 		allow_achievements = yes
+# 	}
+# }
+
+KHA_realms = {
+	name = "RULE_EVENTS_KHA_REALMS"
 	group = "RULE_GROUP_EVENTS"
 	default = {
 		name = "DISABLED"
-		text = "RULE_EVENTS_TON_FOCUS_DISABLED"
-		desc = "RULE_EVENTS_TON_FOCUS_DISABLED_DESC"
+		text = "RULE_EVENTS_KHA_REALMS_DISABLED"
+		desc = "RULE_EVENTS_KHA_REALMS_DISABLED_DESC"
 		allow_achievements = yes
 	}
 	option = {
 		name = "ENABLED"
-		text = "RULE_EVENTS_TON_FOCUS_ENABLED"
-		desc = "RULE_EVENTS_TON_FOCUS_ENABLED_DESC"
+		text = "RULE_EVENTS_KHA_REALMS_ENABLED"
+		desc = "RULE_EVENTS_KHA_REALMS_ENABLED_DESC"
 		allow_achievements = yes
 	}
 }
@@ -4012,7 +4338,13 @@ raid_system_toggle = {
 	name = "RULE_RAIDS_SYSTEM_TOGGLE"
 	group = "RULE_GROUP_GAMEPLAY"
 	default = {
-		name = "DEFAULT"
+		name = "UNRESTRICTED"
+		text = "RULE_RAIDS_SYSTEM_TOGGLE_UNRESTRICTED"
+		desc = "RULE_RAIDS_SYSTEM_TOGGLE_UNRESTRICTED_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NOPUPPET"
 		text = "RULE_RAIDS_SYSTEM_TOGGLE_DEFAULT"
 		desc = "RULE_RAIDS_SYSTEM_TOGGLE_DEFAULT_DESC"
 		allow_achievements = yes
@@ -4021,12 +4353,6 @@ raid_system_toggle = {
 		name = "DISABLED"
 		text = "RULE_RAIDS_SYSTEM_TOGGLE_DISABLED"
 		desc = "RULE_RAIDS_SYSTEM_TOGGLE_DISABLED_DESC"
-		allow_achievements = yes
-	}
-		option = {
-		name = "UNRESTRICTED"
-		text = "RULE_RAIDS_SYSTEM_TOGGLE_UNRESTRICTED"
-		desc = "RULE_RAIDS_SYSTEM_TOGGLE_UNRESTRICTED_DESC"
 		allow_achievements = yes
 	}
 }
@@ -5147,6 +5473,440 @@ REVOLTING_ROACHES_OUTCOME = {
 	}
 }
 
+# Crusher's Revolt
+CRH_REVOLT_OUTCOME = {
+	name = "RULE_CRH_REVOLT_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_CRH_REVOLT_DEFAULT"
+		desc = "RULE_OUTCOMES_CRH_REVOLT_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "UOA"
+		text = "RULE_OUTCOMES_CRH_REVOLT_UOA"
+		desc = "RULE_OUTCOMES_CRH_REVOLT_UOA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CRH"
+		text = "RULE_OUTCOMES_CRH_REVOLT_CRH"
+		desc = "RULE_OUTCOMES_CRH_REVOLT_CRH_DESC"
+		allow_achievements = yes
+	}
+}
+
+# The Three Way War for Unity
+ATTIS_OUTCOME = {
+	name = "RULE_ATTIS_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_ATTIS_DEFAULT"
+		desc = "RULE_OUTCOMES_ATTIS_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SHA"
+		text = "RULE_OUTCOMES_ATTIS_SHA"
+		desc = "RULE_OUTCOMES_ATTIS_SHA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "UOA"
+		text = "RULE_OUTCOMES_ATTIS_UOA"
+		desc = "RULE_OUTCOMES_ATTIS_UOA_DESC"
+		allow_achievements = yes
+	}
+		option = {
+		name = "IMO"
+		text = "RULE_OUTCOMES_ATTIS_IMO"
+		desc = "RULE_OUTCOMES_ATTIS_IMO_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Yorkton's Rebellion
+MANITOBA_OUTCOME = {
+	name = "RULE_MANITOBA_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_MANITOBA_DEFAULT"
+		desc = "RULE_OUTCOMES_MANITOBA_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "DLN"
+		text = "RULE_OUTCOMES_MANITOBA_DLN"
+		desc = "RULE_OUTCOMES_MANITOBA_DLN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "BRA"
+		text = "RULE_OUTCOMES_MANITOBA_BRA"
+		desc = "RULE_OUTCOMES_MANITOBA_BRA_DESC"
+		allow_achievements = yes
+	}
+}
+
+#Eastern Cascadia Rumble
+CASCADIA_OUTCOME = {
+	name = "RULE_CASCADIA_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_CASCADIA_DEFAULT"
+		desc = "RULE_OUTCOMES_CASCADIA_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "KAM"
+		text = "RULE_OUTCOMES_CASCADIA_KAM"
+		desc = "RULE_OUTCOMES_CASCADIA_KAM_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SYN"
+		text = "RULE_OUTCOMES_CASCADIA_SYN"
+		desc = "RULE_OUTCOMES_CASCADIA_SYN_DESC"
+		allow_achievements = yes
+	}
+}
+
+#The Righteous Crusade of the Abbey of the Road
+HECATE_OUTCOME = {
+	name = "RULE_HECATE_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_HECATE_DEFAULT"
+		desc = "RULE_OUTCOMES_HECATE_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ORO"
+		text = "RULE_OUTCOMES_HECATE_ORO"
+		desc = "RULE_OUTCOMES_HECATE_ORO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TOB"
+		text = "RULE_OUTCOMES_HECATE_TOB"
+		desc = "RULE_OUTCOMES_HECATE_TOB_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "SLE"
+		text = "RULE_OUTCOMES_HECATE_SLE"
+		desc = "RULE_OUTCOMES_HECATE_SLE_DESC"
+		allow_achievements = yes
+	}
+}
+
+#The Pakoseyimowin Massacre
+PAKOSEYIMOWIN_OUTCOME = {
+	name = "RULE_PAKOSEYIMOWIN_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_PAKOSEYIMOWIN_DEFAULT"
+		desc = "RULE_OUTCOMES_PAKOSEYIMOWIN_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TPA"
+		text = "RULE_OUTCOMES_PAKOSEYIMOWIN_TPA"
+		desc = "RULE_OUTCOMES_PAKOSEYIMOWIN_TPA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "IRC"
+		text = "RULE_OUTCOMES_PAKOSEYIMOWIN_IRC"
+		desc = "RULE_OUTCOMES_PAKOSEYIMOWIN_IRC_DESC"
+		allow_achievements = yes
+	}
+}
+
+#War for Supremacy
+SUPREMACY_OUTCOME = {
+	name = "RULE_SUPREMACY_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_SUPREMACY_DEFAULT"
+		desc = "RULE_OUTCOMES_SUPREMACY_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TRL"
+		text = "RULE_OUTCOMES_SUPREMACY_TRL"
+		desc = "RULE_OUTCOMES_SUPREMACY_TRL_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WBH"
+		text = "RULE_OUTCOMES_SUPREMACY_WBH"
+		desc = "RULE_OUTCOMES_SUPREMACY_WBH_DESC"
+		allow_achievements = yes
+	}
+}
+
+#The Bull's March
+LEGION_OUTCOME = {
+	name = "RULE_LEGION_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_LEGION_DEFAULT"
+		desc = "RULE_OUTCOMES_LEGION_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CES"
+		text = "RULE_OUTCOMES_LEGION_CES"
+		desc = "RULE_OUTCOMES_LEGION_CES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RHO"
+		text = "RULE_OUTCOMES_LEGION_RHO"
+		desc = "RULE_OUTCOMES_LEGION_RHO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RBD"
+		text = "RULE_OUTCOMES_LEGION_RBD"
+		desc = "RULE_OUTCOMES_LEGION_RBD_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "LGS"
+		text = "RULE_OUTCOMES_LEGION_LGS"
+		desc = "RULE_OUTCOMES_LEGION_LGS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "COW"
+		text = "RULE_OUTCOMES_LEGION_COW"
+		desc = "RULE_OUTCOMES_LEGION_COW_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TON"
+		text = "RULE_OUTCOMES_LEGION_TON"
+		desc = "RULE_OUTCOMES_LEGION_TON_DESC"
+		allow_achievements = yes
+	}
+}
+
+#Rumble for Mount Rushmore!
+RUSHMORE_OUTCOME = {
+	name = "RULE_RUSHMORE_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_RUSHMORE_DEFAULT"
+		desc = "RULE_OUTCOMES_RUSHMORE_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "RMT"
+		text = "RULE_OUTCOMES_RUSHMORE_RMT"
+		desc = "RULE_OUTCOMES_RUSHMORE_RMT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "MRR"
+		text = "RULE_OUTCOMES_RUSHMORE_MRR"
+		desc = "RULE_OUTCOMES_RUSHMORE_MRR_DESC"
+		allow_achievements = yes
+	}
+}
+
+#The Idaho Crusades 
+#Shelved due to a lack of interesting content among targets @AD480p
+#CRUSADE_OUTCOME = {
+#	name = "RULE_CRUSADE_OUTCOME"
+#	group = "RULE_GROUP_OUTCOMES"
+#	default = {
+#		name = "DEFAULT"
+#		text = "RULE_OUTCOMES_CRUSADE_DEFAULT"
+#		desc = "RULE_OUTCOMES_CRUSADE_DEFAULT_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "HEA"
+#		text = "RULE_OUTCOMES_CRUSADE_HEA"
+#		desc = "RULE_OUTCOMES_CRUSADE_HEA_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "HGH"
+#		text = "RULE_OUTCOMES_CRUSADE_HGH"
+#		desc = "RULE_OUTCOMES_CRUSADE_HGH_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "MUR"
+#		text = "RULE_OUTCOMES_CRUSADE_MUR"
+#		desc = "RULE_OUTCOMES_CRUSADE_MUR_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "ANO"
+#		text = "RULE_OUTCOMES_CRUSADE_ANO"
+#		desc = "RULE_OUTCOMES_CRUSADE_ANO_DESC"
+#		allow_achievements = yes
+#	}
+#}
+
+#OREGON_OUTCOME = {
+#	name = "RULE_OREGON_OUTCOME"
+#	group = "RULE_GROUP_OUTCOMES"
+#	default = {
+#		name = "DEFAULT"
+#		text = "RULE_OUTCOMES_OREGON_DEFAULT"
+#		desc = "RULE_OUTCOMES_OREGON_DEFAULT_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "TRL"
+#		text = "RULE_OUTCOMES_OREGON_TRL"
+#		desc = "RULE_OUTCOMES_OREGON_TRL_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "CCW"
+#		text = "RULE_OUTCOMES_OREGON_CCW"
+#		desc = "RULE_OUTCOMES_OREGON_CCW_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "RBT"
+#		text = "RULE_OUTCOMES_OREGON_RBT"
+#		desc = "RULE_OUTCOMES_OREGON_RBT_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "MDT"
+#		text = "RULE_OUTCOMES_OREGON_MDT"
+#		desc = "RULE_OUTCOMES_OREGON_MDT_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "BDT"
+#		text = "RULE_OUTCOMES_OREGON_BDT"
+#		desc = "RULE_OUTCOMES_OREGON_BDT_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "CHE"
+#		text = "RULE_OUTCOMES_OREGON_CHE"
+#		desc = "RULE_OUTCOMES_OREGON_CHE_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "DIS"
+#		text = "RULE_OUTCOMES_OREGON_DIS"
+#		desc = "RULE_OUTCOMES_OREGON_DIS_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = "MLT"
+#		text = "RULE_OUTCOMES_OREGON_MLT"
+#		desc = "RULE_OUTCOMES_OREGON_MLT_DESC"
+#		allow_achievements = yes
+#	}
+#}
+
+UTAH_OUTCOME = {
+	name = "RULE_UTAH_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_UTAH_DEFAULT"
+		desc = "RULE_OUTCOMES_UTAH_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "WHT"
+		text = "RULE_OUTCOMES_UTAH_WHT"
+		desc = "RULE_OUTCOMES_UTAH_WHT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "CLK"
+		text = "RULE_OUTCOMES_UTAH_CLK"
+		desc = "RULE_OUTCOMES_UTAH_CLK_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "TAR"
+		text = "RULE_OUTCOMES_UTAH_TAR"
+		desc = "RULE_OUTCOMES_UTAH_TAR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NCN"
+		text = "RULE_OUTCOMES_UTAH_NCN"
+		desc = "RULE_OUTCOMES_UTAH_NCN_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "NCN2"
+		text = "RULE_OUTCOMES_UTAH_NCN2"
+		desc = "RULE_OUTCOMES_UTAH_NCN2_DESC"
+		allow_achievements = yes
+	}
+}
+
+MONTANA_OUTCOME = {
+	name = "RULE_MONTANA_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_MONTANA_DEFAULT"
+		desc = "RULE_OUTCOMES_MONTANA_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "MCA"
+		text = "RULE_OUTCOMES_MONTANA_MCA"
+		desc = "RULE_OUTCOMES_MONTANA_MCA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "MNC"
+		text = "RULE_OUTCOMES_MONTANA_MNC"
+		desc = "RULE_OUTCOMES_MONTANA_MNC_DESC"
+		allow_achievements = yes
+	}
+}
+
+KILLJOY_OUTCOME = {
+	name = "RULE_KILLJOY_OUTCOME"
+	group = "RULE_GROUP_OUTCOMES"
+	default = {
+		name = "DEFAULT"
+		text = "RULE_OUTCOMES_KILLJOY_DEFAULT"
+		desc = "RULE_OUTCOMES_KILLJOY_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "VSH"
+		text = "RULE_OUTCOMES_KILLJOY_VSH"
+		desc = "RULE_OUTCOMES_KILLJOY_VSH_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "STA"
+		text = "RULE_OUTCOMES_KILLJOY_STA"
+		desc = "RULE_OUTCOMES_KILLJOY_STA_DESC"
+		allow_achievements = yes
+	}
+}
 
 #########
 #SUBMODS#
@@ -5171,3 +5931,57 @@ REVOLTING_ROACHES_OUTCOME = {
 
 
 # vim: set ft=pdx tw=79 :
+
+# NCRvL rule
+NCR_players = {
+	name = "RULE_NCR_PLAYERS"
+	group = "RULE_GROUP_UNIFIERS"
+	default = {
+		name = "NONE"
+		text = "RULE_UNIFIERS_NCR_DEFAULT"
+		desc = "RULE_UNIFIERS_NCR_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "FIVE"
+		text = "RULE_UNIFIERS_NCR_FIVE_PLAYER"
+		desc = "RULE_UNIFIERS_NCR_FIVE_PLAYER_DESC"
+		allow_achievements = yes
+	}
+}
+
+# NCRvL rule
+legion_players = {
+	name = "RULE_LEGION_PLAYERS"
+	group = "RULE_GROUP_UNIFIERS"
+	default = {
+		name = "None"
+		text = "RULE_UNIFIERS_LEGION_DEFAULT"
+		desc = "RULE_UNIFIERS_LEGION_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "FIVE"
+		text = "RULE_UNIFIERS_LEGION_FIVE_PLAYER"
+		desc = "RULE_UNIFIERS_LEGION_FIVE_PLAYER_DESC"
+		allow_achievements = yes
+	}
+}
+
+# NCRvL rule
+TON_its_farming = {
+	name = "RULE_EVENTS_TON_FOCUS_TREE"
+	group = "RULE_GROUP_EVENTS"
+	default = {
+		name = "DISABLED"
+		text = "RULE_EVENTS_TON_FOCUS_DISABLED"
+		desc = "RULE_EVENTS_TON_FOCUS_DISABLED_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = "ENABLED"
+		text = "RULE_EVENTS_TON_FOCUS_ENABLED"
+		desc = "RULE_EVENTS_TON_FOCUS_ENABLED_DESC"
+		allow_achievements = yes
+	}
+}
