@@ -1,0 +1,11 @@
+﻿l_english:
+ # NCRvL submod - from fallout_units_l_english.yml
+ anti_tank_infantry:0 "Anti-tank Platoon"
+ anti_tank_infantry_short:0 "Anti-tank"
+ anti_tank_infantry_desc:0 ""
+ motorized_anti_tank:0 "Motorized Anti-tank"
+ motorized_anti_tank_short:0 "Mobile Anti-tank"
+ motorized_anti_tank_desc:0 ""
+ power_armour_anti_tank_infantry:0 "Powered Anti-tank Platoon"
+ power_armour_anti_tank_infantry_short:0 "PA Anti-tank"
+ power_armour_anti_tank_infantry_desc:0 ""

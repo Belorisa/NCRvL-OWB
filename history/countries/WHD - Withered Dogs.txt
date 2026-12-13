@@ -72,26 +72,41 @@ set_country_flag = is_colorado_newmexico_nation
 
 activate_mission = coloradan_powderkeg_mission
 
+add_opinion_modifier = { target = TBH modifier = american_military }
+add_opinion_modifier = { target = LNS modifier = american_military }
+add_opinion_modifier = { target = TLP modifier = american_military }
+add_opinion_modifier = { target = COM modifier = american_military }
+add_opinion_modifier = { target = EAG modifier = american_military }
+
 set_politics = {
 	ruling_party = ruler
 	elections_allowed = no
 }
 
+set_power_balance = {
+	id = WHD_power_balance
+	left_side = WHD_power_balance_communist_side
+	right_side = WHD_power_balance_ruler_side
+}
+
 set_popularities = {
 	people = 25
-	elites = 10
-	intellectuals = 0
-	ruler = 65
+	elites = 10 # NCRvL (OWB: 8)
+	intellectuals = 0 # NCRvL (OWB: 7)
+	ruler = 65 # NCRvL (OWB: 60)
 }
 
 add_ideas = {
-	northern_colorado_famine
+	whd_chinese_remnants
+	WHD_the_hangdogs_will_be_put_down
+	northern_colorado_famine # NCRvL nerf
 }
 
 add_opinion_modifier = { target = HAN modifier = whd_hang_the_dogs }
 
 recruit_character = WHD_old_dog
-recruit_character = WHD_elkanah_stevenson
-recruit_character = WHD_adam_johnson
+recruit_character = WHD_orin_fowler
+recruit_character = WHD_rhomert_millisieve
 recruit_character = WHD_zhang_wei
 recruit_character = WHD_ELI
+recruit_character = WHD_YIZE

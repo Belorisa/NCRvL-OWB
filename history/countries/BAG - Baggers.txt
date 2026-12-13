@@ -74,6 +74,12 @@ set_popularities = {
 	ruler = 40
 }
 
+set_power_balance = {
+	id = BAG_expedition_balance
+	left_side = BAG_expedition_balance_goddard_side
+	right_side = BAG_expedition_balance_coleridge_side
+}
+
 recruit_character = BAG_GODDARD
 recruit_character = BAG_COLERIDGE
 recruit_character = BAG_AGNES
@@ -117,9 +123,16 @@ recruit_character = BAG_ZADANOWITZ
 recruit_character = BAG_ALEXANDER
 recruit_character = BAG_ZAX#Dummy;Dialogue
 add_ideas = {
+	bag_lost_expedition
+	BAG_COLERIDGE_CHIEF_OF_ARMY
 	funded_militia_conscription
 	low_economic_mobilisation
 	outsider_law_none
 	undesirables_law_none
-	northern_colorado_famine
+	northern_colorado_famine # NCRvL nerf
+}
+
+country_event = {
+	id = nf_baggers.100
+	days = 10
 }

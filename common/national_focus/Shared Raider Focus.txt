@@ -77,6 +77,12 @@ shared_focus = {
 ### New Leadership
 shared_focus = {
 	id = new_leadership
+	allow_branch = { # NCRvL: in the shared Colorado tree only Iron Alliance gets this branch
+		OR = {
+			NOT = { has_focus_tree = colorado_nf }
+			original_tag = IRN
+		}
+	}
 	icon = GFX_goal_pal_the_league
 	cost = 50
 	x = 3

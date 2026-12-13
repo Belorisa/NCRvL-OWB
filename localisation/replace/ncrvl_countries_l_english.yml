@@ -1,0 +1,14 @@
+﻿l_english:
+ # NCRvL submod - from countries_l_english.yml
+ BVC_elites_ADJ:0 "Bajan"
+ BVC_elites_DEF:0 "Los Bandidos De Baja"
+ BVC_elites:0 "Bandidos De Baja"
+ BVC_intellectuals_ADJ:0 "Bajan"
+ BVC_intellectuals_DEF:0 "Los Bandidos De Baja"
+ BVC_intellectuals:0 "Bandidos De Baja"
+ BVC_people_ADJ:0 "Bajan"
+ BVC_people_DEF:0 "Los Bandidos De Baja"
+ BVC_people:0 "Bandidos De Baja"
+ BVC_ruler_ADJ:0 "Bajan"
+ BVC_ruler_DEF:0 "Los Bandidos De Baja"
+ BVC_ruler:0 "Bandidos De Baja"

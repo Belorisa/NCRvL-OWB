@@ -267,22 +267,22 @@ country_event = {
 	picture = GFX_event_ranger_unification_treaty_monument
 
 
-	option = {
-		name = nf_COW.14.a
-		if = {
-			limit = {
-				country_exists = DES
-				DES = {
-					OR = {
-						is_subject = no
-						is_subject_of = COW
-					}
-				}
-			}
-			DES = { country_event = nf_COW.21 }
-		}
-		else = { country_event = nf_COW.24 }
-	}
+	# option = {
+	# 	name = nf_COW.14.a
+	# 	if = {
+	# 		limit = {
+	# 			country_exists = DES
+	# 			DES = {
+	# 				OR = {
+	# 					is_subject = no
+	# 					is_subject_of = COW
+	# 				}
+	# 			}
+	# 		}
+	# 		DES = { country_event = nf_COW.21 }
+	# 	}
+	# 	else = { country_event = nf_COW.24 }
+	# }
 }
 
 #This Ranger’s Bound To Meet His Death

@@ -675,6 +675,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_local_call_to_arms
+		x = 1
+		y = 1
+		relative_position_id = mot_baker_militarisation_act
 		icon = GFX_goal_generic_NCR_diplomatic_focus
 		cost = 30
 		available = {
@@ -688,9 +691,6 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = mot_divert_planners
 		}
-		x = 1
-		y = 1
-		relative_position_id = mot_baker_militarisation_act
 		completion_reward = {
 			every_state = {
 				limit = {
@@ -1252,14 +1252,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_tools_left_behind
+		x = 1
+		y = 1
+		relative_position_id = mot_an_encouraging_victory
 		icon = GFX_goal_BOS_tesla_cannon
 		cost = 30
 		prerequisite = {
 			focus = mot_an_encouraging_victory
 		}
-		x = 1
-		y = 1
-		relative_position_id = mot_an_encouraging_victory
 		available = {
 			controls_state = 252
 			NOT = {
@@ -1320,14 +1320,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_the_heavy_corps
+		x = -1
+		y = 1
+		relative_position_id = mot_an_encouraging_victory
 		icon = GFX_goal_NCR_Heavy_Troops
 		cost = 30
 		prerequisite = {
 			focus = mot_an_encouraging_victory
 		}
-		x = -1
-		y = 1
-		relative_position_id = mot_an_encouraging_victory
 		available = {
 			has_tech = stripped_pa_tech
 			NOT = {
@@ -1374,6 +1374,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_lessons_from_the_war
+		x = 1
+		y = 1
+		relative_position_id = mot_the_heavy_corps
 		icon = GFX_goal_generic_focus_magazine_gunsandbullets_gun_laws
 		cost = 30
 		available = {
@@ -1385,9 +1388,6 @@ focus_tree = {
 			focus = mot_the_heavy_corps
 			focus = mot_tools_left_behind
 		}
-		x = 1
-		y = 1
-		relative_position_id = mot_the_heavy_corps
 		completion_reward = {
 			add_tech_bonus = {
 				name = tech_bonus_tree_tt
@@ -1500,6 +1500,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_family_diplomacy
+		x = 3
+		y = 1
+		relative_position_id = mot_revisiting_the_treaty
 		icon = GFX_goal_VEG_Aligning_the_Families
 		cost = 30
 		prerequisite = {
@@ -1511,9 +1514,6 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = mot_call_up_second_draft
 		}
-		x = 3
-		y = 1
-		relative_position_id = mot_revisiting_the_treaty
 		available = {
 			has_country_flag = mot_veg_hanlon_plan
 			NOT = {
@@ -1533,9 +1533,93 @@ focus_tree = {
 		}
 	}
 
+	#focus = {
+	#	id = mot_horrors_in_vault_3
+	#	#icon =
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_assemble_the_mojave_defence_committee
+	#	}
+	#	prerequisite = {
+	#		focus = mot_lessons_from_the_war
+	#		focus = mot_tools_left_behind
+	#	}
+	#	x = 3
+	#	y = 1
+	#	relative_position_id = mot_assemble_the_mojave_defence_committee
+	#	available = {
+	#		has_completed_focus = mot_the_old_world_wall
+	#	}
+	#	bypass = {
+	#		controls_state = 380
+	#	}
+	#	completion_reward = {
+	#		#country_event =
+	#	}
+	#}
+
+	#focus = {
+	#	id = mot_consiglieres_diplomacy
+	#	#icon =
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_horrors_in_vault_3
+	#	}
+	#	prerequisite = {
+	#		focus = mot_the_heavy_corps
+	#	}
+	#	mutually_exclusive = {
+	#		focus = mot_pushing_them_back
+	#	}
+	#	x = 1
+	#	y = 1
+	#	relative_position_id = mot_horrors_in_vault_3
+	#	available = {
+	#		has_country_flag = mot_fie_oliver_plan
+	#		380 = { is_owned_by = VEG }
+	#	}
+	#	completion_reward = {
+	#		#country_event =
+	#	}
+	#}
+
+	#focus = {
+	#	id = mot_pushing_them_back
+	#	#icon =
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_horrors_in_vault_3
+	#	}
+	#	prerequisite = {
+	#		focus = mot_the_heavy_corps
+	#	}
+	#	mutually_exclusive = {
+	#		focus = mot_consiglieres_diplomacy
+	#	}
+	#	x = 3
+	#	y = 1
+	#	relative_position_id = mot_horrors_in_vault_3
+	#	will_lead_to_war_with = FIE
+	#	available = {
+	#		OR = {
+	#			has_country_flag = mot_fie_hanlon_plan
+	#			AND = {
+	#				has_country_flag = mot_fie_oliver_plan
+	#				NOT = { 380 = { is_owned_by = VEG } }
+	#			}
+	#		}
+	#	}
+	#	completion_reward = {
+	#		FIE = { ROOT = { grant_wargoals_on_core_states_of_prev_force_ai_war = yes } }
+	#	}
+	#}
+
 	## 1st Battle lil bit
 	focus = {
 		id = mot_victory_at_the_dam
+		x = 0
+		y = 6
+		relative_position_id = mot_operation_sunburst
 		icon = GFX_goal_NCR_Triumph
 		allow_branch = {
 			NOT = {
@@ -1543,9 +1627,6 @@ focus_tree = {
 			}
 		}
 		cost = 30
-		x = 0
-		y = 6
-		relative_position_id = mot_operation_sunburst
 		#mutually_exclusive = {
 		#	focus = mot_the_long_march_home
 		#}
@@ -1625,49 +1706,55 @@ focus_tree = {
 		}
 	}
 
-	#focus = {
-	#	id = mot_an_offer
-	#	icon = GFX_goal_VEG_Ring-a-Ding-Ding
-	#	cost = 30
-	#	prerequisite = {
-	#		focus = mot_appoint_ambassador_crocker
-	#	}
-	#	available = {
-	#		VEG = {
-	#			NOT = { is_new_california_member = yes }
-	#		}
-	#		NOT = {
-	#			has_country_flag = mot_crisis_in_california
-	#		}
-	#	}
-	#	x = -1
-	#	y = 1
-	#	bypass = {
-	#		VEG = { is_in_faction_with = NCR }
-	#	}
-	#	relative_position_id = mot_appoint_ambassador_crocker
-	#	mutually_exclusive = {
-	#		focus = mot_we_can_refuse
-	#	}
-	#	completion_reward = {
-	#		custom_effect_tooltip = mot_an_offer_tt
-	#		if = {
-	#			limit = {
-	#				VEG = {
-	#					has_country_leader = {
-	#						character = VEG_benny
-	#					}
-	#				}
-	#			}
-	#			VEG = {
-	#				invite_to_root_faction = yes
-	#			}
-	#		}
-	#	}
-	#}
+	focus = {
+		id = mot_an_offer
+		icon = GFX_goal_VEG_Ring-a-Ding-Ding
+		cost = 30
+		prerequisite = {
+			focus = mot_appoint_ambassador_crocker
+		}
+		available = {
+			VEG = {
+				NOT = { is_new_california_member = yes }
+			}
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		x = -1
+		y = 1
+		bypass = {
+			OR = {
+				VEG = { is_in_faction_with = NCR }
+				VEG = { exists = no }
+			}
+		}
+		relative_position_id = mot_appoint_ambassador_crocker
+		mutually_exclusive = {
+			focus = mot_we_can_refuse
+		}
+		completion_reward = {
+			custom_effect_tooltip = mot_an_offer_tt
+			if = {
+				limit = {
+					VEG = {
+						has_country_leader = {
+							character = VEG_benny
+						}
+					}
+				}
+				VEG = {
+					invite_to_root_faction = yes
+				}
+			}
+		}
+	}
 
 	focus = {
 		id = mot_we_can_refuse
+		x = 1
+		y = 1
+		relative_position_id = mot_appoint_ambassador_crocker
 		icon = GFX_goal_VEG_The_Human_Banquet
 		cost = 30
 		available = {
@@ -1678,9 +1765,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_appoint_ambassador_crocker
 		}
-		x = 0
-		y = 1
-		relative_position_id = mot_appoint_ambassador_crocker
 		#mutually_exclusive = {
 		#	focus = mot_an_offer
 		#}
@@ -1694,6 +1778,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_mp_deployments
+		x = 1
+		y = 1
+		relative_position_id = mot_an_offer
 		icon = GFX_goal_NEW_New_Reno_Police_Department
 		cost = 30
 		available = {
@@ -1705,9 +1792,6 @@ focus_tree = {
 			#focus = mot_an_offer
 			focus = mot_we_can_refuse
 		}
-		x = 0
-		y = 1
-		relative_position_id = mot_we_can_refuse
 		completion_reward = {
 			add_tech_bonus = {
 				name = tech_bonus_tree_tt
@@ -1720,6 +1804,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_more_than_two_at_the_table
+		x = 4
+		y = 1
+		relative_position_id = mot_mp_deployments
 		icon = GFX_goal_VEG_The_Joker
 		cost = 30
 		available = {
@@ -1730,9 +1817,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_mp_deployments
 		}
-		x = 4
-		y = 1
-		relative_position_id = mot_mp_deployments
 		completion_reward = {
 			add_political_power = 50
 			if = {
@@ -1771,6 +1855,34 @@ focus_tree = {
 		relative_position_id = mot_more_than_two_at_the_table
 		completion_reward = {
 			custom_effect_tooltip = mot_restoring_hoover_tt
+		}
+	}
+
+	focus = {
+		id = mot_horror_of_vault_three
+		icon = GFX_goal_generic_vault_door_1
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_more_than_two_at_the_table
+		}
+		bypass = {
+			FIE = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		bypass_effect = {
+			FIE = { ROOT = { claim_owned_core_states_of_prev = yes } }
+		}
+		x = 2
+		y = 1
+		relative_position_id = mot_more_than_two_at_the_table
+		completion_reward = {
+			FIE = { ROOT = { grant_wargoals_on_core_states_of_prev_force_ai_war = yes } }
 		}
 	}
 
@@ -1820,6 +1932,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_on_our_own
+		x = 1
+		y = 2
+		relative_position_id = mot_hoover_fob
 		icon = GFX_goal_NCR_Bastion_By_the_Sea
 		cost = 30
 		available = {
@@ -1830,11 +1945,117 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_more_than_two_at_the_table
 		}
-		x = 2
-		y = 1
-		relative_position_id = mot_more_than_two_at_the_table
 		completion_reward = {
 			add_ideas = mot_californian_resiliance
+		}
+	}
+
+	focus = {
+		id = mot_merits_of_diplomacy
+		icon = GFX_goal_generic_NCR_diplomatic_focus
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_hoover_fob
+		}
+		prerequisite = {
+			focus = mot_a_secret_most_profound
+		}
+		mutually_exclusive = {
+			focus = mot_on_our_own
+		}
+		x = -1
+		y = 2
+		relative_position_id = mot_hoover_fob
+		completion_reward = {
+			add_stability = -0.05
+			add_war_support = -0.05
+		}
+	}
+
+	focus = {
+		id = mot_brotherhood_diplomacy
+		icon = GFX_goal_NCR_Steeldeal
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_merits_of_diplomacy
+		}
+		x = -3
+		y = 1
+		relative_position_id = mot_merits_of_diplomacy
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = power_armor_equipment_3
+				amount = 400
+				producer = USA
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.4
+				uses = 1
+				category = power_armor_tech_category
+			}
+			add_war_support = -0.05
+		}
+	}
+
+	focus = {
+		id = mot_the_boomers
+		icon = GFX_goal_generic_vehicle_plane
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_merits_of_diplomacy
+		}
+		x = -1
+		y = 1
+		relative_position_id = mot_merits_of_diplomacy
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = cas_equipment_2
+				amount = 25
+				producer = USA
+			}
+		}
+	}
+
+	focus = {
+		id = mot_make_vegas_see_sense
+		icon = GFX_goal_VEG_The_Lucky_38
+		cost = 30
+		prerequisite = {
+			focus = mot_brotherhood_diplomacy
+		}
+		prerequisite = {
+			focus = mot_the_boomers
+		}
+		available = {
+			VEG = { NOT = { is_new_california_member = yes } }
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		bypass = {
+			VEG = { exists = no }
+			}
+		x = 1
+		y = 1
+		relative_position_id = mot_brotherhood_diplomacy
+		completion_reward = {
+			VEG = { country_event = nf_mot.17 }
 		}
 	}
 
@@ -1962,6 +2183,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_review_bittersprings
+		x = 2
+		y = 1
+		relative_position_id = mot_first_supply_shipment
 		icon = GFX_goal_generic_tomahawk_1
 		cost = 30
 		prerequisite = {
@@ -1973,9 +2197,6 @@ focus_tree = {
 				has_country_flag = mot_crisis_in_california
 			}
 		}
-		x = 2
-		y = 1
-		relative_position_id = mot_first_supply_shipment
 		completion_reward = {
 			add_stability = 0.05
 			custom_effect_tooltip = mot_review_bittersprings_tt
@@ -1988,6 +2209,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_the_mojave_line
+		x = -3
+		y = 1
+		relative_position_id = mot_first_supply_shipment
 		icon = GFX_goal_generic_train_1
 		cost = 30
 		available = {
@@ -1998,9 +2222,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_first_supply_shipment
 		}
-		x = -2
-		y = 1
-		relative_position_id = mot_first_supply_shipment
 		completion_reward = {
 			            set_technology = { 
                 railway_gun_unlock_tech = 1
@@ -2064,6 +2285,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_open_the_divide
+		x = -3
+		y = 1
+		relative_position_id = mot_camp_maccaren_primacy
 		icon = GFX_goal_generic_infrastructure2
 		cost = 30
 		prerequisite = {
@@ -2079,9 +2303,6 @@ focus_tree = {
 				has_country_flag = mot_crisis_in_california
 			}
 		}
-		x = -2
-		y = 1
-		relative_position_id = mot_camp_maccaren_primacy
 		completion_reward = {
 			set_temp_variable = { mot_supply_change = 40 }
 			change_mot_supply = yes
@@ -2091,14 +2312,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_reinforce_searchlight
+		x = 2
+		y = 1
+		relative_position_id = mot_the_mojave_line
 		icon = GFX_goal_NCR_Standards
 		cost = 30
 		prerequisite = {
 			focus = mot_the_mojave_line
 		}
-		x = 2
-		y = 1
-		relative_position_id = mot_the_mojave_line
 		available = {
 			set_temp_variable = { mot_supply_check = 60 }
 			custom_trigger_tooltip = {
@@ -2127,14 +2348,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_reinforce_forlorn_hope
+		x = -2
+		y = 1
+		relative_position_id = mot_the_mojave_line
 		icon = GFX_goal_NCR_Army_of_Mobility
 		cost = 30
 		prerequisite = {
 			focus = mot_the_mojave_line
 		}
-		x = -2
-		y = 1
-		relative_position_id = mot_the_mojave_line
 		available = {
 			set_temp_variable = { mot_supply_check = 40 }
 			custom_trigger_tooltip = {
@@ -2167,6 +2388,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_operation_rollup
+		x = 1
+		y = 1
+		relative_position_id = mot_camp_maccaren_primacy
 		icon = GFX_goal_NCR_The_Tip_of_the_Spear
 		cost = 30
 		available = {
@@ -2177,9 +2401,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_camp_maccaren_primacy
 		}
-		x = 0
-		y = 1
-		relative_position_id = mot_camp_maccaren_primacy
 		completion_reward = {
 			set_temp_variable = { mot_supply_change = 80 }
 			change_mot_supply = yes
@@ -2188,7 +2409,33 @@ focus_tree = {
 	}
 
 	focus = {
+		id = mot_live_and_let_live
+		icon = GFX_goal_NCR_Rangergeneral
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_camp_maccaren_primacy
+		}
+		mutually_exclusive = {
+			focus = mot_operation_rollup
+		}
+		x = -1
+		y = 1
+		relative_position_id = mot_camp_maccaren_primacy
+		completion_reward = {
+			custom_effect_tooltip = mot_liv_and_let_live_tt
+		}
+	}
+
+	focus = {
 		id = mot_ranger_stations_on_i40
+		x = 1
+		y = 1
+		relative_position_id = mot_live_and_let_live
 		icon = GFX_goal_NCR_Rangers_Lead_the_War
 		cost = 30
 		available = {
@@ -2199,9 +2446,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_camp_maccaren_primacy
 		}
-		x = 2
-		y = 1
-		relative_position_id = mot_camp_maccaren_primacy
 		completion_reward = {
 			every_owned_state = {
 				add_extra_state_shared_building_slots = 2
@@ -2222,10 +2466,111 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = mot_integration_of_primm
+		icon = GFX_goal_generic_protectron_conceptart_primm_slimm
+		cost = 30
+		prerequisite = {
+			focus = mot_operation_rollup
+		}
+		x = 1
+		y = 1
+		relative_position_id = mot_operation_rollup
+		available = {
+			has_manpower > 80
+			controls_state = 47
+			set_temp_variable = { mot_supply_check = 40 }
+			custom_trigger_tooltip = {
+				tooltip = mot_supply_check_tt
+				check_variable = { var = mot_supply value = mot_supply_check compare = greater_than_or_equals }
+			}
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		completion_reward = {
+			set_temp_variable = { mot_supply_change = -40 }
+			change_mot_supply = yes
+			add_manpower = -80
+			47 = {
+				add_compliance = 12
+				increase_state_control = yes
+			}
+		}
+	}
+
+	focus = {
+		id = mot_liberate_goodsprings
+		icon = GFX_goal_TTM_Water
+		cost = 30
+		prerequisite = {
+			focus = mot_operation_rollup
+		}
+		x = 3
+		y = 1
+		relative_position_id = mot_operation_rollup
+		available = {
+			has_manpower > 190
+			controls_state = 552
+			set_temp_variable = { mot_supply_check = 50 }
+			custom_trigger_tooltip = {
+				tooltip = mot_supply_check_tt
+				check_variable = { var = mot_supply value = mot_supply_check compare = greater_than_or_equals }
+			}
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		completion_reward = {
+			set_temp_variable = { mot_supply_change = -50 }
+			change_mot_supply = yes
+			add_manpower = -190
+			552 = {
+				add_core_of = MOT
+			}
+		}
+	}
+
+	focus = {
+		id = mot_clean_out_nipton
+		icon = GFX_goal_NCR_Allisgood
+		cost = 30
+		prerequisite = {
+			focus = mot_integration_of_primm
+			focus = mot_liberate_goodsprings
+		}
+		x = 1
+		y = 1
+		relative_position_id = mot_integration_of_primm
+		available = {
+			has_manpower > 190
+			controls_state = 47
+			set_temp_variable = { mot_supply_check = 50 }
+			custom_trigger_tooltip = {
+				tooltip = mot_supply_check_tt
+				check_variable = { var = mot_supply value = mot_supply_check compare = greater_than_or_equals }
+			}
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		completion_reward = {
+			set_temp_variable = { mot_supply_change = -50 }
+			change_mot_supply = yes
+			add_manpower = -190
+			47 = {
+				add_core_of = MOT
+			}
+		}
+	}
+
 	## Post-1st Battle Legion/Army Sub
 
 	focus = {
 		id = mot_the_great_debate
+		x = 0
+		y = 2
+		relative_position_id = mot_victory_at_the_dam
 		icon = GFX_goal_NCR_Blast_from_the_Past
 		allow_branch = {
 			NOT = {
@@ -2233,9 +2578,6 @@ focus_tree = {
 			}
 		}
 		cost = 30
-		x = 0
-		y = 2
-		relative_position_id = mot_victory_at_the_dam
 		#allow_branch = {
 		#	NOT = { has_completed_focus = mot_the_long_march_home }
 		#}
@@ -2274,14 +2616,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_promote_chief_hanlon
+		x = -2
+		y = 1
+		relative_position_id = mot_the_great_debate
 		icon = GFX_goal_NCR_Rangergeneral
 		cost = 7
 		prerequisite = {
 			focus = mot_the_great_debate
 		}
-		x = -2
-		y = 1
-		relative_position_id = mot_the_great_debate
 		mutually_exclusive = {
 			focus = mot_cement_olivers_authority
 		}
@@ -2347,14 +2689,14 @@ focus_tree = {
 
 	focus = {
 		id = mot_cement_olivers_authority
+		x = 2
+		y = 1
+		relative_position_id = mot_the_great_debate
 		icon = GFX_goal_NCR_Buyout
 		cost = 7
 		prerequisite = {
 			focus = mot_the_great_debate
 		}
-		x = 2
-		y = 1
-		relative_position_id = mot_the_great_debate
 		mutually_exclusive = {
 			focus = mot_promote_chief_hanlon
 		}
@@ -2418,6 +2760,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_baja_redeployments
+		x = -1
+		y = 1
+		relative_position_id = mot_a_shared_vision
 		icon = GFX_goal_NCR_Bajastate
 		cost = 30
 		available = {
@@ -2440,9 +2785,6 @@ focus_tree = {
 			#	}
 			#}
 		}
-		x = -1
-		y = 1
-		relative_position_id = mot_a_shared_vision
 		completion_reward = {
 			custom_effect_tooltip = mot_baja_redeployments_tt
 			hidden_effect = {
@@ -2502,6 +2844,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_the_hardpoint_gambit
+		x = -1
+		y = 1
+		relative_position_id = mot_staring_the_bear_in_the_mouth
 		icon = GFX_goal_NCR_Military_March
 		cost = 30
 		prerequisite = {
@@ -2510,15 +2855,12 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_operational_flexibility
 		}
-		x = -1
-		y = 1
 		available = {
 			NOT = {
 				has_war_with = VEG
 				has_country_flag = mot_crisis_in_california
 			}
 		}
-		relative_position_id = mot_staring_the_bear_in_the_mouth
 		mutually_exclusive = {
 			focus = mot_hoover_must_not_fall
 		}
@@ -2537,6 +2879,9 @@ focus_tree = {
 
 	focus = {
 		id = mot_hoover_must_not_fall
+		x = 1
+		y = 1
+		relative_position_id = mot_staring_the_bear_in_the_mouth
 		icon = GFX_goal_NCR_Ranger_Core
 		cost = 30
 		prerequisite = {
@@ -2545,9 +2890,6 @@ focus_tree = {
 		prerequisite = {
 			focus = mot_operational_security
 		}
-		x = 1
-		y = 1
-		relative_position_id = mot_staring_the_bear_in_the_mouth
 		mutually_exclusive = {
 			focus = mot_the_hardpoint_gambit
 		}
@@ -2581,15 +2923,15 @@ focus_tree = {
 
 	focus = {
 		id = mot_caesar_delenda_est
+		x = 1
+		y = 1
+		relative_position_id = mot_the_hardpoint_gambit
 		icon = GFX_goal_RRG_poison_bull
 		cost = 30
 		prerequisite = {
 			focus = mot_the_hardpoint_gambit
 			focus = mot_hoover_must_not_fall
 		}
-		x = 1
-		y = 1
-		relative_position_id = mot_the_hardpoint_gambit
 		available = {
 			has_war_with = CES
 			NOT = {
@@ -2608,6 +2950,1859 @@ focus_tree = {
 			}
 		}
 	}
+
+	# Civil War Tree
+
+	focus = {
+		id = mot_a_new_dawn
+		icon = GFX_goal_MOT_Farkas_Hsu
+		cost = 30
+		x = 0
+		y = 2
+		offset = {
+			x = 8
+			y = -20
+			trigger = {
+				has_country_flag = mot_cali_civil_war
+			}
+		}
+		relative_position_id = mot_caesar_delenda_est
+		mutually_exclusive = {
+			focus = mot_han_mojave_standoff
+			focus = mot_oliv_emergency
+		}
+		available = {
+			has_country_flag = MOT_civil_war_decided
+			has_country_leader = {
+				character = MOT_julie_farkas
+				ruling_only = yes
+			}
+		}
+		completion_reward = {
+			country_event = nf_mot.40
+		}
+	}
+
+	focus = {
+		id = mot_far_stay
+		icon = GFX_goal_MOT_Farkas_Solo
+		cost = 30
+		x = -2
+		y = 1
+		relative_position_id = mot_a_new_dawn
+		mutually_exclusive = {
+			focus = mot_hsu_fits_better
+		}
+		prerequisite = {
+			focus = mot_a_new_dawn
+		}
+		completion_reward = {
+			custom_effect_tooltip = mot_hsu_stay_tt
+		}
+	}
+	focus = {
+		id = mot_far_citizens_of_mojave
+		icon = GFX_goal_NCR_Calhoun_Angry_People
+		cost = 30
+		x = -1
+		y = 1
+		available = {
+			has_political_power > 200
+			has_stability > 0.30
+		}
+		relative_position_id = mot_far_stay
+		prerequisite = {
+			focus = mot_far_stay
+		}
+		bypass = {
+			552 = {
+				is_core_of = MOT
+			}
+			47 = {
+				is_core_of = MOT
+			}
+		}
+		completion_reward = {
+			add_political_power = -200
+			552 = {
+				add_core_of = MOT
+			}
+			47 = {
+				add_core_of = MOT
+			}
+		}
+	}
+	focus = {
+		id = mot_far_mojave_university
+		icon = GFX_goal_pal_apply_for_citizenship
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_far_citizens_of_mojave
+		prerequisite = {
+			focus = mot_far_citizens_of_mojave
+		}
+		completion_reward = {
+			add_research_slot = 1
+			add_ideas = mot_far_mojave_science
+		}
+	}
+	focus = {
+		id = mot_far_jacobstown
+		icon = GFX_goal_uoa_nightkin_hat
+		cost = 45
+		x = 1
+		y = 1
+		relative_position_id = mot_far_mojave_university
+		available = {
+			313 = {
+				OWNER = {
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		prerequisite = {
+			focus = mot_far_mojave_university
+		}
+		completion_reward = {
+			country_event = nf_mot.41
+		}
+	}
+	focus = {
+		id = mot_far_the_kings
+		icon = GFX_goal_VEG_kings
+		cost = 30
+		x = 3
+		y = 1
+		relative_position_id = mot_far_mojave_university
+		available = {
+			211 = {
+				OWNER = {
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		prerequisite = {
+			focus = mot_far_mojave_university
+		}
+		completion_reward = {
+			add_political_power = -50
+			211 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			capital_scope = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = mot_hsu_fits_better
+		icon = GFX_goal_MOT_Hsu
+		cost = 30
+		x = 2
+		y = 1
+		mutually_exclusive = {
+			focus = mot_far_stay
+		}
+		relative_position_id = mot_a_new_dawn
+		prerequisite = {
+			focus = mot_a_new_dawn
+		}
+		completion_reward = {
+			custom_effect_tooltip = mot_hsu_retire_tt
+			set_cosmetic_tag = MOT_Hsu
+			hidden_effect = {
+				add_country_leader_role = {
+					character = MOT_james_hsu
+					promote_leader = yes
+					country_leader = {
+						ideology = constitutional_republic
+						traits = {
+							captain_of_industry
+							dislikes_caesars_legion
+						}
+						expire = "3000.01.01.01"
+						id = -1
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = mot_hsu_oliver_mistakes
+		icon = GFX_goal_NCR_Raider
+		cost = 30
+		x = 1
+		y = 1
+		available = {
+			has_political_power > 150
+		}
+		relative_position_id = mot_hsu_fits_better
+		prerequisite = {
+			focus = mot_hsu_fits_better
+		}
+		completion_reward = {
+			add_political_power = -150
+			613 = {
+				add_core_of = MOT
+			}
+			137 = {
+				add_core_of = MOT
+			}
+		}
+	}
+	focus = {
+		id = mot_hsu_long_ignored_threat
+		icon = GFX_goal_VEG_The_Consiglieres
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_hsu_oliver_mistakes
+		available = {
+			owns_state = 380
+		}
+		prerequisite = {
+			focus = mot_hsu_oliver_mistakes
+		}
+		completion_reward = {
+			add_manpower = -314
+			380 = {
+				add_core_of = MOT
+				set_temp_variable = { pop_add = -3613 }
+				add_state_population = yes
+			}
+		}
+	}
+	focus = {
+		id = mot_hsu_raul
+		icon = GFX_goal_MOT_Sombrero_Gun
+		cost = 30
+		x = -3
+		y = 1
+		relative_position_id = mot_hsu_long_ignored_threat
+		prerequisite = {
+			focus = mot_hsu_long_ignored_threat
+		}
+		completion_reward = {
+			country_event = nf_mot.42
+		}
+	}
+	focus = {
+		id = mot_hsu_boomers
+		icon = GFX_goal_usa_plane
+		cost = 45
+		x = -1
+		y = 1
+		relative_position_id = mot_hsu_long_ignored_threat
+		available = {
+			has_air_experience > 200
+			154 = {
+				OWNER = {
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		prerequisite = {
+			focus = mot_hsu_long_ignored_threat
+		}
+		completion_reward = {
+			air_experience = -200
+			set_technology = {
+				air_tech_level_scientific = 1
+			}
+		}
+	}
+	focus = {
+		id = mot_far_calhoun
+		icon = GFX_goal_NCR_Calhoun_Logo
+		cost = 30
+		x = 2
+		y = 1
+		mutually_exclusive = {
+			focus = mot_far_moore
+		}
+		relative_position_id = mot_far_jacobstown
+		available = {
+			BON = {
+				has_completed_focus = ncr_from_many_one
+			}
+		}
+		prerequisite = {
+			focus = mot_far_jacobstown
+			focus = mot_far_the_kings
+			focus = mot_hsu_raul
+			focus = mot_hsu_boomers
+		}
+		completion_reward = {
+			create_or_join_dharma_way = yes
+			if = {
+				limit = {
+					has_cosmetic_tag = MOT_Followers
+				}
+				set_cosmetic_tag = MOT_Followers_proper
+			}
+			else_if = {
+				limit = {
+					has_cosmetic_tag = MOT_Hsu
+				}
+				set_cosmetic_tag = MOT_Hsu_proper
+			}
+		}
+	}
+	focus = {
+		id = mot_far_moore
+		icon = GFX_goal_NCR_Calhoun_Militia_Man
+		cost = 30
+		x = -2
+		y = 1
+		mutually_exclusive = {
+			focus = mot_far_calhoun
+		}
+		relative_position_id =mot_hsu_boomers
+		available = {
+			BON = {
+				exists = no
+			}
+		}
+		prerequisite = {
+			focus = mot_far_jacobstown
+			focus = mot_far_the_kings
+			focus = mot_hsu_raul
+			focus = mot_hsu_boomers
+		}
+		completion_reward = {
+			77 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			380 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			313 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_leader = {
+						character = MOT_james_hsu
+						ruling_only = yes
+					}
+				}
+				add_country_leader_trait = fortification_master
+			}
+			if = {
+				limit = {
+					has_cosmetic_tag = MOT_Followers
+				}
+				set_cosmetic_tag = MOT_Followers_proper
+			}
+			else_if = {
+				limit = {
+					has_cosmetic_tag = MOT_Hsu
+				}
+				set_cosmetic_tag = MOT_Hsu_proper
+			}
+		}
+	}
+	focus = {
+		id = mot_kin_city_by_the_night
+		icon = GFX_goal_VEG_The_House
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_far_stay
+		mutually_exclusive = {
+			focus = mot_kin_bossa_nova_baby
+		}
+		available = {
+			VEG = {
+				has_country_leader = {
+					character = VEG_mr_house
+					ruling_only = yes
+				}
+			}
+			has_equipment = {
+				infantry_equipment > 2000
+			}
+		}
+		prerequisite = {
+			focus = mot_far_stay
+			focus = mot_hsu_fits_better
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -2000
+			}
+			custom_effect_tooltip = mot_kin_war_tt
+			VEG = {
+				country_event = {
+					id = nf_mot.44
+					days = 5
+				}
+			}
+			create_or_join_mojave_alliance = yes
+		}
+	}
+	focus = {
+		id = mot_kin_bossa_nova_baby
+		icon = GFX_goal_VEG_Entrance_Fee
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_hsu_fits_better
+		available = {
+			VEG = {
+				OR = {
+					has_country_leader = {
+						character = VEG_benny
+						ruling_only = yes
+					}
+					has_country_leader = {
+						character = VEG_the_king
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		mutually_exclusive = {
+			focus = mot_kin_city_by_the_night
+		}
+		prerequisite = {
+			focus = mot_far_stay
+			focus = mot_hsu_fits_better
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					VEG = {
+						has_country_leader = {
+							character = VEG_the_king
+							ruling_only = yes
+						}
+					}
+					has_country_leader = {
+						character = MOT_julie_farkas
+						ruling_only = yes
+					}
+				}
+				VEG = {
+					country_event = nf_free_mot.1
+				}
+			}
+			else = {
+				create_or_join_mojave_alliance = yes
+				VEG = {
+					invite_to_mojave_alliance = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = mot_kin_lucky_38
+		icon = GFX_goal_VEG_The_Lucky_38
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_kin_bossa_nova_baby
+		available = {
+			VEG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			if = {
+				limit = { NOT = { is_ai = yes } }
+				has_political_power > 150
+			}
+		}
+		prerequisite = {
+			focus = mot_kin_city_by_the_night
+			focus = mot_kin_bossa_nova_baby
+		}
+		completion_reward = {
+			add_political_power = -150
+			set_technology = {
+				electronics_tech_level_scientific = 1
+				habitation_tech_level_scientific = 1
+			}
+		}
+	}
+
+	focus = {
+		id = mot_oliv_emergency
+		icon = GFX_goal_NCR_Oliver_Hat
+		cost = 30
+		x = 6
+		y = 2
+		relative_position_id = mot_caesar_delenda_est
+		mutually_exclusive = {
+			focus = mot_han_mojave_standoff
+			focus = mot_a_new_dawn
+		}
+		available = {
+			has_country_flag = MOT_civil_war_decided
+			has_country_leader = {
+				character = MOT_general_lee_oliver
+				ruling_only = yes
+			}
+		}
+		offset = {
+			x = 8
+			y = -20
+			trigger = {
+				has_country_flag = mot_cali_civil_war
+			}
+		}
+		#bypass = {
+		#	has_country_flag = MOT_civil_war_decided
+		#	has_country_leader = {
+		#		character = MOT_general_lee_oliver
+		#		ruling_only = yes
+		#	}
+		#}
+		completion_reward = {
+			country_event = nf_mot.32
+		}
+	}
+
+	focus = {
+		id = mot_oliv_no_wait_see
+		icon = GFX_goal_NCR_Buyout
+		cost = 30
+		x = 3
+		y = 1
+		relative_position_id = mot_oliv_emergency
+		prerequisite = {
+			focus = mot_oliv_emergency
+		}
+		completion_reward = {
+			army_experience = 30
+			MOT_general_lee_oliver = {
+				add_attack = 1
+				add_planning = 1
+			}
+		}
+	}
+	focus = {
+		id = mot_oliv_pull_vegas_troops
+		icon = GFX_goal_NCR_Oldworldmilitary
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_oliv_no_wait_see
+		prerequisite = {
+			focus = mot_oliv_no_wait_see
+		}
+		completion_reward = {
+			custom_effect_tooltip = PAPPAS_TT
+			custom_effect_tooltip = mot_oliv_mp_tt
+			hidden_effect = {
+				load_oob = MOT_vegas_mp
+			}
+		}
+	}
+	focus = {
+		id = mot_oliv_hoover_will_never_fall
+		icon = GFX_goal_generic_dam
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_oliv_pull_vegas_troops
+		prerequisite = {
+			focus = mot_oliv_pull_vegas_troops
+		}
+		completion_reward = {
+			set_temp_variable = { mot_supply_change = -15 }
+			change_mot_supply = yes
+			set_capital = { state = 252 }
+			252 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = mot_oliv_pardon_powder_gangers
+		icon = GFX_goal_SOK_dynamite
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_oliv_hoover_will_never_fall
+		prerequisite = {
+			focus = mot_oliv_hoover_will_never_fall
+		}
+		completion_reward = {
+			add_stability = -0.1
+			add_manpower = 300
+			add_equipment_to_stockpile = {
+				type = demolitions_equipment
+				amount = 550
+				producer = MOT
+			}
+			47 = {
+				add_compliance = 10
+			}
+		}
+	}
+
+	focus = {
+		id = mot_oliv_frontier_democracy
+		icon = GFX_goal_NCR_FO2_Tattered_Flag
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_oliv_no_wait_see
+		prerequisite = {
+			focus = mot_oliv_no_wait_see
+		}
+		completion_reward = {
+			add_war_support = -0.05
+			add_stability = -0.05
+			every_controlled_state = {
+				add_resistance = -10
+			}
+		}
+	}
+
+	focus = {
+		id = mot_the_golden_opportunity
+		icon = GFX_goal_ncr_power_armor2
+		cost = 30
+		x = -1
+		y = 1
+		bypass = {
+			NCR = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			RDS = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+			BON = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		bypass_effect = {
+			NCR = { ROOT = { claim_owned_core_states_of_prev = yes } }
+		}
+		relative_position_id = mot_oliv_frontier_democracy
+		prerequisite = {
+			focus = mot_oliv_frontier_democracy
+		}
+		completion_reward = {
+			NCR = {
+				ROOT = {
+					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
+			BON = {
+				ROOT = {
+					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
+			RDS = {
+				ROOT = {
+					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_oliv_the_saviour
+		icon = GFX_goal_NCR_Protege
+		cost = 30
+		x = 0
+		y = 2
+		available = {
+			owns_state = 253
+			owns_state = 350
+			owns_state = 141
+		}
+		relative_position_id = mot_oliv_frontier_democracy
+		prerequisite = {
+			focus = mot_oliv_frontier_democracy
+		}
+		completion_reward = {
+			country_event = nf_mot.34
+			if = {
+				limit = {
+					has_idea = mot_idea_pacification_not_emancipation
+				}
+				remove_ideas = mot_idea_pacification_not_emancipation
+			}
+			if = {
+				limit = {
+					has_idea = mot_idea_pacification_not_emancipation_2
+				}
+				remove_ideas = mot_idea_pacification_not_emancipation_2
+			}
+		}
+	}
+	focus = {
+		id = mot_oliv_kimball_memorial
+		icon = GFX_goal_NCR_Mojavehero
+		cost = 30
+		x = 0
+		y = 1
+		available = {
+			owns_state = 151
+		}
+		relative_position_id = mot_oliv_the_saviour
+		prerequisite = {
+			focus = mot_oliv_the_saviour
+		}
+		completion_reward = {
+			add_stability = -0.03
+			set_province_name = {
+				id = 3056
+				name = VICTORY_POINTS_3056_MOT
+			}
+			add_victory_points = {
+				province = 3056
+				value = 5
+			}
+		}
+	}
+
+	focus = {
+		id = mot_oliv_bear_armor
+		icon = GFX_goal_NCR_Army_PA_Pet_Project
+		cost = 30
+		x = 3
+		y = 1
+		relative_position_id = mot_oliv_no_wait_see
+		prerequisite = {
+			focus = mot_oliv_no_wait_see
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				category = power_armor_tech_category
+				uses = 2
+				bonus = 1
+			}
+			custom_effect_tooltip = mot_oliv_sb_tt
+			hidden_effect = {
+				load_oob = MOT_bear_armor
+			}
+		}
+	}
+
+	focus = {
+		id = mot_olvi_full_speed
+		icon = GFX_goal_NCR_Kimball_Expansion_PA
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_oliv_bear_armor
+		mutually_exclusive = {
+			focus = mot_oliv_wait_and_see
+		}
+		prerequisite = {
+			focus = mot_oliv_bear_armor
+		}
+		completion_reward = {
+			add_ideas = mot_oliv_full_spead
+		}
+	}
+
+	focus = {
+		id = mot_oliv_wait_and_see
+		icon = GFX_goal_NCR_T51B
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_oliv_bear_armor
+		mutually_exclusive = {
+			focus = mot_olvi_full_speed
+		}
+		prerequisite = {
+			focus = mot_oliv_bear_armor
+		}
+		completion_reward = {
+			add_ideas = mot_oliv_waiting_is_good_actually
+		}
+	}
+	focus = {
+		id = mot_oliv_arrest_hanlon
+		icon = GFX_goal_NCR_Ranger_Core
+		cost = 30
+		x = 3
+		y = 1
+		relative_position_id = mot_oliv_bear_armor
+		prerequisite = {
+			focus = mot_oliv_bear_armor
+		}
+		completion_reward = {
+			country_event = nf_mot.33
+		}
+	}
+	focus = {
+		id = mot_oliv_rival_paladins
+		icon = GFX_goal_NCR_Army_PA_Masters
+		cost = 30
+		x = 0
+		y = 2
+		available = {
+			has_tech = scav_pa_tech
+		}
+		relative_position_id = mot_oliv_bear_armor
+		prerequisite = {
+			focus = mot_olvi_full_speed
+			focus = mot_oliv_wait_and_see
+		}
+		prerequisite = {
+			focus = mot_oliv_arrest_hanlon
+		}
+		completion_reward = {
+			set_technology = {
+				t45d_pa_tech = 1
+			}
+		}
+	}
+
+	focus = {
+		id = mot_han_mojave_standoff
+		icon = GFX_goal_generic_old_world_vice
+		cost = 30
+		x = -6
+		y = 2
+		relative_position_id = mot_caesar_delenda_est
+		mutually_exclusive = {
+			focus = mot_oliv_emergency
+			focus = mot_a_new_dawn
+		}
+		available = {
+			has_country_flag = MOT_civil_war_decided
+			has_country_leader = {
+				character = MOT_josh_hanlon
+				ruling_only = yes
+			}
+		}
+		offset = {
+			x = 8
+			y = -20
+			trigger = {
+				has_country_flag = mot_cali_civil_war
+			}
+		}
+		completion_reward = {
+			country_event = nf_mot.35
+		}
+	}
+
+	focus = {
+		id = mot_han_heartaches_by_the_numbers
+		icon = GFX_goal_generic_smoking_cowboy
+		cost = 30
+		x = -3
+		y = 1
+		relative_position_id = mot_han_mojave_standoff
+		prerequisite = {
+			focus = mot_han_mojave_standoff
+		}
+		completion_reward = {
+			country_event = nf_mot.36
+		}
+	}
+
+	focus = {
+		id = mot_han_where_the_heart_knows
+		icon = GFX_goal_NCR_Calhoun_Arizona_Ranger
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_han_heartaches_by_the_numbers
+		mutually_exclusive = {
+			focus = mot_han_the_head_forgets
+		}
+		prerequisite = {
+			focus = mot_han_heartaches_by_the_numbers
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = -0.05
+			if = {
+				limit = {
+					dharma_way_exists = yes
+				}
+				create_or_join_dharma_way = yes
+			}
+			else = {
+				NCR = {
+					ROOT = {
+						grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_han_radio
+		icon = GFX_goal_moj_uto
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = mot_han_where_the_heart_knows
+		prerequisite = {
+			focus = mot_han_where_the_heart_knows
+		}
+		completion_reward = {
+			573 = {
+				add_core_of = MOT
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_han_follower_assistance
+		icon = GFX_goal_NCR_medical_equipment
+		cost = 30
+		x = -2
+		y = 1
+		relative_position_id = mot_han_where_the_heart_knows
+		prerequisite = {
+			focus = mot_han_where_the_heart_knows
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 47
+						state = 67
+						state = 137
+						state = 620
+						state = 939
+					}
+				}
+				add_compliance = 5
+			}
+			add_ideas = mot_han_follower_help
+			hidden_effect = {
+				set_technology = {
+					skilled_medics_tech = 1
+				}
+			}
+			custom_effect_tooltip = skilled_medic_tt
+		}
+	}
+	focus = {
+		id = mot_han_good_fight
+		icon = GFX_goal_NCR_Golden_Ranger
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_han_follower_assistance
+		prerequisite = {
+			focus = mot_han_follower_assistance
+		}
+		prerequisite = {
+			focus = mot_han_radio
+		}
+		completion_reward = {
+			add_ideas = mot_han_the_good_fight
+		}
+	}
+	focus = {
+		id = mot_han_legion_will_come
+		icon = GFX_goal_NCR_Legion_1
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_han_follower_assistance
+		prerequisite = {
+			focus = mot_han_radio
+		}
+		prerequisite = {
+			focus = mot_han_follower_assistance
+		}
+		completion_reward = {
+			252 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						limit_to_border = yes
+					}
+				}
+			}
+			137 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						limit_to_border = yes
+					}
+				}
+			}
+			67 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						limit_to_border = yes
+					}
+				}
+			}
+			620 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						limit_to_border = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = mot_han_against_all_tyrants
+		icon = GFX_goal_NCR_Rangers_Lead_the_War
+		cost = 30
+		x = 1
+		y = 1
+		available = {
+			253 = {
+				OWNER = {
+					OR = {
+						is_dharma_way_member = yes
+						tag = MOT
+						is_subject_of = MOT
+					}
+				}
+			}
+		}
+		relative_position_id = mot_han_good_fight
+		prerequisite = {
+			focus = mot_han_good_fight
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			if = {
+				limit = {
+					NOT = { has_idea = mot_idea_support_from_shady_sands }
+					NOT = { has_idea = mot_idea_support_from_shady_sands_hanlon }
+				}
+				add_ideas = mot_idea_support_from_shady_sands
+			}
+			else_if = {
+				limit = {
+					has_idea = mot_idea_support_from_shady_sands
+					NOT = { has_idea = mot_idea_support_from_shady_sands_hanlon }
+				}
+				swap_ideas = {
+					remove_idea = mot_idea_support_from_shady_sands
+					add_idea = mot_idea_support_from_shady_sands_hanlon
+				}
+			}
+			else = {
+				add_political_power = 50
+			}
+		}
+	}
+
+	focus = {
+		id = mot_han_the_head_forgets
+		icon = GFX_goal_NCR_Moore_Ranger
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_han_heartaches_by_the_numbers
+		mutually_exclusive = {
+			focus = mot_han_where_the_heart_knows
+		}
+		prerequisite = {
+			focus = mot_han_heartaches_by_the_numbers
+		}
+		completion_reward = {
+			add_stability = -0.05
+			add_war_support = 0.05
+			ask_to_join_californian_hegemony = yes
+		}
+	}
+
+	focus = {
+		id = mot_han_deep_distrust
+		icon = GFX_goal_NCR_Raider
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = mot_han_the_head_forgets
+		prerequisite = {
+			focus = mot_han_the_head_forgets
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 47
+						state = 67
+						state = 137
+						state = 620
+						state = 939
+					}
+				}
+				add_resistance = 5
+			}
+			army_experience = 40
+		}
+	}
+	focus = {
+		id = mot_han_no_life_wasted
+		icon = GFX_goal_NCR_Generic_Ranger
+		cost = 30
+		x = 2
+		y = 1
+		relative_position_id = mot_han_the_head_forgets
+		prerequisite = {
+			focus = mot_han_the_head_forgets
+		}
+		completion_reward = {
+			set_temp_variable = { mot_supply_change = -15 }
+			change_mot_supply = yes
+			add_ideas = mot_han_waste_no_live
+		}
+	}
+	focus = {
+		id = mot_han_die_a_hero
+		icon = GFX_goal_NCR_Shi_Shoot
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_han_no_life_wasted
+		prerequisite = {
+			focus = mot_han_deep_distrust
+		}
+		prerequisite = {
+			focus = mot_han_no_life_wasted
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 47
+						state = 67
+						state = 137
+						state = 620
+						state = 939
+					}
+				}
+				add_resistance = -10
+			}
+			swap_ideas = {
+				remove_idea = mot_han_waste_no_live
+				add_idea = mot_han_waste_no_live_2
+			}
+		}
+	}
+	focus = {
+		id = mot_han_vegas_issue
+		icon = GFX_goal_VEG_Wrong_Package
+		cost = 30
+		x = 1
+		y = 1
+		available = {
+			BON = {
+				exists = no
+			}
+		}
+		bypass = {
+			VEG = {
+				all_core_land_owned_by_prev_sphere = yes
+			}
+		}
+		bypass_effect = {
+			VEG = { ROOT = { claim_owned_core_states_of_prev = yes } }
+		}
+		relative_position_id = mot_han_no_life_wasted
+		prerequisite = {
+			focus = mot_han_no_life_wasted
+		}
+		prerequisite = {
+			focus = mot_han_deep_distrust
+		}
+		completion_reward = {
+			VEG = {
+				MOT = {
+					grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_han_for_honorable_service
+		icon = GFX_goal_NCR_Moore_Medals
+		cost = 30
+		x = -1
+		y = 1
+		available = {
+			350 = {
+				OWNER = {
+					is_californian_hegemony_member = yes
+				}
+			}
+			141 = {
+				OWNER = {
+					is_californian_hegemony_member = yes
+				}
+			}
+		}
+		relative_position_id = mot_han_die_a_hero
+		prerequisite = {
+			focus = mot_han_die_a_hero
+		}
+		completion_reward = {
+			country_event = nf_mot.37
+		}
+	}
+
+	focus = {
+		id = mot_han_call_in_favours
+		icon = GFX_goal_generic_helm_riot_alt
+		cost = 30
+		x = 0
+		y = 3
+		available = {
+			has_tech = spec_ops_equipment_tech_4
+		}
+		relative_position_id = mot_han_heartaches_by_the_numbers
+		prerequisite = {
+			focus = mot_han_where_the_heart_knows
+			focus = mot_han_the_head_forgets
+		}
+		completion_reward = {
+			set_technology = {
+				spec_ops_equipment_tech_5 = 1
+			}
+		}
+	}
+
+
+	#####HANLON TREE###########
+
+	focus = {
+		id = mot_caesars_end
+		icon = GFX_goal_RRG_poison_bull
+		cost = 30
+		x = 0
+		y = 7
+		relative_position_id = mot_a_new_dawn
+		available = {
+			OR = {
+				NOT = { country_exists = CES }
+				CES = {
+					is_in_faction_with = MOT
+				}
+				owns_state = 438
+				any_allied_country = {
+					owns_state = 438
+				}
+			}
+		}
+		completion_reward = {
+			add_stability = 0.25
+			every_controlled_state = {
+				add_resistance = -7.5
+			}
+		}
+	}
+
+	focus = {
+		id = mot_deconstruct_the_forts
+		icon = GFX_goal_generic_cities_focus
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_caesars_end
+		prerequisite = {
+			focus = mot_caesars_end
+		}
+		completion_reward = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 552
+						state = 47
+						state = 67
+						state = 137
+						state = 613
+						state = 252
+						state = 620
+						state = 106
+						state = 380
+						state = 500
+						state = 940
+						state = 106
+						state = 46
+						state = 417
+						state = 573
+					}
+					OR = {
+						bunker > 0
+						bunker2 > 0
+					}
+				}
+				if = {
+					limit = {
+						bunker > 0
+					}
+					set_building_level = {
+						type = bunker
+						level = 0
+						province = {
+							all_provinces = yes
+						}
+					}
+				}
+				if = {
+					limit = {
+						bunker2 > 0
+					}
+					set_building_level = {
+						type = bunker2
+						level = 0
+						province = {
+							all_provinces = yes
+						}
+					}
+				}
+
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_convert_arms_workshops
+		icon = GFX_goal_generic_building_focus
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_caesars_end
+		prerequisite = {
+			focus = mot_caesars_end
+		}
+		completion_reward = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						state = 552
+						state = 47
+						state = 67
+						state = 137
+						state = 613
+						state = 252
+						state = 620
+						state = 106
+						state = 380
+						state = 500
+						state = 940
+						state = 106
+						state = 46
+						state = 417
+						state = 573
+					}
+					arms_factory > 2
+				}
+				remove_building = {
+					type = arms_factory
+					level = 2
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_integrate_the_south
+		icon = GFX_goal_generic_ideological_fury_focus
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_convert_arms_workshops
+		prerequisite = {
+			focus = mot_deconstruct_the_forts
+			focus = mot_convert_arms_workshops
+		}
+		bypass = {
+			67 = {
+				is_core_of = MOT
+			}
+			47 = {
+				is_core_of = MOT
+			}
+		}
+		completion_reward = {
+			add_state_core = 67
+			add_state_core = 47
+		}
+	}
+
+	focus = {
+		id = mot_integrate_the_north
+		icon = GFX_goal_generic_jet
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_deconstruct_the_forts
+		prerequisite = {
+			focus = mot_deconstruct_the_forts
+			focus = mot_convert_arms_workshops
+		}
+		bypass = {
+			613 = {
+				is_core_of = MOT
+			}
+			380 = {
+				is_core_of = MOT
+			}
+		}
+		completion_reward = {
+			add_state_core = 613
+			add_state_core = 380
+		}
+	}
+
+	focus = {
+		id = mot_integrate_the_center
+		icon = GFX_goal_generic_water
+		cost = 30
+		x = -1
+		y = 1
+		relative_position_id = mot_deconstruct_the_forts
+		prerequisite = {
+			focus = mot_deconstruct_the_forts
+			focus = mot_convert_arms_workshops
+		}
+		bypass = {
+			137 = {
+				is_core_of = MOT
+			}
+			552 = {
+				is_core_of = MOT
+			}
+		}
+		completion_reward = {
+			add_state_core = 137
+			add_state_core = 552
+		}
+	}
+
+	focus = {
+		id = mot_what_we_worked_for
+		icon = GFX_goal_generic_NCR_diplomatic_focus
+		cost = 30
+		x = -3
+		y = 1
+		relative_position_id = mot_integrate_the_center
+		prerequisite = {
+			focus = mot_integrate_the_center
+		}
+		prerequisite = {
+			focus = mot_integrate_the_north
+		}
+		prerequisite = {
+			focus = mot_integrate_the_south
+		}
+		completion_reward = {
+			NCR = {
+				add_political_power = 150
+				add_timed_idea = {
+					idea = mot_victory_in_the_mojave
+					days = 365
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_monuments_for_heroes
+		icon = GFX_goal_generic_dam
+		cost = 30
+		x = 3
+		y = 1
+		relative_position_id = mot_integrate_the_center
+		prerequisite = {
+			focus = mot_integrate_the_center
+		}
+		prerequisite = {
+			focus = mot_integrate_the_north
+		}
+		prerequisite = {
+			focus = mot_integrate_the_south
+		}
+		completion_reward = {
+			613 = {
+				add_state_modifier = {
+					modifier = { local_building_slots = 3 }
+				}
+			}
+			set_temp_variable = { caps_to_add = -200 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = mot_frontier_no_more
+		icon = GFX_goal_generic_outpost
+		cost = 30
+		x = 5
+		y = 1
+		relative_position_id = mot_integrate_the_center
+		prerequisite = {
+			focus = mot_integrate_the_center
+		}
+		prerequisite = {
+			focus = mot_integrate_the_north
+		}
+		prerequisite = {
+			focus = mot_integrate_the_south
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 552
+						state = 47
+						state = 67
+						state = 137
+						state = 613
+						state = 252
+						state = 620
+						state = 106
+						state = 380
+						state = 500
+						state = 940
+						state = 106
+						state = 46
+						state = 417
+						state = 573
+					}
+				}
+				add_state_modifier = {
+					modifier = { army_speed_factor_for_controller = 0.1 }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_civilian_rule
+		icon = GFX_goal_food_various_vegetables
+		cost = 30
+		x = -5
+		y = 1
+		relative_position_id = mot_integrate_the_center
+		prerequisite = {
+			focus = mot_integrate_the_center
+		}
+		prerequisite = {
+			focus = mot_integrate_the_north
+		}
+		prerequisite = {
+			focus = mot_integrate_the_south
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = mot_idea_pacification_not_emancipation
+				}
+				remove_ideas = mot_idea_pacification_not_emancipation
+			}
+			if = {
+				limit = {
+					has_idea = mot_idea_pacification_not_emancipation_2
+				}
+				remove_ideas = mot_idea_pacification_not_emancipation_2
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 552
+						state = 47
+						state = 67
+						state = 137
+						state = 613
+						state = 252
+						state = 620
+						state = 106
+						state = 380
+						state = 500
+						state = 940
+						state = 106
+						state = 46
+						state = 417
+						state = 573
+					}
+				}
+				add_state_modifier = {
+					modifier = {
+						recruitable_population_factor = 0.1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = mot_state_of_mojave
+		icon = GFX_goal_NCR_MojaveOutpost
+		cost = 30
+		x = 1
+		y = 1
+		relative_position_id = mot_civilian_rule
+		prerequisite = {
+			focus = mot_civilian_rule
+		}
+		prerequisite = {
+			focus = mot_what_we_worked_for
+		}
+		mutually_exclusive = {
+			focus = mot_integration_of_the_mojave_territories
+		}
+		available = {
+			has_completed_focus = mot_a_new_dawn
+		}
+		completion_reward = {
+			set_cosmetic_tag = MOT_state
+		}
+	}
+
+	focus = {
+		id = mot_integration_of_the_mojave_territories
+		icon = GFX_goal_NCR_Council_Hill
+		cost = 30
+		available = {
+			NCR = {
+				exists = yes
+			}
+		}
+		x = 1
+		y = 1
+		relative_position_id = mot_monuments_for_heroes
+		prerequisite = {
+			focus = mot_monuments_for_heroes
+		}
+		prerequisite = {
+			focus = mot_frontier_no_more
+		}
+		mutually_exclusive = {
+			focus = mot_state_of_mojave
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = { is_core_of = MOT }
+				add_core_of = NCR
+			}
+			every_owned_state = {
+				set_state_flag = do_not_exodus
+			}
+
+			NCR = { change_tag_from = MOT }
+			NCR = {
+				annex_country = {
+					target = MOT
+					transfer_troops = yes
+				}
+
+				every_owned_state = {
+					clr_state_flag = do_not_exodus
+				}
+			}
+		}
+	}
+
+	#focus = {
+	#	id = mot_intervene_in_california
+	#	icon = GFX_goal_NCR_Golden_Ranger
+	#	cost = 30
+	#	x = -2
+	#	y = 1
+	#	ai_will_do = {
+	#		factor = 100
+	#	}
+	#	relative_position_id = mot_a_new_dawn
+	#	mutually_exclusive = {
+	#		focus = mot_ride_out_the_storm
+	#	}
+	#	prerequisite = {
+	#		focus = mot_a_new_dawn
+	#		focus = mot_oliv_emergency
+	#		focus = mot_han_mojave_standoff
+	#	}
+	#	completion_reward = {
+	#		custom_effect_tooltip = mot_support_ncr_partner_tt
+	#		if = {
+	#			limit = {
+	#				has_country_leader = {
+	#					character = MOT_josh_hanlon
+	#					ruling_only = yes
+	#				}
+	#			}
+	#			hidden_effect = {
+	#				d_join_californian_hegemony = yes
+	#				diplomatic_relation = {
+	#					country = NCR
+	#					relation = non_aggression_pact
+	#					active = yes
+	#				}
+	#				diplomatic_relation = {
+	#					country = NCR
+	#					relation = military_access
+	#					active = yes
+	#				}
+	#			}
+	#			declare_war_on = {
+	#				target = BON
+	#				type = annex_everything
+	#			}
+	#			#declare_war_on = {
+	#			#	target = RDS
+	#			#}
+	#		}
+	#		else_if = {
+	#			limit = {
+	#				has_country_leader = {
+	#					character = MOT_general_lee_oliver
+	#					ruling_only = yes
+	#				}
+	#			}
+	#			hidden_effect = {
+	#				diplomatic_relation = {
+	#					country = RDS
+	#					relation = non_aggression_pact
+	#					active = yes
+	#				}
+	#				diplomatic_relation = {
+	#					country = RDS
+	#					relation = military_access
+	#					active = yes
+	#				}
+	#			}
+	#			declare_war_on = {
+	#				target = NCR
+	#			}
+	#			declare_war_on = {
+	#				target = BON
+	#			}
+	#		}
+	#		else_if = {
+	#			limit = {
+	#				has_country_leader = {
+	#					character = MOT_julie_farkas
+	#					ruling_only = yes
+	#				}
+	#			}
+	#			hidden_effect = {
+	#				create_or_join_dharma_way = yes
+	#				diplomatic_relation = {
+	#					country = BON
+	#					relation = non_aggression_pact
+	#					active = yes
+	#				}
+	#				diplomatic_relation = {
+	#					country = BON
+	#					relation = military_access
+	#					active = yes
+	#				}
+	#			}
+	#			declare_war_on = {
+	#				target = NCR
+	#				type = annex_everything
+	#			}
+	#			#declare_war_on = {
+	#			#	target = RDS
+	#			#	type = annex_everything
+	#			#}
+	#		}
+	#	}
+	#}
+
+	#focus = {
+	#	id = mot_ride_out_the_storm
+	#	icon = GFX_goal_NCR_Triumph
+	#	cost = 30
+	#	x = 2
+	#	y = 1
+	#	#ai_will_do = {
+	#	#	factor = 40
+	#	#}
+	#	relative_position_id = mot_a_new_dawn
+	#	mutually_exclusive = {
+	#		focus = mot_intervene_in_california
+	#	}
+	#	prerequisite = {
+	#		focus = mot_a_new_dawn
+	#		focus = mot_oliv_emergency
+	#		focus = mot_han_mojave_standoff
+	#	}
+	#	completion_reward = {
+	#		add_stability = 0.15
+	#		custom_effect_tooltip = mot_remain_neutral_tt
+	#		set_country_flag = MOT_kept_neutrality
+	#	}
+	#}
 
 	# Hanlon / Supply Unique
 
@@ -2638,6 +4833,39 @@ focus_tree = {
 				remove_idea = mot_idea_support_from_shady_sands
 				add_idea = mot_idea_support_from_shady_sands_hanlon
 			}
+		}
+	}
+
+	focus = {
+		id = mot_skim_settlement_supply
+		icon = GFX_goal_generic_supplies_focus
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_operation_bastion
+		}
+		x = -1
+		y = 1
+		relative_position_id = mot_operation_bastion
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 47
+						state = 67
+						state = 137
+						state = 620
+						state = 939
+					}
+				}
+				add_resistance = 5.5
+			}
+			set_temp_variable = { mot_supply_change = 80 }
+			change_mot_supply = yes
 		}
 	}
 
@@ -2766,6 +4994,35 @@ focus_tree = {
 	}
 
 	focus = {
+		id = mot_a_secret_most_profound
+		icon = GFX_goal_MOT_Platinum_Chip
+		cost = 30
+		available = {
+			NOT = {
+				has_country_flag = mot_crisis_in_california
+			}
+		}
+		prerequisite = {
+			focus = mot_ncrs_finest
+		}
+		x = 1
+		y = 1
+		relative_position_id = mot_ncrs_finest
+		bypass = {
+			VEG = {
+				OR = {
+					has_completed_focus = veg_platinumchip
+					NOT = { has_country_leader = { character = VEG_mr_house } }
+					VEG = { exists = no }
+				}
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = mot_a_secret_most_profound_tt
+		}
+	}
+
+	focus = {
 		id = mot_operational_security
 		icon = GFX_goal_NCR_Patrol
 		cost = 30
@@ -2788,4 +5045,134 @@ focus_tree = {
 			# Idea that contrasts Operational Flexibility focus
 		}
 	}
+
+	#### LONG MARCH HOME ####
+
+	#focus = {
+	#	id = mot_the_long_march_home
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	x = 2
+	#	y = 6
+	#	relative_position_id = mot_operation_sunburst
+	#	mutually_exclusive = {
+	#		focus = mot_victory_at_the_dam
+	#	}
+	#	available = {
+	#		custom_trigger_tooltip = {
+	#			tooltip = mot_long_march_home_trig
+	#			always = no
+	#		}
+	#	}
+	#	completion_reward = {
+	#		custom_effect_tooltip = mot_long_march_home_tt
+	#		hidden_effect = { mark_focus_tree_layout_dirty = yes }
+	#	}
+	#}
+
+	## Intro Fluff ##
+
+	#focus = {
+	#	id = mot_the_nipton_redoubt
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	x = -2
+	#	y = 2
+	#	relative_position_id = mot_the_long_march_home
+	#	allow_branch = {
+	#		always = no
+	#	}
+	#	available = {
+	#		has_completed_focus = mot_the_long_march_home
+	#	}
+	#	completion_reward = {
+	#
+	#	}
+	#}
+	#
+	#focus = {
+	#	id = mot_crisis_of_faith
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_the_nipton_redoubt
+	#	}
+	#	x = -2
+	#	y = 1
+	#	relative_position_id = mot_the_nipton_redoubt
+	#	completion_reward = {
+	#
+	#	}
+	#}
+	#
+	#focus = {
+	#	id = mot_mojave_reauth_act
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_the_nipton_redoubt
+	#	}
+	#	x = 2
+	#	y = 1
+	#	relative_position_id = mot_the_nipton_redoubt
+	#	completion_reward = {
+	#
+	#	}
+	#}
+
+	## Army Stuff ##
+
+	#focus = {
+	#	id = mot_militarisation_of_nipton
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_crisis_of_faith
+	#	}
+	#	prerequisite = {
+	#		focus = mot_mojave_reauth_act
+	#	}
+	#	x = -2
+	#	y = 1
+	#	relative_position_id = mot_crisis_of_faith
+	#	completion_reward = {
+	#
+	#	}
+	#}
+	#
+	#focus = {
+	#	id = mot_outpost_protocals
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_crisis_of_faith
+	#	}
+	#	prerequisite = {
+	#		focus = mot_mojave_reauth_act
+	#	}
+	#	x = 2
+	#	y = 1
+	#	relative_position_id = mot_crisis_of_faith
+	#	completion_reward = {
+	#
+	#	}
+	#}
+	#
+	#focus = {
+	#	id = mot_oddballs_and_misfits
+	#	icon = GFX_goal_NCR_Long_march
+	#	cost = 30
+	#	prerequisite = {
+	#		focus = mot_crisis_of_faith
+	#	}
+	#	prerequisite = {
+	#		focus = mot_mojave_reauth_act
+	#	}
+	#	x = 2
+	#	y = 1
+	#	relative_position_id = mot_mojave_reauth_act
+	#	completion_reward = {
+	#
+	#	}
+	#}
 }

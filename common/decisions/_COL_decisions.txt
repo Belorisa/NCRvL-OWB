@@ -107,9 +107,9 @@ col_coloradan_powderkeg_decisions = {
 				GLW = {
 					country_event = nf_glowbugs_refugee.0
 				}
-				BLC = {
-					country_event = nf_blc_beacons.5
-				}
+				# BLC = {
+				# 	country_event = nf_blc_beacons.5
+				# }
 			}
 			#set_global_flag = colorado_war_flag
 			if = {

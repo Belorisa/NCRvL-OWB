@@ -1,0 +1,4626 @@
+#####################################################
+#			   Glowbugs Focus Tree					#
+#			Written by McGebe and Zusk				#
+#####################################################
+focus_tree = {
+	id = glowbugs_nf
+	country = {
+		factor = 0
+		modifier = {
+			add = 20
+			tag = GLW
+		}
+	}
+	continuous_focus_position = {
+		x = 0
+		y = 0
+	}
+	######### Starting Tree
+	focus = {
+		id = glw_stitches_and_patches
+		icon = GFX_goal_generic_the_dipping
+		cost = 7
+		x = 12
+		y = 0
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_stitches_and_patches entered"
+			}
+			country_event = nf_glowbugs.2
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_stitches_and_patches exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_smoldering_ruins
+		icon = GFX_goal_pal_burn_the_city
+		cost = 7
+		prerequisite = {
+			focus = glw_stitches_and_patches
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_stitches_and_patches
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_smoldering_ruins entered"
+			}
+			country_event = nf_glowbugs.1
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_smoldering_ruins exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_uneasy_alliance
+		icon = GFX_goal_COL_BLC_Diplo_Flag
+		cost = 7
+		prerequisite = {
+			focus = glw_smoldering_ruins
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_smoldering_ruins
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_uneasy_alliance entered"
+			}
+			country_event = nf_glowbugs.3
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_uneasy_alliance exited"
+			}
+		}
+	}
+	###Baby industry
+
+	focus = {
+		id = glw_ghoulish_industry
+		icon = GFX_goal_mutant_supremacy
+		cost = 30
+		prerequisite = {
+			focus = glw_uneasy_alliance
+		}
+		available = {
+			always = no
+		}
+		x = -7
+		y = 1
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ghoulish_industry entered"
+			}
+			310 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ghoulish_industry exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_deradiation_effort
+		icon = GFX_goal_generic_hazard_radiological_2
+		cost = 30
+		prerequisite = {
+			focus = glw_ghoulish_industry
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_ghoulish_industry
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_deradiation_effort entered"
+			}
+			310 = {
+				add_manpower = 2700
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = water_generator
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_deradiation_effort exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_normie_targeted_scavange_hunts
+		icon = GFX_goal_generic_scrap_metal
+		cost = 30
+		prerequisite = {
+			focus = glw_ghoulish_industry
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_ghoulish_industry
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_normie_targeted_scavange_hunts entered"
+			}
+			310 = {
+				add_manpower = 2700
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = metal_generator
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_normie_targeted_scavange_hunts exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_priest_and_electrican
+		icon = GFX_goal_generic_electricity_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_ghoulish_industry
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_ghoulish_industry
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_priest_and_electrican entered"
+			}
+			310 = {
+				add_manpower = 2700
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = electricity_generator
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_priest_and_electrican exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_masters_of_scavenging
+		icon = GFX_goal_BOS_outsider_recruitment
+		cost = 30
+		prerequisite = {
+			focus = glw_deradiation_effort
+			focus = glw_normie_targeted_scavange_hunts
+			focus = glw_priest_and_electrican
+		}
+		available = {
+			has_idea =  glw_scavengers_of_boulder2
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_deradiation_effort
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_masters_of_scavenging entered"
+			}
+			if = {
+				limit = {
+					has_idea = glw_scavengers_of_boulder
+				}
+				swap_ideas = {
+					add_idea = glw_scavengers_of_boulder2
+					remove_idea = glw_scavengers_of_boulder
+				}
+			}
+			else = {
+				swap_ideas = {
+					add_idea = glw_scavengers_of_boulder3
+					remove_idea = glw_scavengers_of_boulder2
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_masters_of_scavenging exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_multifunctional_workbenches
+		icon = GFX_goal_generic_workshop
+		cost = 30
+		prerequisite = {
+			focus = glw_deradiation_effort
+			focus = glw_normie_targeted_scavange_hunts
+			focus = glw_priest_and_electrican
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_normie_targeted_scavange_hunts
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_multifunctional_workbenches entered"
+			}
+			custom_effect_tooltip = glw_multifunctional_workbenches_tt
+			hidden_effect = {
+				set_temp_variable = {
+					glw_gens = 0
+				}
+				every_controlled_state = {
+					add_to_temp_variable = {
+						glw_gens = building_level@metal_generator
+					}
+					add_to_temp_variable = {
+						glw_gens = building_level@water_generator
+					}
+					add_to_temp_variable = {
+						glw_gens = building_level@electricity_generator
+					}
+				}
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = glw_gens
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_multifunctional_workbenches exited"
+			}
+		}
+	}
+	###Baby War
+
+	focus = {
+		id = glw_homeguard_development
+		icon = GFX_goal_mutant_war_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_uneasy_alliance
+		}
+				available = {
+			always = no
+		}
+		x = 7
+		y = 1
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_homeguard_development entered"
+			}
+			army_experience = 50
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_homeguard_development exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_purchase_moletown_mines
+		icon = GFX_goal_generic_grenade_launcher
+		cost = 30
+		prerequisite = {
+			focus = glw_homeguard_development
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_homeguard_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_purchase_moletown_mines entered"
+			}
+			add_tech_bonus = {
+				name = glw_purchase_moletown_mines
+				bonus = 0.4
+				uses = 2
+				category = support_demolitions_tech_category
+			}
+			add_equipment_to_stockpile = {
+				type = demolitions_equipment_1
+				amount = 150
+				producer = BLC
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_purchase_moletown_mines exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_acquire_yampan_heavy_arms
+		icon = GFX_goal_generic_smg_fo4
+		cost = 30
+		prerequisite = {
+			focus = glw_homeguard_development
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_homeguard_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_acquire_yampan_heavy_arms entered"
+			}
+			add_tech_bonus = {
+				name = glw_acquire_yampan_heavy_arms
+				bonus = 0.4
+				uses = 2
+				category = support_fireteam_tech_category
+			}
+			add_equipment_to_stockpile = {
+				type = fireteam_equipment_1
+				amount = 150
+				producer = YMP
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_acquire_yampan_heavy_arms exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_knights_of_glow
+		icon = GFX_goal_max_contact_midwest
+		cost = 30
+		prerequisite = {
+			focus = glw_homeguard_development
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_homeguard_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knights_of_glow entered"
+			}
+			set_technology = {
+				power_armour_tech_level_tribal = 1
+				power_armour_tech_level_settler = 1
+			}
+			set_technology = {
+				midwest_pa_unlock_tech = 1
+			}
+			hidden_effect = {
+				load_oob = GLW_knights_of_the_glow
+			}
+			effect_tooltip = {
+				568 = {
+					custom_effect_tooltip = GLW_knights_of_the_glow_tt
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knights_of_glow exited"
+			}
+			custom_effect_tooltip = oregon_cannibal_new_line
+			add_corps_commander_role = {
+				character = GLW_JACKSON
+				skill = 4
+				traits = {
+					strong_trait
+					intelligent_trait
+					pain_train_trait
+				}
+				attack_skill = 5
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+			}
+			custom_effect_tooltip = GLW_JACKSON_CHARACTER_TT
+		}
+	}
+	focus = {
+		id = glw_army_of_ghouls
+		icon = GFX_goal_ghoul_generic_body
+		cost = 30
+		prerequisite = {
+			focus = glw_purchase_moletown_mines
+			focus = glw_acquire_yampan_heavy_arms
+			focus = glw_knights_of_glow
+		}
+		x = -1
+		y = 2
+		relative_position_id = glw_homeguard_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_army_of_ghouls entered"
+			}
+			add_ideas = ghoul_idea_ghoul_army
+			set_division_template_cap = {
+				division_template = "Local Hordes"
+				division_cap = 12
+			}
+			hidden_effect = {
+				set_temp_variable = {
+					modify_unit_cap = 4
+				}
+				add_to_variable = {
+					GLW_DIVISION_CAP_GHOULS = modify_unit_cap
+				}
+				set_division_template_cap = {
+					division_template = "Glowing Boys"
+					division_cap = GLW_DIVISION_CAP_GHOULS
+				}
+			}
+			custom_effect_tooltip = glw_modify_ghoul_cap
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_army_of_ghouls exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_supporting_normies
+		icon = GFX_goal_generic_human_warriors
+		cost = 30
+		prerequisite = {
+			focus = glw_purchase_moletown_mines
+			focus = glw_acquire_yampan_heavy_arms
+			focus = glw_knights_of_glow
+		}
+		x = 1
+		y = 2
+		relative_position_id = glw_homeguard_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_army_of_ghouls entered"
+			}
+			add_ideas = ghoul_idea_normie_support
+			set_division_template_cap = {
+				division_template = "Boulder Scavengers"
+				division_cap = 12
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_army_of_ghouls exited"
+			}
+		}
+	}
+	###Political Base Tree
+	focus = {
+		id = glw_refugee_crisis
+		icon = GFX_goal_ghoul_head
+		cost = 30
+		prerequisite = {
+			focus = glw_uneasy_alliance
+		}
+		available = {
+			has_country_flag = glw_refugee_crisis_flag
+			always = no
+		}
+		
+		x = 0
+		y = 1
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_refugee_crisis entered"
+			}
+			add_stability = -0.2			#Ghoul refugee crisis at the start of the Houndswar. Event that both GLW and BLC will get, people escaping from the war. Basically ghouls leaving LUM, BAG and WHD lands and escaping into BLC and GLW lands. Event triggered externally.
+			activate_mission = GLW_refugee_wave_mission
+			custom_effect_tooltip = spacer_tt
+			add_dynamic_modifier = {
+				modifier = refugee_crisis_GLW_dynamic_modifier
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_refugee_crisis exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_silent_dog
+		icon = GFX_goal_focus_stitches
+		cost = 30
+		prerequisite = {
+			focus = glw_refugee_crisis
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.049
+				}
+			}
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_refugee_crisis
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_silent_dog entered"
+			}
+			country_event = nf_glowbugs_refugee.9			#Event about Stitches handling the situation personally, as a hero. Letting everybody in, Black Canyon nervous.
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = -0.05
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_silent_dog exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_control_from_pinned_position
+		icon = GFX_goal_focus_patches
+		cost = 30
+		prerequisite = {
+			focus = glw_refugee_crisis
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.049
+				}
+			}
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_refugee_crisis
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_control_from_pinned_position entered"
+			}
+			country_event = nf_glowbugs_refugee.10			#Event about Patches handling the situation as a great organizer. Keeping the radicals out, Black Canyon happy.
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = 0.05
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_control_from_pinned_position exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_reinforce_border
+		icon = GFX_goal_generic_outpost
+		cost = 30
+		prerequisite = {
+			focus = glw_silent_dog
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_silent_dog
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reinforce_border entered"
+			}
+			add_ideas = glw_closed_borders
+			add_to_variable = {
+				var = GLW_closed_border_modifier
+				value = 1
+			}
+			update_GLW_refugees = yes
+			custom_effect_tooltip = spacer_tt
+			every_owned_state = {
+				limit = {
+					any_neighbor_state = {
+						OWNER = {
+							OR = {
+								original_tag = LUM
+								is_subject_of = LUM
+								is_in_faction_with = LUM
+								has_war_with = LUM
+							}
+						}
+					}
+				}
+				hidden_effect = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+							level < 1
+						}
+						instant_build = yes
+					}
+				}
+				custom_effect_tooltip = build_outposts_alongside_border
+			}
+			custom_effect_tooltip = spacer_tt
+			unlock_decision_tooltip = GLW_build_east_wall
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reinforce_border exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_neckbreak_integration
+		icon = GFX_goal_mutant_self_management
+		cost = 30
+		prerequisite = {
+			focus = glw_control_from_pinned_position
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_MORE_REFUGEE_5K
+				check_variable = {
+					var = GLW_REFUGEE_COUNTER
+					value = 5000
+					compare = greater_than_or_equals
+				}
+			}
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_control_from_pinned_position
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_neckbreak_integration entered"
+			}
+			add_stability = -0.10
+			add_to_temp_variable = {
+				var = GLW_REFUGEE_COUNTER_ADD
+				value = -1800
+			}
+			add_to_variable = {
+				var = GLW_REFUGEE_COUNTER
+				value = GLW_REFUGEE_COUNTER_ADD
+				tooltip = GLW_REFUGEE_COUNTER_REMOVE_TT
+			}
+			310 = {
+				add_manpower = 1300
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			355 = {
+				add_manpower = 450
+				add_extra_state_shared_building_slots = 1
+			}
+			568 = { add_manpower = 50 }
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_neckbreak_integration exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_handling_xenophobia
+		icon = GFX_goal_mutant_supremacy
+		cost = 30
+		prerequisite = {
+			focus = glw_reinforce_border
+			focus = glw_neckbreak_integration
+		}
+		x = 0
+		y = 3
+		relative_position_id = glw_refugee_crisis
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_handling_xenophobia entered"
+			}
+			add_stability = 0.1
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_handling_xenophobia exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_fireflies_in_the_garden
+		icon = GFX_goal_ghoul_glowing_one
+		cost = 30
+		prerequisite = {
+			focus = glw_handling_xenophobia
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_handling_xenophobia
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fireflies_in_the_garden entered"
+			}
+			add_manpower = 700
+			#Eh?
+			#custom_effect_tooltip = add_manpower_if_stitches_add_local_state_manpower_if_patches_based_on_handling_the_crisis
+			hidden_effect = {
+				set_temp_variable = {
+					modify_unit_cap = 3
+				}
+				add_to_variable = {
+					GLW_DIVISION_CAP_GHOULS = modify_unit_cap
+				}
+				set_division_template_cap = {
+					division_template = "Glowing Boys"
+					division_cap = GLW_DIVISION_CAP_GHOULS
+				}
+			}
+			custom_effect_tooltip = glw_modify_ghoul_cap
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fireflies_in_the_garden exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_tinder_for_firestorm
+		icon = GFX_goal_1_fire
+		cost = 30
+		prerequisite = {
+			focus = glw_silent_dog
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.049
+				}
+			}
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_silent_dog
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_tinder_for_firestorm entered"
+			}
+			#Eh?
+			#custom_effect_tooltip = unlock_decisions_to_stockpile_weapons_and_offmap_arms_factories_in_secret_bop_decision
+			set_temp_variable = {
+				GLW_MFD_donations_temp = 1
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_MFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_MFD_donations_temp = -1
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_tinder_for_firestorm exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_sweeping_up_pyre
+		icon = GFX_goal_generic_regular_firearms_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_tinder_for_firestorm
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES_2
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.349
+				}
+			}
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_tinder_for_firestorm
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_sweeping_up_pyre entered"
+			}
+			set_temp_variable = {
+				GLW_MFD_donations_temp = 2
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_MFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_MFD_donations_temp = -2
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_sweeping_up_pyre exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_the_bark
+		icon = GFX_goal_TIM_patch_dog_care
+		cost = 30
+		prerequisite = {
+			focus = glw_silent_dog
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.049
+				}
+			}
+		}
+		x = -1
+		y = 2
+		relative_position_id = glw_silent_dog
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_bark entered"
+			}
+			BLC = { country_event = nf_glowbugs_refugee.12 }			#Event about Stitches demanding Black Canyon assistance. They can accept while losing face (-people party pop and temp debuff) or say no, unlocking next focus (and getting PP).
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs_refugee.12.a
+			custom_effect_tooltip = spacer_tt
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = -0.2
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_bark exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_the_bite
+		icon = GFX_goal_CES_beast_handling
+		cost = 30
+		prerequisite = {
+			focus = glw_the_bark
+		}
+		available = {
+			has_country_flag = blc_refuse_petition
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.049
+				}
+			}
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_the_bark
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_bite entered"
+			}
+			BLC = { country_event = nf_glowbugs.18 } #Event about Stitches raiding Black Canyon lands. Taking equipment or more.
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs.18.a
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_bite exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_creates_fallen_from_back_off_brahmin
+		icon = GFX_goal_brahmin_cart
+		cost = 30
+		prerequisite = {
+			focus = glw_the_bark
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.049
+				}
+			}
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_the_bark
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_creates_fallen_from_back_off_brahmin entered"
+			}
+			custom_effect_tooltip = glw_creates_fallen_from_back_off_brahmin_tt
+			set_temp_variable = {
+				GLW_composites_temp = 3
+			}
+			set_temp_variable = {
+				GLW_advanced_temp = 5
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_COMPOSITES_ADD_tooltip
+			custom_effect_tooltip = GLW_ADVANCED_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_composites_temp = -3
+				}
+				set_temp_variable = {
+					BLC_advanced_temp = -5
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_creates_fallen_from_back_off_brahmin exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_loyalty_to_whom
+		icon = GFX_goal_poseidon_poster
+		cost = 30
+		prerequisite = {
+			focus = glw_control_from_pinned_position
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.049
+				}
+			}
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_control_from_pinned_position
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_loyalty_to_whom entered"
+			}
+			#country_event = nf_glowbugs.?			#Loyalty to the ghouls or loyalty to Canyonites? Why not both?
+			set_temp_variable = {
+				GLW_IFD_donations_temp = 1
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_IFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_IFD_donations_temp = -1
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_loyalty_to_whom exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_friends_with_benefits
+		icon = GFX_goal_generic_focus_magazine_lal_married_a_robot
+		cost = 30
+		prerequisite = {
+			focus = glw_loyalty_to_whom
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES_2
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.349
+				}
+			}
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_loyalty_to_whom
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_friends_with_benefits entered"
+			}
+			set_temp_variable = {
+				GLW_IFD_donations_temp = 2
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_IFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_IFD_donations_temp = -2
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_friends_with_benefits exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_bitter_honey
+		icon = GFX_goal_generic_honey
+		cost = 30
+		prerequisite = {
+			focus = glw_control_from_pinned_position
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.049
+				}
+			}
+		}
+		x = 1
+		y = 2
+		relative_position_id = glw_control_from_pinned_position
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bitter_honey entered"
+			}
+			BLC = { country_event = nf_glowbugs_refugee.13 }			#Pleading help from the Penitentiary. If they accept they got people bonus only for some caps, if they refuse their opinion will tank.
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs_refugee.13.a
+			custom_effect_tooltip = spacer_tt
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = 0.2
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bitter_honey exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_leash_we_know
+		icon = GFX_goal_BRK_slave_rights
+		cost = 30
+		prerequisite = {
+			focus = glw_bitter_honey
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.049
+				}
+			}
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_bitter_honey
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_leash_we_know entered"
+			}
+			custom_effect_tooltip = glw_leash_we_know_tt
+
+			set_temp_variable = {
+				GLW_composites_temp = -3
+			}
+			set_temp_variable = {
+				GLW_advanced_temp = -5
+			}
+			set_temp_variable = {
+				GLW_MFD_donations_temp = 3
+			}
+			set_temp_variable = {
+				GLW_IFD_donations_temp = 3
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_COMPOSITES_ADD_tooltip
+			custom_effect_tooltip = GLW_ADVANCED_ADD_tooltip
+			custom_effect_tooltip = GLW_MFD_DONATIONS_ADD_tooltip
+			custom_effect_tooltip = GLW_IFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_composites_temp = 3
+				}
+				set_temp_variable = {
+					BLC_advanced_temp = 5
+				}
+				set_temp_variable = {
+					BLC_MFD_donations_temp = -3
+				}
+				set_temp_variable = {
+					BLC_IFD_donations_temp = -3
+				}
+				change_GLW_resource_tax = yes
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_leash_we_know exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_bratting_rights
+		icon = GFX_icon_caps
+		cost = 30
+		prerequisite = {
+			focus = glw_bitter_honey
+		}
+		available = {
+			has_country_flag = blc_accepted_petition
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.049
+				}
+			}
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_bitter_honey
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bratting_rights entered"
+			}
+			BLC = { country_event = nf_glowbugs.19 }
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs.19.a
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bratting_rights exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_our_people_pleaser
+		icon = GFX_goal_generic_slave_mutant
+		cost = 30
+		prerequisite = {
+			focus = glw_creates_fallen_from_back_off_brahmin
+		}
+		available = {
+			has_country_leader = {
+				character = GLW_STITCHES
+				ruling_only = yes
+			}
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_creates_fallen_from_back_off_brahmin
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_our_people_pleaser entered"
+			}
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = GLW_PATCHES_CULTURAL_ADVISOR
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_our_people_pleaser exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_fateful_night
+		icon = GFX_goal_cmc_another_night_to_remember
+		cost = 30
+		prerequisite = {
+			focus = glw_creates_fallen_from_back_off_brahmin
+			focus = glw_leash_we_know
+		}
+		x = 0
+		y = 5
+		relative_position_id = glw_refugee_crisis
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fateful_night entered"
+			}
+			country_event = nf_glowbugs_negotiate_treaty.1
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fateful_night exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_stitches_dominance
+		icon = GFX_goal_focus_stitches
+		cost = 30.00
+		prerequisite = { focus = glw_fateful_night }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_STITCHES_2
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value < -0.349
+				}
+			}
+		}
+		mutually_exclusive = { focus = glw_perfect_harmony focus = glw_patches_dominance }
+		x = -2
+		y = 1
+		relative_position_id = glw_fateful_night
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_stitches_dominance entered"
+			}
+			if = {
+				limit = {
+					NOT = { has_government = people }
+				}
+				set_politics = {
+					ruling_party = people
+					elections_allowed = no
+				}
+			}
+			hidden_effect = {
+				set_popularities = {
+					people = 65
+					elites = 10
+					intellectuals = 0
+					ruler = 25
+				}
+			}
+			remove_power_balance = {
+				id = GLW_rivalry_of_close_ones_balance
+			}
+			add_country_leader_trait = col_stitches_trait
+			310 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_stitches_dominance exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_perfect_harmony
+		icon = GFX_goal_generic_generic_diplomatic_focus
+		cost = 30.00
+		prerequisite = { focus = glw_fateful_night }
+		available = {
+			is_power_balance_in_range = {
+				id = GLW_rivalry_of_close_ones_balance
+				range = GLW_rivalry_of_close_ones_balance_balanced
+			}
+		}
+		mutually_exclusive = { focus = glw_stitches_dominance focus = glw_patches_dominance }
+		x = 0
+		y = 1
+		relative_position_id = glw_fateful_night
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_perfect_harmony entered"
+			}
+			remove_power_balance = {
+				id = GLW_rivalry_of_close_ones_balance
+			}
+			if = {
+				limit = {
+					NOT = { has_government = people }
+				}
+				set_politics = {
+					ruling_party = people
+					elections_allowed = no
+				}
+			}
+			hidden_effect = {
+				set_popularities = {
+					people = 100
+					elites = 0
+					intellectuals = 0
+					ruler = 0
+				}
+			}
+			GLW_COUPLE = {
+				promote_character = {
+					Ideology = peoples_militia
+				}
+				add_country_leader_trait = col_stitches_trait
+				add_country_leader_trait = col_patches_trait
+			}
+			310 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_perfect_harmony exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_patches_dominance
+		icon = GFX_goal_focus_patches
+		cost = 30.00
+		prerequisite = { focus = glw_fateful_night }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = GLW_BOP_PATCHES_2
+				power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value > 0.349
+				}
+			}
+		}
+		mutually_exclusive = { focus = glw_stitches_dominance focus = glw_perfect_harmony }
+		x = 2
+		y = 1
+		relative_position_id = glw_fateful_night
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_patches_dominance entered"
+			}
+			remove_power_balance = {
+				id = GLW_rivalry_of_close_ones_balance
+			}
+			add_country_leader_trait = col_patches_trait
+			#swap_ideas = {
+			#	remove_idea = glw_rivalry_between_close_ones_2
+			#	add_idea = glw_rivalry_between_close_ones_3
+			#}
+			310 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_patches_dominance exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_gun_its_holster
+		icon = GFX_goal_generic_put_that_pistol_down
+		cost = 30
+		prerequisite = {
+			focus = glw_leash_we_know
+		}
+		available = {
+			has_country_leader = {
+				character = GLW_PATCHES
+				ruling_only = yes
+			}
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_leash_we_know
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_gun_its_holster entered"
+			}
+			add_field_marshal_role = {
+				character = GLW_STITCHES
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+				traits = {
+					perceptive_trait
+					enduring_trait
+					mysterious_stranger_trait
+				}
+			}
+			custom_effect_tooltip = GLW_STITCHES_unit_leader_tt
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_gun_its_holster exited"
+			}
+		}
+	}
+	###Industrial Tree
+	focus = {
+		id = glw_ask_funds_for_industrial_development
+		icon = GFX_goal_bottlecap
+		cost = 30
+		prerequisite = {
+			focus = glw_uneasy_alliance
+		}
+		x = -13
+		y = 1
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_industrial_development entered"
+			}
+			BLC = {
+				country_event = nf_glowbugs.4
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs.6.a
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_industrial_development exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_under_funded_industrial_complex
+		icon = GFX_focus_generic_industry_1
+		cost = 30
+		prerequisite = {
+			focus = glw_ask_funds_for_industrial_development
+		}
+		available = {
+			NOT = {
+				has_country_flag = glw_funded_industry_flag
+			}
+		}
+		mutually_exclusive = {
+			focus = glw_funded_industrial_complex
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_under_funded_industrial_complex entered"
+			}
+			add_tech_bonus = {
+				name = glw_under_funded_industrial_complex
+				bonus = 0.5
+				uses = 1
+				category = construction_category
+			}
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = -0.1
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_under_funded_industrial_complex exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_funded_industrial_complex
+		icon = GFX_focus_generic_industry_3
+		cost = 30
+		prerequisite = {
+			focus = glw_ask_funds_for_industrial_development
+		}
+		available = {
+			has_country_flag = glw_funded_industry_flag
+			set_temp_variable = {
+				caps_diff = -25
+			}
+			caps_cost_trigger = yes
+		}
+		select_effect = {
+			set_temp_variable = {
+				caps_to_add = -25
+			}
+			add_caps = yes
+		}
+		continue_if_invalid = yes
+		mutually_exclusive = {
+			focus = glw_under_funded_industrial_complex
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_funded_industrial_complex entered"
+			}
+			310 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = glw_funded_industrial_complex
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = 0.1
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_funded_industrial_complex exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_fate_of_airport
+		icon = GFX_goal_generic_airbases_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_under_funded_industrial_complex
+			focus = glw_funded_industrial_complex
+		}
+		x = 0
+		y = 2
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fate_of_airport entered"
+			}
+			country_event = nf_glowbugs.28
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fate_of_airport exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_prepare_boulder_site
+		icon = GFX_goal_generic_skid_loader
+		cost = 30
+		prerequisite = {
+			focus = glw_under_funded_industrial_complex
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_under_funded_industrial_complex
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_prepare_boulder_site entered"
+			}
+			activate_decision = GLW_clear_up_boulder
+			custom_effect_tooltip = spacer_tt
+			custom_effect_tooltip = glw_prepare_boulder_site_tt
+			effect_tooltip = {
+				568 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = metal_generator
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_prepare_boulder_site exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_utilize_soap_tactics
+		icon = GFX_goal_CES_via_militaris
+		cost = 30
+		prerequisite = {
+			focus = glw_prepare_boulder_site
+		}
+		available = {
+			has_country_flag = glw_refugee_crisis_flag
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_prepare_boulder_site
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_utilize_soap_tactics entered"
+			}
+			random_owned_state = {
+				limit = {
+					is_impassable = no
+					is_core_of = GLW
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_state = {
+				limit = {
+					is_impassable = no
+					is_core_of = GLW
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_manpower = 200
+			custom_effect_tooltip = spacer_tt
+			add_to_temp_variable = {
+				var = GLW_REFUGEE_COUNTER_ADD
+				value = -500
+			}
+			add_to_variable = {
+				var = GLW_REFUGEE_COUNTER
+				value = GLW_REFUGEE_COUNTER_ADD
+				tooltip = GLW_REFUGEE_COUNTER_REMOVE_TT
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_utilize_soap_tactics exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_reclaim_big_blue
+		icon = GFX_focus_generic_modernize_industry
+		cost = 30
+		prerequisite = {
+			focus = glw_prepare_boulder_site
+		}
+		available = {
+			568 = {
+				free_building_slots = {
+					building = industrial_complex
+					size > 3
+					include_locked = no
+				}
+			}
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_prepare_boulder_site
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reclaim_big_blue entered"
+			}
+			568 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reclaim_big_blue exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_financial_situation
+		icon = GFX_goal_generic_trade_economy
+		cost = 30
+		prerequisite = {
+			focus = glw_prepare_boulder_site
+			focus = glw_proper_planning
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_prepare_boulder_site
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_financial_situation entered"
+			}
+			if = {
+				limit = {
+					has_completed_focus = glw_prepare_boulder_site
+				}
+				swap_ideas = {
+					remove_idea = limited_exports
+					add_idea = closed_economy
+				}
+				set_temp_variable = {
+					caps_to_add = 75
+				}
+				add_caps = yes
+				BLC = {
+					country_event = nf_glowbugs.29
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = glw_proper_planning
+				}
+				swap_ideas = {
+					remove_idea = limited_exports
+					add_idea = export_focus
+				}
+				set_temp_variable = {
+					GLW_caps_temp = 5
+				}
+				custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+				custom_effect_tooltip = GLW_CAPS_ADD_tooltip
+				change_GLW_resource_tax = yes
+				BLC = {
+					set_temp_variable = {
+						BLC_caps_temp = -5
+					}
+					change_GLW_resource_tax = yes
+				}
+			}
+			else = {
+				effect_tooltip = {
+					custom_effect_tooltip = glw_financial_situation_tt_1
+					swap_ideas = {
+						remove_idea = limited_exports
+						add_idea = closed_economy
+					}
+					set_temp_variable = {
+						caps_to_add = 75
+					}
+					add_caps = yes
+					BLC = {
+						country_event = nf_glowbugs.29
+					}
+					custom_effect_tooltip = spacer_tt
+					custom_effect_tooltip = glw_financial_situation_tt_2
+					swap_ideas = {
+						remove_idea = limited_exports
+						add_idea = export_focus
+					}
+					set_temp_variable = {
+						GLW_caps_temp = 5
+					}
+					custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+					custom_effect_tooltip = GLW_CAPS_ADD_tooltip
+					change_GLW_resource_tax = yes
+					BLC = {
+						set_temp_variable = {
+							BLC_caps_temp = 5
+						}
+						change_GLW_resource_tax = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_financial_situation exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_proper_planning
+		icon = GFX_goal_generic_backroom_planning
+		cost = 30
+		prerequisite = {
+			focus = glw_funded_industrial_complex
+		}
+		available = {
+			set_temp_variable = {
+				caps_diff = -25
+			}
+			caps_cost_trigger = yes
+		}
+		select_effect = {
+			set_temp_variable = {
+				caps_to_add = -25
+			}
+			add_caps = yes
+		}
+		continue_if_invalid = yes
+		x = 1
+		y = 1
+		relative_position_id = glw_funded_industrial_complex
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_proper_planning entered"
+			}
+			unlock_decision_tooltip = GLW_clear_up_boulder
+			310 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+				set_state_category = shanty
+				custom_effect_tooltip = state_category_change_one_plus_building_slot
+			}
+			unlock_decision_tooltip = GLW_urban_planning_water
+			unlock_decision_tooltip = GLW_urban_planning_energy
+			unlock_decision_tooltip = GLW_urban_planning_steel
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_proper_planning exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_develop_canyon_route
+		icon = GFX_goal_generic_road_construction
+		cost = 30
+		prerequisite = {
+			focus = glw_proper_planning
+		}
+		available = {
+			set_temp_variable = {
+				caps_diff = -25
+			}
+			caps_cost_trigger = yes
+		}
+		select_effect = {
+			set_temp_variable = {
+				caps_to_add = -25
+			}
+			add_caps = yes
+		}
+		continue_if_invalid = yes
+		x = 0
+		y = 1
+		relative_position_id = glw_proper_planning
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_develop_canyon_route entered"
+			}
+			every_owned_state = {
+				limit = {
+					NOT = {
+						state = 310
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			unlock_decision_tooltip = GLW_industry_collins
+			unlock_decision_tooltip = GLW_industry_boulder
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_develop_canyon_route exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_build_additional_shelters
+		icon = GFX_goal_generic_scrap_city_housing
+		cost = 30
+		prerequisite = {
+			focus = glw_proper_planning
+		}
+		available = {
+			has_country_flag = glw_refugee_crisis_flag
+			set_temp_variable = {
+				caps_diff = -25
+			}
+			caps_cost_trigger = yes
+		}
+		select_effect = {
+			set_temp_variable = {
+				caps_to_add = -25
+			}
+			add_caps = yes
+		}
+		continue_if_invalid = yes
+		x = 2
+		y = 1
+		relative_position_id = glw_proper_planning
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_build_additional_shelters entered"
+			}
+			310 = {
+				add_manpower = 750
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			add_tech_bonus = {
+				name = glw_build_additional_shelters
+				bonus = 0.5
+				uses = 2
+				category = habitation_category
+			}
+			custom_effect_tooltip = spacer_tt
+			add_to_temp_variable = {
+				var = GLW_REFUGEE_COUNTER_ADD
+				value = -750
+			}
+			add_to_variable = {
+				var = GLW_REFUGEE_COUNTER
+				value = GLW_REFUGEE_COUNTER_ADD
+				tooltip = GLW_REFUGEE_COUNTER_REMOVE_TT
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_build_additional_shelters exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_black_market_connections
+		icon = GFX_goal_generic_raider_sign_hidden_cache
+		cost = 30
+		prerequisite = {
+			focus = glw_utilize_soap_tactics
+		}
+		prerequisite = {
+			focus = glw_reclaim_big_blue
+		}
+		mutually_exclusive = {
+			focus = glw_over_cliff
+		}
+		x = -3
+		y = 4
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_black_market_connections entered"
+			}
+			BCR = {
+				add_offsite_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			custom_effect_tooltip = spacer_tt
+			hidden_effect = {
+				add_opinion_modifier = {
+					modifier = col_friendship_effort
+					target = BCR
+				}
+			}
+			reverse_add_opinion_modifier = {
+				modifier = col_friendship_effort
+				target = BCR
+			}
+			custom_effect_tooltip = spacer_tt
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			unlock_decision_tooltip = GLW_black_market_connections_dec
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_black_market_connections exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_over_cliff
+		icon = GFX_goal_generic_mountain_fortress
+		cost = 30
+		prerequisite = {
+			focus = glw_utilize_soap_tactics
+		}
+		prerequisite = {
+			focus = glw_reclaim_big_blue
+		}
+		mutually_exclusive = {
+			focus = glw_black_market_connections
+		}
+		x = -1
+		y = 4
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_over_cliff entered"
+			}
+			set_temp_variable = {
+				GLW_IFD_donations_temp = 3
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_IFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_IFD_donations_temp = -1
+				}
+				change_GLW_resource_tax = yes
+			}
+			custom_effect_tooltip = spacer_tt
+			hidden_effect = {
+				add_opinion_modifier = {
+					modifier = col_friendship_effort
+					target = VLS
+				}
+			}
+			reverse_add_opinion_modifier = {
+				modifier = col_friendship_effort
+				target = VLS
+			}
+			custom_effect_tooltip = spacer_tt
+			#if = {
+			#	limit = {
+			#		VLS = {
+			#			is_ai = yes
+			#		}
+			#	}
+			#	add_offsite_building = {
+			#		type = industrial_complex
+			#		level = 1
+			#	}
+			#	diplomatic_relation = {
+			#		country = VLS
+			#		relation = military_access
+			#		active = yes
+			#	}
+			#	diplomatic_relation = {
+			#		country = VLS
+			#		relation = non_aggression_pact
+			#		active = yes
+			#	}
+			#	custom_effect_tooltip = spacer_tt
+			#	VLS = {
+			#		add_offsite_building = {
+			#			type = industrial_complex
+			#			level = 1
+			#		}
+			#		diplomatic_relation = {
+			#			country = GLW
+			#			relation = military_access
+			#			active = yes
+			#		}
+			#		diplomatic_relation = {
+			#			country = GLW
+			#			relation = non_aggression_pact
+			#			active = yes
+			#		}
+			#	}
+			#}
+			#else = {
+			#	country_event = nf_glowbugs.30
+			#	custom_effect_tooltip = if_they_accept_tt
+			#	event_option_tooltip = nf_glowbugs.30.a
+			#}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_over_cliff exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_black_canyon_investment
+		icon = GFX_goal_CAF_stocks
+		cost = 30
+		prerequisite = {
+			focus = glw_develop_canyon_route
+		}
+		prerequisite = {
+			focus = glw_build_additional_shelters
+		}
+		mutually_exclusive = {
+			focus = glw_coalition_investment
+		}
+		x = 1
+		y = 4
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_black_canyon_investment entered"
+			}
+			set_temp_variable = {
+				GLW_IFD_donations_temp = -1
+			}
+			custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+			custom_effect_tooltip = GLW_IFD_DONATIONS_ADD_tooltip
+			change_GLW_resource_tax = yes
+			BLC = {
+				set_temp_variable = {
+					BLC_IFD_donations_temp = 1
+				}
+				change_GLW_resource_tax = yes
+			}
+			custom_effect_tooltip = spacer_tt
+			hidden_effect = {
+				add_opinion_modifier = {
+					modifier = col_friendship_effort
+					target = BLC
+				}
+			}
+			reverse_add_opinion_modifier = {
+				modifier = col_friendship_effort
+				target = BLC
+			}
+			custom_effect_tooltip = spacer_tt
+			355 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_black_canyon_investment exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_coalition_investment
+		icon = GFX_icon_caps
+		cost = 30
+		prerequisite = {
+			focus = glw_develop_canyon_route
+		}
+		prerequisite = {
+			focus = glw_build_additional_shelters
+		}
+		mutually_exclusive = {
+			focus = glw_black_canyon_investment
+		}
+		x = 3
+		y = 4
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_coalition_investment entered"
+			}
+			YMP = {
+				add_offsite_building = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+			custom_effect_tooltip = spacer_tt
+			hidden_effect = {
+				add_opinion_modifier = {
+					modifier = col_friendship_effort
+					target = YMP
+				}
+			}
+			reverse_add_opinion_modifier = {
+				modifier = col_friendship_effort
+				target = YMP
+			}
+			custom_effect_tooltip = spacer_tt
+			355 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			unlock_decision_tooltip = GLW_yampan_development
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_coalition_investment exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_prepare_developing_new_lands
+		icon = GFX_goal_generic_supplies_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_black_market_connections
+			focus = glw_over_cliff
+			focus = glw_black_canyon_investment
+			focus = glw_coalition_investment
+		}
+		x = 0
+		y = 5
+		relative_position_id = glw_ask_funds_for_industrial_development
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_prepare_developing_new_lands entered"
+			}
+			add_research_slot = 1
+			if = {
+				limit = {
+					has_idea = glw_scavengers_of_boulder
+				}
+				swap_ideas = {
+					add_idea = glw_scavengers_of_boulder2
+					remove_idea = glw_scavengers_of_boulder
+				}
+			}
+			else = {
+				swap_ideas = {
+					add_idea = glw_scavengers_of_boulder3
+					remove_idea = glw_scavengers_of_boulder2
+				}
+			}
+			add_political_power = 80
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_prepare_developing_new_lands exited"
+			}
+		}
+	}
+	###Military Tree
+	focus = {
+		id = glw_ask_funds_for_rearmament_program
+		icon = GFX_goal_NEW_Caps_for_Loyalty
+		cost = 30
+		prerequisite = {
+			focus = glw_uneasy_alliance
+		}
+				available = {
+			always = no
+		}
+		x = 13
+		y = 1
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_rearmament_program entered"
+			}
+			BLC = {
+				country_event = nf_glowbugs.5
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			event_option_tooltip = nf_glowbugs.7.a
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_rearmament_program exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_under_funded_arms_factory
+		icon = GFX_goal_generic_pipe_revolver
+		cost = 30
+		prerequisite = {
+			focus = glw_ask_funds_for_rearmament_program
+		}
+		available = {
+			NOT = {
+				has_country_flag = glw_funded_rearmament_flag
+			}
+		}
+		mutually_exclusive = {
+			focus = glw_funded_arms_factory
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_industrial_development entered"
+			}
+			568 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = glw_under_funded_arms_factory
+				bonus = 0.4
+				uses = 1
+				category = infantry_tech_category
+			}
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = -0.1
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_ask_funds_for_industrial_development exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_funded_arms_factory
+		icon = GFX_goal_generic_smg_45_auto
+		cost = 30
+		prerequisite = {
+			focus = glw_ask_funds_for_rearmament_program
+		}
+		available = {
+			has_country_flag = glw_funded_rearmament_flag
+		}
+		mutually_exclusive = {
+			focus = glw_under_funded_arms_factory
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_funded_arms_factory entered"
+			}
+			310 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = glw_funded_arms_factory
+				bonus = 0.4
+				uses = 2
+				category = infantry_tech_category
+			}
+			add_power_balance_value = {
+				id = GLW_rivalry_of_close_ones_balance
+				value = 0.1
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_funded_arms_factory exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_fate_of_canga
+		icon = GFX_KHA_focus_upgrade_armoury
+		cost = 30
+		prerequisite = {
+			focus = glw_under_funded_arms_factory
+			focus = glw_funded_arms_factory
+		}
+		x = 0
+		y = 2
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fate_of_canga entered"
+			}
+			country_event = nf_glowbugs.21
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_fate_of_canga exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_learn_from_our_enemys_enemies
+		icon = GFX_goal_pal_drop_out_question
+		cost = 30
+		prerequisite = {
+			focus = glw_under_funded_arms_factory
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_under_funded_arms_factory
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_learn_from_our_enemys_enemies entered"
+			}
+			army_experience = 25
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_learn_from_our_enemys_enemies exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_tribal_policing_methods
+		icon = GFX_goal_tribal_generic
+		cost = 30
+		prerequisite = {
+			focus = glw_learn_from_our_enemys_enemies
+		}
+		available = {
+			has_country_flag = glw_refugee_crisis_flag
+		}
+		x = -2
+		y = 1
+		relative_position_id = glw_learn_from_our_enemys_enemies
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_tribal_policing_methods entered"
+			}
+			add_tech_bonus = {
+				name = glw_tribal_policing_methods
+				bonus = 0.5
+				uses = 1
+				category = enforcer_tech_category
+			}
+			add_equipment_to_stockpile = {
+				type = heavy_infantry_equipment_2
+				amount = 350
+				producer = USA
+			}
+			custom_effect_tooltip = spacer_tt
+			if = {
+				limit = {
+					wild_wasteland = yes
+				}
+				country_event = nf_glowbugs.10
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_tribal_policing_methods exited"
+			}
+		}
+	}
+	#focus = {
+	#	id = glw_riding_shotgun
+	#	icon = GFX_goal_generic_lever_action
+	#	cost = 30.00
+	#	prerequisite = { focus = glw_all_along_the_watchtower }
+	#	x = -2
+	#	y = 1
+	#	relative_position_id = glw_all_along_the_watchtower
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] glw_riding_shotgun entered"
+	#		}
+	#		country_event = nf_glowbugs.12
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] glw_riding_shotgun exited"
+	#		}
+	#	}
+	#}
+	focus = {
+		id = glw_raider_heavy_explosives
+		icon = GFX_goal_pal_back_to_raiding
+		cost = 30
+		prerequisite = {
+			focus = glw_learn_from_our_enemys_enemies
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_learn_from_our_enemys_enemies
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_raider_heavy_explosives entered"
+			}
+			add_tech_bonus = {
+				name = glw_raider_heavy_explosives
+				bonus = 0.5
+				uses = 1
+				category = support_demolitions_tech_category
+			}
+			custom_effect_tooltip = spacer_tt
+			country_event = nf_glowbugs.12
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_raider_heavy_explosives exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_the_beacon_guard
+		icon = GFX_goal_generic_focus_magazine_backwood_get_off_my_lawn
+		cost = 30
+		prerequisite = {
+			focus = glw_learn_from_our_enemys_enemies
+			focus = glw_guidance_of_black_canyon
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_fate_of_canga
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_beacon_guard entered"
+			}
+			hidden_effect = {
+				set_technology = {
+					tribalmountaingods = 1
+					popup = no
+				}
+			}
+			custom_effect_tooltip = glw_mountain_warfare_tt
+			#BLC = {
+			#	hidden_effect = {
+			#		set_technology = { tribalmountaingods = 1 }
+			#	}
+			#	custom_effect_tooltip = glw_mountain_warfare_tt
+			#}
+			#New reward for BLC, work into this BLC's tree
+			310 = {
+				custom_effect_tooltip = lake_heavily_fortify_the_state
+				hidden_effect = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						instant_build = yes
+						province = {
+							all_provinces = yes
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = 6800
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_the_beacon_guard exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_guidance_of_black_canyon
+		icon = GFX_goal_generic_canyon_focus
+		cost = 30
+		prerequisite = {
+			focus = glw_funded_arms_factory
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_funded_arms_factory
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_guidance_of_black_canyon entered"
+			}
+			add_ideas = glw_mastery_of_canyonites
+			BLC = {
+				army_experience = 15
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_guidance_of_black_canyon exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_anti_factionalism_laws
+		icon = GFX_goal_generic_military_deal
+		cost = 30
+		prerequisite = {
+			focus = glw_guidance_of_black_canyon
+		}
+		x = 0
+		y = 1
+		relative_position_id = glw_guidance_of_black_canyon
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_anti_factionalism_laws entered"
+			}
+			add_manpower = 500
+			hidden_effect = {
+				set_temp_variable = {
+					modify_unit_cap = 3
+				}
+				add_to_variable = {
+					GLW_DIVISION_CAP_GHOULS = modify_unit_cap
+				}
+				set_division_template_cap = {
+					division_template = "Glowing Boys"
+					division_cap = GLW_DIVISION_CAP_GHOULS
+				}
+			}
+			custom_effect_tooltip = glw_modify_ghoul_cap
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_anti_factionalism_laws exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_army_role_in_integration
+		icon = GFX_goal_NCR_Buyout
+		cost = 30
+		prerequisite = {
+			focus = glw_guidance_of_black_canyon
+		}
+		available = {
+			has_country_flag = glw_refugee_crisis_flag
+		}
+		x = 2
+		y = 1
+		relative_position_id = glw_guidance_of_black_canyon
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_mountain_warfare entered"
+			}
+			add_manpower = 300
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_mountain_warfare exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_trust_settlers
+		icon = GFX_goal_pal_vc_benefits
+		cost = 30
+		prerequisite = {
+			focus = glw_tribal_policing_methods
+		}
+		prerequisite = {
+			focus = glw_raider_heavy_explosives
+		}
+		mutually_exclusive = {
+			focus = glw_reach_out_to_the_baron
+		}
+		x = -1
+		y = 2
+		relative_position_id = glw_learn_from_our_enemys_enemies
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_raider_heavy_explosives entered"
+			}
+			country_event = nf_glowbugs.11
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_raider_heavy_explosives exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_reach_out_to_the_baron
+		icon = GFX_goal_NCR_Baronofbarons
+		cost = 30
+		prerequisite = {
+			focus = glw_tribal_policing_methods
+		}
+		prerequisite = {
+			focus = glw_raider_heavy_explosives
+		}
+		mutually_exclusive = {
+			focus = glw_trust_settlers
+		}
+		x = -1
+		y = 4
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reach_out_to_the_baron entered"
+			}
+			310 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				custom_effect_tooltip = lake_heavily_fortify_the_state
+				hidden_effect = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						instant_build = yes
+						province = {
+							all_provinces = yes
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = 6800
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_reach_out_to_the_baron exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_open_shadow_market
+		icon = GFX_goal_generic_raider_sign_hidden_cache
+		cost = 30
+		prerequisite = {
+			focus = glw_anti_factionalism_laws
+		}
+		prerequisite = {
+			focus = glw_army_role_in_integration
+		}
+		mutually_exclusive = {
+			focus = glw_shared_interest_manufactory
+		}
+		x = 1
+		y = 4
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_open_shadow_market entered"
+			}
+			if = {
+				limit = {
+					has_idea = glw_treaty_of_williams
+				}
+				set_temp_variable = {
+					GLW_MFD_donations_temp = -1
+				}
+				custom_effect_tooltip = GLW_ADD_HEADER_tooltip
+				custom_effect_tooltip = GLW_MFD_DONATIONS_ADD_tooltip
+				change_GLW_resource_tax = yes
+				BLC = {
+					set_temp_variable = {
+						BLC_MFD_donations_temp = 1
+					}
+					change_GLW_resource_tax = yes
+				}
+				custom_effect_tooltip = spacer_tt
+				310 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_open_shadow_market exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_shared_interest_manufactory
+		icon = GFX_goal_generic_ammo_box
+		cost = 30
+		prerequisite = {
+			focus = glw_anti_factionalism_laws
+		}
+		prerequisite = {
+			focus = glw_army_role_in_integration
+		}
+		mutually_exclusive = {
+			focus = glw_open_shadow_market
+		}
+		available = {
+			country_exists = BLC
+		}
+		x = 3
+		y = 4
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_shared_interest_manufactory entered"
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			BLC = {
+				add_offsite_building = {
+					type = arms_factory
+					level = 1
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_shared_interest_manufactory exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_begin_organizing_standing_army
+		icon = GFX_KHA_focus_combat_helmet_chevron1
+		cost = 30
+		prerequisite = {
+			focus = glw_trust_settlers
+			focus = glw_reach_out_to_the_baron
+			focus = glw_open_shadow_market
+			focus = glw_shared_interest_manufactory
+		}
+		x = 0
+		y = 5
+		relative_position_id = glw_ask_funds_for_rearmament_program
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_begin_organizing_standing_army entered"
+			}
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = glw_begin_organizing_standing_army
+				bonus = 1
+				uses = 1
+				category = cat_land_doctrine
+			}
+			hidden_effect = {
+				set_temp_variable = {
+					modify_unit_cap = 6
+				}
+				add_to_variable = {
+					GLW_DIVISION_CAP_GHOULS = modify_unit_cap
+				}
+				set_division_template_cap = {
+					division_template = "Glowing Boys"
+					division_cap = GLW_DIVISION_CAP_GHOULS
+				}
+			}
+			custom_effect_tooltip = glw_modify_ghoul_cap
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_begin_organizing_standing_army exited"
+			}
+		}
+	}
+	###Territorial Management Tree
+	focus = {
+		id = glw_houndlands_integration_office
+		icon = GFX_goal_mutant_self_management
+		cost = 60
+		available = {
+			custom_trigger_tooltip = {
+				OR = {
+					owns_state = 453
+					owns_state = 390
+					owns_state = 405
+				}
+				tooltip = [GLW_OWNS_HOUNDLANDS_CAPITAL_TT]
+			}
+		}
+		x = 0
+		y = 8
+		relative_position_id = glw_uneasy_alliance
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_integration_office entered"
+			}
+			add_ideas = glw_assimilation_program
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_integration_office exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_grant_freedom_of_religion
+		icon = GFX_goal_religion_2_flag
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		available = {
+			owns_state = 390
+		}
+		x = -3
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_grant_freedom_of_religion entered"
+			}
+			add_stability = 0.05
+			BLC = {
+				add_stability = 0.03
+				add_popularity = {
+					ideology = elites
+					popularity = 0.03
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_grant_freedom_of_religion exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_integrate_national_guard
+		icon = GFX_goal_generic_helm_army
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		available = {
+			owns_state = 510
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_integrate_national_guard entered"
+			}
+			add_ideas = glw_national_guard
+			BLC = {
+				add_war_support = 0.03
+				add_manpower = 250
+				add_popularity = {
+					ideology = people
+					popularity = 0.03
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_integrate_national_guard exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_praise_the_glow_and_pass_the_ammunition
+		icon = GFX_goal_mutant_supremacy
+		cost = 60
+		prerequisite = {
+			focus = glw_grant_freedom_of_religion
+		}
+		prerequisite = {
+			focus = glw_integrate_national_guard
+		}
+		available = {
+			#LUM = { all_core_land_owned_by_prev_sphere = yes }
+			#WHD = { all_core_land_owned_by_prev_sphere = yes }
+			owns_state = 390
+			owns_state = 510
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_grant_freedom_of_religion
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_praise_the_glow_and_pass_the_ammunition entered"
+			}
+			#LUM = {
+			#	ROOT = {
+			#		core_owned_states_of_prev = yes
+			#	}
+			#}
+			#WHD = {
+			#	ROOT = {
+			#		core_owned_states_of_prev = yes
+			#	}
+			#}
+			every_state = {
+				limit = {
+					OR = {
+						state = 390
+						state = 249
+						state = 129
+						state = 510
+					}
+				}
+				add_core_of = GLW
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_praise_the_glow_and_pass_the_ammunition exited"
+			}
+		}
+	}
+#	focus = {
+#		id = glw_hangdog_border_strip
+#		icon = GFX_han_generic
+#		cost = 30
+#		prerequisite = {
+#			focus = glw_houndlands_integration_office
+#		}
+#		available = {
+#			has_completed_focus = glw_praise_the_glow_and_pass_the_ammunition
+#			has_completed_focus = glw_mend_communist_schism
+#		}
+#		x = 0
+#		y = 1
+#		relative_position_id = glw_houndlands_integration_office
+#		completion_reward = {
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_hangdog_border_strip entered"
+#			}
+#			every_count
+#			HAN = {
+#				country_event = nf_glowbugs.22
+#			}
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_hangdog_border_strip exited"
+#			}
+#		}
+#	}
+#	focus = {
+#		icon = GFX_KHA_focus_planning
+#		cost = 30
+#		prerequisite = {
+#			focus = glw_hangdog_border_strip
+#		}
+#		available = {
+#			owns_state = 1423
+#			owns_state = 490
+#		}
+#		completion_reward = {
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_colonize_abandoned_regions entered"
+#			}
+#			1423 = {
+#				add_manpower = 986
+#				add_core_of = GLW
+#			}
+#			490 = {
+#				add_manpower = 798
+#				add_core_of = GLW
+#			}
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_colonize_abandoned_regions exited"
+#			}
+#		}
+#	}
+#	focus = {
+#		id = glw_exile_bigots_from_fort_lupton
+#		icon = GFX_goal_MAX_immigration_commission
+#		cost = 30
+#		prerequisite = {
+#			focus = glw_hangdog_border_strip
+#		}
+#		available = {
+#			owns_state = 109
+#		}
+#		x = 1
+#		y = 1
+#		relative_position_id = glw_hangdog_border_strip
+#		completion_reward = {
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_exile_bigots_from_fort_lupton entered"
+#			}
+#			109 = {
+#				add_manpower = -8642
+#				add_core_of = GLW
+#			}
+#			414 = {
+#				add_manpower = 3821
+#			}
+#			525 = {
+#				add_manpower = 4821
+#			}
+#			if = {
+#				limit = {
+#					has_global_flag = debug_logs
+#				}
+#				log = "[GetDateText]: [Root.GetName] glw_exile_bigots_from_fort_lupton exited"
+#			}
+#		}
+#	}
+	focus = {
+		id = glw_knowledge_of_admiral
+		icon = GFX_goal_generic_build_navy
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		available = {
+			owns_state = 385
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knowledge_of_admiral entered"
+			}
+			set_technology = {
+				naval_tech_level_settler = 1
+			}
+			BLC = {
+				set_technology = {
+					naval_tech_level_settler = 1
+				}
+			}
+			BLC = {
+				country_event = nf_glowbugs.24
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knowledge_of_admiral exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_knowledge_of_air_marshal
+		icon = GFX_goal_generic_build_airforce
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		available = {
+			owns_state = 256
+		}
+		x = 3
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knowledge_of_air_marshal entered"
+			}
+			if = {
+				limit = {
+					has_tech = air_tech_level_settler
+				}
+				add_tech_bonus = {
+					name = tech_bonus_tree_tt
+					bonus = 1
+					uses = 2
+					ahead_reduction = 1
+					category = air_tech_category
+				}
+			}
+			else = {
+				set_technology = {
+					air_tech_level_settler = 1
+				}
+			}
+			effect_tooltip = {
+				BLC = {
+					set_technology = {
+						air_tech_level_settler = 1
+					}
+				}
+			}
+			BLC = {
+				country_event = nf_glowbugs.25
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_knowledge_of_air_marshal exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_mend_communist_schism
+		icon = GFX_goal_generic_chinese_tattered_generic
+		cost = 60
+		prerequisite = {
+			focus = glw_knowledge_of_admiral
+		}
+		prerequisite = {
+			focus = glw_knowledge_of_air_marshal
+		}
+		available = {
+			owns_state = 385
+			owns_state = 256
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_knowledge_of_admiral
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_mend_communist_schism entered"
+			}
+			every_state = {
+				limit = {
+					OR = {
+						state = 385
+						state = 465
+						state = 405
+						state = 256
+					}
+				}
+				add_core_of = GLW
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_mend_communist_schism exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_bagging_up_baggers
+		icon = GFX_goal_generic_focus_ncr_raids
+		cost = 30
+		prerequisite = {
+			focus = glw_praise_the_glow_and_pass_the_ammunition
+		}
+		prerequisite = {
+			focus = glw_mend_communist_schism
+		}
+		available = {
+			owns_state = 453
+		}
+		x = 0
+		y = 3
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bagging_up_baggers entered"
+			}
+			set_technology = {
+				electronics_tech_level_settler = 1
+			}
+			BLC = {
+				set_technology = {
+					electronics_tech_level_settler = 1
+				}
+			}
+			BLC = {
+				country_event = nf_glowbugs.26
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_bagging_up_baggers exited"
+			}
+		}
+	}
+	#Houndlands Development
+	focus = {
+		id = glw_houndlands_development_office
+		icon = GFX_goal_mutant_self_management
+		cost = 60
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		x = -6
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_development_office entered"
+			}
+			if = {
+				limit = {
+					has_idea = glw_assimilation_program
+				}
+				swap_ideas = {
+					remove_idea = glw_assimilation_program
+					add_idea = glw_development_program
+				}
+			}
+			if = {
+				limit = {
+					has_idea = glw_assimilation_program
+				}
+				swap_ideas = {
+					remove_idea = glw_armament_program
+					add_idea = glw_all_program
+				}
+			}
+			else = {
+				add_ideas = glw_empty_development_program
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_development_office exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_strip_clean_shanghai
+		icon = GFX_goal_generic_chinese_yangtze
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_development_office
+		}
+		available = {
+			owns_state = 385
+		}
+		x = -2
+		y = 2
+		relative_position_id = glw_houndlands_development_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_strip_clean_shanghai entered"
+			}
+			385 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					instant_build = yes
+					province = 6918
+				}
+				add_resource = {
+					type = metal
+					amount = 8
+				}
+				add_resource = {
+					type = advanced
+					amount = 4
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_strip_clean_shanghai exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_cleanse_chugwater
+		icon = GFX_goal_generic_water
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_development_office
+		}
+		available = {
+			owns_state = 249
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_houndlands_development_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_cleanse_chugwater entered"
+			}
+			249 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = water_generator
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = water
+					amount = 8
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_cleanse_chugwater exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_packing_up_baggers_camp
+		icon = GFX_goal_generic_backpack
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_development_office
+		}
+		available = {
+			owns_state = 453
+		}
+		x = 0
+		y = 2
+		relative_position_id = glw_houndlands_development_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_packing_up_baggers_camp entered"
+			}
+			453 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = electricity_generator
+					level = 2
+					instant_build = yes
+				}
+				add_resource = {
+					type = energy
+					amount = 8
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_packing_up_baggers_camp exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_rebuild_fort
+		icon = GFX_goal_generic_outpost
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_development_office
+		}
+		available = {
+			owns_state = 510
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_houndlands_development_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_rebuild_fort entered"
+			}
+			510 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = metal_generator
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = metal
+					amount = 8
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_rebuild_fort exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_recycle_xians
+		icon = GFX_goal_generic_chinese_xian
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_development_office
+		}
+		available = {
+			owns_state = 256
+		}
+		x = 2
+		y = 2
+		relative_position_id = glw_houndlands_development_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_recycle_xians entered"
+			}
+			256 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = air_base
+					level = 2
+				}
+				add_resource = {
+					type = metal
+					amount = 8
+				}
+				add_resource = {
+					type = circuitry
+					amount = 4
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_recycle_xians exited"
+			}
+		}
+	}
+	#Houndslands Pacification
+	focus = {
+		id = glw_houndlands_pacification_office
+		icon = GFX_goal_mutant_self_management
+		cost = 60
+		prerequisite = {
+			focus = glw_houndlands_integration_office
+		}
+		x = 6
+		y = 1
+		relative_position_id = glw_houndlands_integration_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_pacification_office entered"
+			}
+			if = {
+				limit = {
+					has_idea = glw_assimilation_program
+				}
+				swap_ideas = {
+					remove_idea = glw_assimilation_program
+					add_idea = glw_armament_program
+				}
+			}
+			if = {
+				limit = {
+					has_idea = glw_development_program
+				}
+				swap_ideas = {
+					remove_idea = glw_development_program
+					add_idea = glw_all_program
+				}
+			}
+			else = {
+				add_ideas = glw_empty_armament_program
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_houndlands_pacification_office exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_chinese_maritime_traditions
+		icon = GFX_goal_generic_chinese_ushanka
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_pacification_office
+		}
+		available = {
+			owns_state = 385
+		}
+		x = -2
+		y = 2
+		relative_position_id = glw_houndlands_pacification_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_chinese_maritime_traditions entered"
+			}
+			navy_experience = 25
+			add_tech_bonus = {
+				name = glw_chinese_maritime_traditions
+				bonus = 0.25
+				uses = 4
+				category = naval_module_tech_category
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_chinese_maritime_traditions exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_primitive_battle_methods
+		icon = GFX_goal_tribal_generic
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_pacification_office
+		}
+		available = {
+			owns_state = 390
+		}
+		x = -1
+		y = 1
+		relative_position_id = glw_houndlands_pacification_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_primitive_battle_methods entered"
+			}
+			army_experience = 15
+			add_tech_bonus = {
+				name = glw_primitive_battle_methods
+				bonus = 0.5
+				uses = 2
+				category = tribal_tech_category
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_primitive_battle_methods exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_never_ask_the_bear_where_he_is_going
+		icon = GFX_goal_CES_skinned_bear
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_pacification_office
+		}
+		available = {
+			owns_state = 453
+		}
+		x = 0
+		y = 2
+		relative_position_id = glw_houndlands_pacification_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_never_ask_the_bear_where_he_is_going entered"
+			}
+			custom_effect_tooltip = glw_never_ask_the_bear_where_he_is_going_tt
+			country_event = nf_glowbugs.8
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_never_ask_the_bear_where_he_is_going exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_homo_homini_lupus_est
+		icon = GFX_goal_generic_wolf_pack
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_pacification_office
+		}
+		available = {
+			owns_state = 510
+		}
+		x = 1
+		y = 1
+		relative_position_id = glw_houndlands_pacification_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_homo_homini_lupus_est entered"
+			}
+			army_experience = 15
+			add_tech_bonus = {
+				name = glw_homo_homini_lupus_est
+				bonus = 0.5
+				uses = 2
+				category = support_dog_tech_category
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_homo_homini_lupus_est exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_chinese_airial_traditions
+		icon = GFX_goal_generic_chinese_manual
+		cost = 30
+		prerequisite = {
+			focus = glw_houndlands_pacification_office
+		}
+		available = {
+			owns_state = 256
+		}
+		x = 2
+		y = 2
+		relative_position_id = glw_houndlands_pacification_office
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_chinese_airial_traditions entered"
+			}
+			air_experience = 25
+			add_tech_bonus = {
+				name = glw_chinese_airial_traditions
+				bonus = 0.5
+				uses = 2
+				category = air_tech_category
+			}
+			if = {
+				limit = {
+					has_global_flag = debug_logs
+				}
+				log = "[GetDateText]: [Root.GetName] glw_chinese_airial_traditions exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_free_fireflies
+		icon = GFX_goal_TTM_Insect_In_Amber
+		cost = 7.00
+		x = 12
+		y = 14
+		available = {
+			OR = {
+				has_completed_focus = glw_fateful_night
+				NOT = {
+					is_guaranteed_by = BLC
+				}
+				NOT = {
+					country_exists = BLC
+				}
+				has_war_with = BLC
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_free_fireflies entered"
+			}
+			country_lock_all_division_template = no
+			add_research_slot = 1
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_free_fireflies exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_assessing_situation
+		icon = GFX_goal_focus_stitches
+		cost = 30
+		prerequisite = { focus = glw_free_fireflies }
+		available = {
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = GLW_BOP_STITCHES_2
+					power_balance_value = {
+						id = GLW_rivalry_of_close_ones_balance
+						value < -0.349
+					}
+				}
+				has_country_leader = {
+					character = GLW_STITCHES
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = GLW_COUPLE
+					ruling_only = yes
+				}
+			}
+		}
+		mutually_exclusive = { focus = glw_old_knife }
+		x = -1
+		y = 1
+		relative_position_id = glw_free_fireflies
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_assessing_situation entered"
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = GLW_rivalry_of_close_ones_balance
+					}
+				}
+				add_power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value = -0.20
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_assessing_situation exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_old_knife
+		icon = GFX_goal_focus_patches
+		cost = 30
+		prerequisite = { focus = glw_free_fireflies }
+		available = {
+			OR = {
+				custom_trigger_tooltip = {
+					tooltip = GLW_BOP_PATCHES_2
+					power_balance_value = {
+						id = GLW_rivalry_of_close_ones_balance
+						value > 0.349
+					}
+				}
+				has_completed_focus = glw_patches_dominance
+				has_country_leader = {
+					character = GLW_COUPLE
+					ruling_only = yes
+				}
+			}
+		}
+		mutually_exclusive = { focus = glw_assessing_situation }
+		x = 1
+		y = 1
+		relative_position_id = glw_free_fireflies
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_old_knife entered"
+			}
+			if = {
+				limit = {
+					has_power_balance = {
+						id = GLW_rivalry_of_close_ones_balance
+					}
+				}
+				add_power_balance_value = {
+					id = GLW_rivalry_of_close_ones_balance
+					value = 0.20
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_old_knife exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_caravan_exploitation
+		icon = GFX_KHA_focus_slave_1
+		cost = 30.00
+		prerequisite = { focus = glw_assessing_situation focus = glw_old_knife }
+		available = {
+			NOT = { has_completed_focus = glw_caravan_influence }
+			has_idea = glw_caravan_in_exile
+		}
+		x = -3
+		y = 1
+		relative_position_id = glw_assessing_situation
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_caravan_exploitation entered"
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			remove_ideas = glw_caravan_in_exile
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_caravan_exploitation exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_stitches_preparations
+		icon = GFX_goal_generic_backroom_planning
+		cost = 30
+		prerequisite = { focus = glw_assessing_situation }
+		x = -1
+		y = 1
+		relative_position_id = glw_assessing_situation
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_stitches_preparations entered"
+			}
+			add_war_support = 0.10
+			random_unit_leader = {
+				add_attack = 1
+				add_planning = 1
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_stitches_preparations exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_hidden_stockpiles
+		icon = GFX_goal_NCR_Weapon_Standardization
+		cost = 30
+		prerequisite = { focus = glw_stitches_preparations }
+		x = -1
+		y = 1
+		relative_position_id = glw_stitches_preparations
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_hidden_stockpiles entered"
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = GLW
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_hidden_stockpiles exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_mobilize_homeguard
+		icon = GFX_goal_lever_action_cowboy
+		cost = 30
+		prerequisite = { focus = glw_stitches_preparations }
+		x = 1
+		y = 1
+		relative_position_id = glw_stitches_preparations
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_mobilize_homeguard entered"
+			}
+			add_manpower = 350
+
+			if = {
+				limit = {
+					NOT = {
+						has_template = "Ghoul Occupation Force"
+					}
+				}
+				division_template = {
+					name = "Ghoul Occupation Force"
+					priority = 0
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+					}
+				}
+			}
+
+			#hidden_effect = {
+				568 = { create_unit = { division = "name = \"Boulder Homeguard\" division_template = \"Ghoul Occupation Force\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = GLW } }
+				310 = { create_unit = { division = "name = \"Laramie Homeguard\" division_template = \"Ghoul Occupation Force\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = GLW } }
+			#}
+			#custom_effect_tooltip = glw_mobilize_homeguard_tt
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_mobilize_homeguard exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_everything_ready
+		icon = GFX_KHA_focus_planning
+		cost = 30
+		prerequisite = { focus = glw_hidden_stockpiles }
+		prerequisite = { focus = glw_mobilize_homeguard }
+		x = 0
+		y = 2
+		relative_position_id = glw_stitches_preparations
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_everything_ready entered"
+			}
+			add_tech_bonus = {
+				name = glw_everything_ready
+				bonus = 1
+				uses = 1
+				category = cat_land_doctrine
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_everything_ready exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_caravan_influence
+		icon = GFX_goal_generic_brahmin_trade
+		cost = 30.00
+		prerequisite = { focus = glw_assessing_situation focus = glw_old_knife }
+		available = {
+			NOT = { has_completed_focus = glw_caravan_exploitation }
+			has_idea = glw_caravan_in_exile
+		}
+		x = 5
+		y = 1
+		relative_position_id = glw_assessing_situation
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_caravan_influence entered"
+			}
+			568 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_caravan_influence exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_patches_presence
+		icon = GFX_goal_generic_focus_magazine_robcofun_wastelad
+		cost = 30
+		prerequisite = { focus = glw_old_knife }
+		x = 3
+		y = 1
+		relative_position_id = glw_assessing_situation
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_patches_presence entered"
+			}
+			add_stability = 0.10
+			random_unit_leader = {
+				add_defense = 1
+				add_logistics = 1
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_patches_presence exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_rebuild_settlements
+		icon = GFX_goal_generic_vault_tec_workshop
+		cost = 30
+		prerequisite = { focus = glw_patches_presence }
+		x = -1
+		y = 1
+		relative_position_id = glw_patches_presence
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_rebuild_settlements entered"
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+			add_tech_bonus = {
+				name = glw_rebuild_settlements
+				bonus = 0.25
+				uses = 1
+				category = industry
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_rebuild_settlements exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_police_chaos
+		icon = GFX_goal_generic_new_sheriff_in_town
+		cost = 30
+		prerequisite = { focus = glw_patches_presence }
+		x = 1
+		y = 1
+		relative_position_id = glw_patches_presence
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_police_chaos entered"
+			}
+			add_political_power = 25
+			increase_press_censorship_law = yes
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_police_chaos exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_share_what_we_have
+		icon = GFX_goal_NCR_Rationing
+		cost = 30
+		prerequisite = { focus = glw_rebuild_settlements }
+		prerequisite = { focus = glw_police_chaos }
+		x = 0
+		y = 2
+		relative_position_id = glw_patches_presence
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_share_what_we_have entered"
+			}
+			random_owned_state = {
+				limit = { impassable = no }
+				add_manpower = 150
+				add_resource = {
+					type = metal
+					amount = 4
+				}
+				add_resource = {
+					type = water
+					amount = 2
+				}
+			}
+			random_owned_state = {
+				limit = { impassable = no }
+				add_manpower = 150
+				add_resource = {
+					type = metal
+					amount = 4
+				}
+				add_resource = {
+					type = water
+					amount = 2
+				}
+			}
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_share_what_we_have exited"
+			}
+		}
+	}
+
+	focus = {
+		id = glw_listen_to_arriving_ghouls
+		icon = GFX_goal_ghoul_head
+		cost = 30.00
+		prerequisite = { focus = glw_everything_ready focus = glw_share_what_we_have }
+		mutually_exclusive = { focus = glw_check_back_to_midwest }
+		x = 3
+		y = 1
+		relative_position_id = glw_everything_ready
+		completion_reward = {
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_listen_to_arriving_ghouls entered"
+			}
+			add_country_leader_trait = colorado_patriot
+			if = {
+				limit = { has_global_flag = debug_logs }
+				log = "[GetDateText]: [Root.GetName] glw_listen_to_arriving_ghouls exited"
+			}
+		}
+	}
+	focus = {
+		id = glw_check_back_to_midwest
+		icon = GFX_goal_BOS_elder_recalled
+		cost = 30.00
+		prerequisite = { focus = glw_everything_ready focus = glw_share_what_we_have }
+		mutually_exclusive = { focus = glw_listen_to_arriving_ghouls }
+		x = 1
+		y = 1
+		relative_position_id = glw_everything_ready
+		available = {
+			has_war = no
+			is_in_faction = no
+			is_subject = no
+			any_neighbor_country = {
+				is_brotherhood_nation = yes
+				is_in_faction = yes
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					any_neighbor_country = {
+						is_brotherhood_nation = yes
+						is_in_faction = yes
+					}
+				}
+				random_neighbor_country = {
+					tooltip = [GLW.GetName]
+					limit = {
+						is_brotherhood_nation = yes
+						is_in_faction = yes
+					}
+					GLW = {
+						#This should be 'ask to join prev faction', but that isn't in our templater right now - Zusk/2024
+						join_prev_faction = yes
+					}
+				}
+			}
+			else = {
+				custom_effect_tooltip = glw_check_back_to_midwest_tt
+			}
+		}
+	}
+}

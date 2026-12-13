@@ -599,3 +599,26 @@ country_event = {
 		name = nf_two.303.a
 	}
 }
+
+# NCRvL: restored from OWB
+country_event = { #A tag capped TWO but is not at war with the Legion. Do they peace out or invite the Legion's wrath?
+	id = nf_two.12
+	title = nf_two.12.t
+	desc = nf_two.12.d
+
+	is_triggered_only = yes
+
+	option = { #Peace
+		name = nf_two.12.a
+		white_peace = TWO
+	}
+	option = {#War with the Legion!
+		name = nf_two.12.b
+		CES = {
+			declare_war_on = {
+				target = ROOT
+				type = annex_everything
+			}
+		}
+	}
+}

@@ -87,7 +87,8 @@ add_ideas = {
 	outsider_law_none
 	political_effort_state_press
 	normies_law_none
-	northern_colorado_famine
+	lum_singular_faith
+	northern_colorado_famine # NCRvL nerf
 }
 
 recruit_character = LUM_the_great_glowing_one

@@ -5967,7 +5967,7 @@ focus = {
 		relative_position_id = ncr_murphy_mossman_doctrine
 		prerequisite = { focus = ncr_murphy_mossman_doctrine }
 		completion_reward = {
-			add_ideas = NCR_protectors_of_justice
+			add_ideas = NCR_protectors_of_justice_idea
 			custom_effect_tooltip = ncr_mur_help_tt
 		}
 	}
@@ -9505,7 +9505,7 @@ focus = {
 					tbh_lawkeepers_tech_2 = 1
 					tbh_lawkeepers_tech_3 = 1
 				}
-				remove_ideas = ncr_we_are_the_republic
+				remove_ideas = ncr_we_are_the_republic_idea
 				remove_ideas = ncr_truth
 				remove_ideas = ncr_justice
 				remove_ideas = ncr_lessons_of_past

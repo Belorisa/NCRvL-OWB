@@ -319,12 +319,14 @@
 				}
 				promote_character = NEW_mr_bishop
 			}
-			else_if = {
-				limit = {
-					has_character = SHI_dr._sheng
-				}
-				promote_character = SHI_dr._sheng
-			}
+			# Invalid character. Cannot find anything related to this character in the files besides an event and loc for a non-existant description.
+			# Assuming this is just unfinished 4.0 work. Something for Violet and I to look into. Provided I don't immediately forget this ever existed. @tran
+			# else_if = {
+			# 	limit = {
+			# 		has_character = SHI_dr._sheng
+			# 	}
+			# 	promote_character = SHI_dr._sheng
+			# }
 			else_if = {
 				limit = {
 					has_character = RAP_shayna_wellby

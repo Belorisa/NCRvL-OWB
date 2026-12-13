@@ -2307,9 +2307,9 @@ focus_tree = {
 		}
 		completion_reward = {
 			army_experience = -50
-			NCR = {
-				country_event = nf_brotherhood_elh_ncr_relations.10
-			}
+			# NCR = {
+			# 	country_event = nf_brotherhood_elh_ncr_relations.10
+			# }
 			set_temp_variable = { temp_BOS_drift_add = 0.3 }
 			bos_boost_people_drift = yes
 			add_popularity = {

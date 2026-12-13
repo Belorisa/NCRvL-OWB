@@ -11189,3 +11189,42 @@ country_event = { #Shi and BoS Perspective - Agitate Sympathizers
 	}
 }
 # vim: set ft=pdx tw=79 :6
+
+# NCRvL: restored from OWB
+country_event = {
+	id = nf_brotherhood_effort_notifications.1
+	title = nf_brotherhood_effort_notifications.1.t
+	desc = nf_brotherhood_effort_notifications.1.d
+	picture = GFX_event_BOS_bunker_door
+
+	is_triggered_only = yes
+
+	option = {
+		name = nf_brotherhood_effort_notifications.1.a
+
+	}
+}
+
+# NCRvL: restored from OWB
+country_event = { ##Hey NCR the brotherhood is DMZing you!
+	immediate = { log = "[GetDateText]: [Root.GetName]: event nf_brotherhood_operations.10" }
+	id = nf_brotherhood_operations.10
+	title = nf_brotherhood_operations.10.t
+	desc = nf_brotherhood_operations.10.d
+	picture = GFX_event_BOS_desert_patrol
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = nf_brotherhood_operations.10.a
+		NCR = {
+			set_temp_variable = {
+				BOS_tension_to_add = 10
+			}
+			bos_change_tension = yes
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+
+}

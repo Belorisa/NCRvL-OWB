@@ -3940,4 +3940,123 @@ technologies = {
 		}
 	}
 
+	# NCRvL: restored from OWB
+	x01_unlock_tech = {
+		research_cost = 1.0
+
+		dependencies = {
+			blocked_unit_tech = 1
+		}
+
+		folder = {
+			name = fallout_focus_tree_folder
+			position = { x = @Row_unlock y = @Col_3 }
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+		custom_modifier_tooltip = scav_unlock_weapon_tt
+	}
+	# NCRvL: restored from OWB
+	louisiana_terrain_buff = {
+		research_cost = 1
+
+		dependencies = {
+			blocked_tech = 1
+		}
+
+		folder = {
+			name = fallout_focus_tree_folder
+			position = { x = @Row_tex y = @Col_5 }
+		}
+
+		allow = { always = no }
+
+		infantry = {
+			jungle = {
+				attack = 0.25
+				defence = 0.05
+				movement = 0.15
+			}
+			marsh = {
+				attack = 0.30
+				defence = 0.10
+				movement = 0.20
+			}
+			amphibious = {
+				attack = 0.20
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+		police_infantry = {
+			jungle = {
+				attack = 0.25
+				defence = 0.05
+				movement = 0.15
+			}
+			marsh = {
+				attack = 0.30
+				defence = 0.10
+				movement = 0.20
+			}
+			amphibious = {
+				attack = 0.20
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+		spec_ops = {
+			jungle = {
+				attack = 0.25
+				defence = 0.05
+				movement = 0.15
+			}
+			marsh = {
+				attack = 0.30
+				defence = 0.10
+				movement = 0.20
+			}
+			amphibious = {
+				attack = 0.20
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+		motorized = {
+			jungle = {
+				attack = 0.25
+				defence = 0.05
+				movement = 0.15
+			}
+			marsh = {
+				attack = 0.30
+				defence = 0.10
+				movement = 0.20
+			}
+			amphibious = {
+				attack = 0.20
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+		militia = {
+			jungle = {
+				attack = 0.25
+				defence = 0.05
+				movement = 0.15
+			}
+			marsh = {
+				attack = 0.30
+				defence = 0.10
+				movement = 0.20
+			}
+			amphibious = {
+				attack = 0.20
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+	}
 }

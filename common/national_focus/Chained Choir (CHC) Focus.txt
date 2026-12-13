@@ -2726,9 +2726,9 @@ focus_tree = {
 			}
 			set_temp_variable = { caps_to_add = 65 }
             add_caps = yes
-			hidden_effect = {
-				MXC = { load_oob = chchummingbird_mercs }
-			}
+			#hidden_effect = {
+			#	MXC = { load_oob = chchummingbird_mercs }
+			#}
 		}
 	}
 	focus = {

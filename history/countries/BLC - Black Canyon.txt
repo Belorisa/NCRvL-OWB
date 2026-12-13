@@ -1,6 +1,6 @@
 ﻿capital = 572
-oob = "BLC_2275"
-set_naval_oob = "BLC_2275_naval"
+#oob = "BLC_2275"
+#set_naval_oob = "BLC_2275_naval"
 
 set_technology = {
 	basic_supply_transport_tech = 1
@@ -56,6 +56,7 @@ set_technology = {
 	recon_company_tech_1  = 1
 	logistics_company_tech_1 = 1
 	#Ahead of time by a bit due to locked templates
+	ballistic_weaponry_tech_1 = 1
 	nautics_tech_1 = 1
 	light_navy_hull_tech_1 = 1
 	#waterproof_sealing_tech = 1
@@ -77,13 +78,39 @@ set_country_flag = grand_doctrine_ai
 set_country_flag = grand_infantry_doctrine_ai
 set_country_flag = is_colorado_newmexico_nation
 
+set_power_balance = {
+	id = BLC_centralization_scale
+	left_side = BLC_decentralization
+	right_side = BLC_centralization
+	set_default = yes
+}
+
+set_variable = { blc_cent_inf_pp = 50 }
+set_variable = { blc_cent_ind_pp = 50 }
+set_variable = { blc_cent_mil_pp = 50 }
+
+country_lock_all_division_template = yes
+set_variable = { BLC_DIVISION_CAP_RAIDERS = 12 }
+set_variable = { BLC_DIVISION_CAP_SETTLERS = 6 }
+set_variable = { BLC_DIVISION_CAP_TRIBALS = 6 }
+set_variable = { BLC_DIVISION_CAP_CARAVAN = 2 }
+
+#Iron Alliance has the option of joining the Blackrock Federation. Lets be nice to them if they ask for Houndlands stuff.
+set_variable = { return_stolen_territory_to@IRN = 1 }
+
 set_stability = 0.22
 set_war_support = 0.18
 set_convoys = 12
 set_research_slots = 3
+set_variable = { gatherings_counter = 1 }
 
 #BLC cant give up territory due to their unique civil war mechanics. Breaks their tree.
 set_variable = { never_return_stolen_territory = 1 }
+
+country_event = {
+	id = nf_black_canyon.8
+	days = 365
+}
 
 #38 = {
 #	add_dynamic_modifier = {
@@ -97,14 +124,57 @@ add_ideas = {
 	closed_economy
 	chems_banned
 	centralization_settler_minimum
-	northern_colorado_famine
+	blc_caravan_13
+	blc_occupation_of_boulder
+	blc_divided_political_scene1
+	blc_shunned_society
+	blc_unorganized_army
+	northern_colorado_famine # NCRvL nerf
 }
+
+add_dynamic_modifier = { modifier = caravan_13_dynamic_modifier }
+update_blc_influence = yes
+
+add_dynamic_modifier = { modifier = treaty_of_williams_BLC_dynamic_modifier }
+set_variable = { BLC_caps = 3 }
+set_variable = { BLC_metal = 4 }
+set_variable = { BLC_composites = 8 }
+set_variable = { BLC_advanced = 12 }
+set_variable = { BLC_IFD_donations = -1 }
+set_variable = { BLC_MFD_donations = -1 }
 
 #BLC = {
 #	GLW = {
 #		become_puppet_of_prev = yes
 #	}
 #}
+
+diplomatic_relation = {
+	country = GLW
+	relation = guarantee
+	active = yes
+}
+
+diplomatic_relation = {
+	country = GLW
+	relation = non_aggression_pact
+	active = yes
+}
+
+GLW = {
+	set_politics = {
+		ruling_party = ruler
+	}
+	set_political_party = {
+		ideology = ruler
+		popularity = 100
+	}
+	# diplomatic_relation = {
+	# 	country = BLC
+	# 	relation = non_aggression_pact
+	# 	active = yes
+	# }
+}
 
 set_truce = {
 	target = HAN
@@ -191,6 +261,7 @@ recruit_character = BLC_lady_veil
 #Dummy characters
 recruit_character = BLC_warden_jackson
 recruit_character = BLC_deputy_fischer
+recruit_character = WOO_cain
 #Actives
 activate_advisor = BLC_WARDED_CULTURAL_ADVISOR
 activate_advisor = BLC_BEARHARD_ECONOMIC_ADVISOR
@@ -235,3 +306,7 @@ create_equipment_variant = {
 		rear_2_custom_slot = ship_medium_mounted_gun_module
 	}
 }
+
+set_country_flag = blc_raiders_pacified   # NCRvL: no BLC split
+set_country_flag = blc_tribals_pacified
+set_country_flag = blc_settlers_pacified

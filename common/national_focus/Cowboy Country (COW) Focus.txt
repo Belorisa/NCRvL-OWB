@@ -1,0 +1,2209 @@
+# CODED BY THE COOLEST MOST SKIBITY PERSON EVER JUNE :3
+# designed and written by Applefries who is really cool
+focus_tree = {
+	id = COW_nf
+	country = {
+		factor= 0
+		modifier = {
+			add = 50
+			tag = COW
+		}
+	}
+
+	#Starting Focuses
+	focus = {
+		id = COW_pie_slice
+		icon = GFX_goal_LNS_rising_star
+		cost = 7
+		x = 20
+		y = 0
+		completion_reward = {
+			country_event = {
+				id = nf_COW.1
+			}
+		}
+	}
+
+	focus = {
+		id = COW_fear_makes_man_ugly
+		icon = GFX_goal_NCR_Pokersiege
+		cost = 7
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_pie_slice
+		}
+		relative_position_id = COW_pie_slice
+		completion_reward = {
+			country_event = {
+				id = nf_COW.2
+			}
+		}
+	}
+
+	focus = {
+		id = COW_rangers_arrive
+		icon = GFX_goal_NCR_Rangers_Lead_the_War
+		cost = 7
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_fear_makes_man_ugly
+		}
+		relative_position_id = COW_fear_makes_man_ugly
+		completion_reward = {
+			country_event = {
+				id = nf_COW.3
+			}
+		}
+	}
+
+	#legion war
+	focus = {
+		id = COW_cant_hide_no_more
+		icon = GFX_goal_CES_Heil_Caesar
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_rangers_arrive
+		}
+		relative_position_id = COW_rangers_arrive
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = COW_complete_when_legion_war_happens
+				always = no
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = CES }
+				has_war_with = CES
+				has_war_with = TWO
+				has_war_with = GDH
+			}
+		}
+		completion_reward = {
+			effect_tooltip = {
+				country_event = nf_COW.4
+			}
+		}
+		bypass_effect = {
+			country_event = nf_COW.4
+		}
+	}
+
+	focus = {
+		id = COW_ring_town_bell
+		icon = GFX_goal_cartel_bells
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_cant_hide_no_more
+		}
+		relative_position_id = COW_cant_hide_no_more
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = until_dismissal_conscription
+				}
+				add_manpower = 500
+			}
+			else_if = {
+				limit = {
+					has_idea = child_conscription
+				}
+				add_manpower = 1000
+			}
+			else_if = {
+				limit = {
+					has_idea = four_year_conscription
+				}
+				swap_ideas = {
+					remove_idea = four_year_conscription
+					add_idea = until_dismissal_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = two_year_conscription
+				}
+				swap_ideas = {
+					remove_idea = two_year_conscription
+					add_idea = until_dismissal_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = funded_militia_conscription
+				}
+				swap_ideas = {
+					remove_idea = funded_militia_conscription
+					add_idea = until_dismissal_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = volunteer_militia_conscription
+				}
+				swap_ideas = {
+					remove_idea = volunteer_militia_conscription
+					add_idea = until_dismissal_conscription
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				swap_ideas = {
+					remove_idea = disarmed_nation
+					add_idea = until_dismissal_conscription
+				}
+			}
+			country_event = nf_COW.15
+		}
+	}
+
+	focus = {
+		id = COW_look_at_attics
+		icon = GFX_goal_generic_scrap_city_housing
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_ring_town_bell
+		}
+		relative_position_id = COW_ring_town_bell
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = ballistic_equipment_2
+				amount = 500
+				producer = USA
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			custom_effect_tooltip = COW_look_at_attics_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_dig_in_backyard
+		icon = GFX_goal_generic_megaloader
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_look_at_attics
+		}
+		relative_position_id = COW_look_at_attics
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = ballistic_equipment_1
+				amount = 250
+				producer = USA
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			custom_effect_tooltip = COW_dig_in_backyard_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_riding_bear_into_battle
+		icon = GFX_goal_NCR_Bears_Roar
+		cost = 30
+		x = 0
+		y = 2
+		prerequisite = {
+			focus = COW_cant_hide_no_more
+		}
+		relative_position_id = COW_cant_hide_no_more
+		ai_will_do = {
+			factor = 25
+		}
+		available = {
+			OR = {
+				NCR = { has_war_with = CES }
+				date > 2282.2.1
+				AND = {
+					NCR = {
+						has_war = no
+						any_neighbor_country = { TAG = COW }
+					}
+					COW = {
+						has_war = no
+					}
+				}
+				dharma_way_exists = yes
+			}
+		}
+		bypass = {
+			COW = {
+				is_ally_with = NCR
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					dharma_way_exists = yes
+				}
+				unlock_decision_tooltip = COW_try_to_join_california_way
+			}
+			else = {
+				country_event = nf_COW.20
+				unlock_decision_tooltip = COW_try_to_join_ncr
+				hidden_effect = {
+					unlock_decision_tooltip = COW_try_to_join_california_way
+				}
+			}
+			custom_effect_tooltip = COW_riding_bear_into_battle_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_take_anyone_can_get
+		icon = GFX_goal_generic_recruitment_focus
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_cant_hide_no_more
+		}
+		relative_position_id = COW_cant_hide_no_more
+		ai_will_do = {
+			factor = 75
+		}
+		completion_reward = {
+			add_ideas = COW_cowboys_and_girls
+			add_manpower = 750
+		}
+	}
+
+	focus = {
+		id = COW_no_really_anyone
+		icon = GFX_goal_tribal_generic
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_take_anyone_can_get
+		}
+		ai_will_do = {
+			factor = 25
+		}
+		relative_position_id = COW_take_anyone_can_get
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = mutant_law_both
+				}
+				add_manpower = 2000
+			}
+			else_if = {
+				limit = {
+					has_idea = mutant_law_ghoul
+				}
+				swap_ideas = {
+					remove_idea = mutant_law_ghoul
+					add_idea = mutant_law_both
+				}
+				add_manpower = 1500
+			}
+			else_if = {
+				limit = {
+					has_idea = mutant_law_super
+				}
+				swap_ideas = {
+					remove_idea = mutant_law_super
+					add_idea = mutant_law_both
+				}
+				add_manpower = 1500
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = mutant_law_none
+					add_idea = mutant_law_both
+				}
+				add_manpower = 1000
+			}
+			if = {
+				limit = {
+					has_idea = undesirables_law_raider
+				}
+				add_manpower = 2000
+			}
+			else_if = {
+				limit = {
+					has_idea = undesirables_law_homicidal
+				}
+				swap_ideas = {
+					remove_idea = undesirables_law_homicidal
+					add_idea = undesirables_law_raider
+				}
+				add_manpower = 1000
+			}
+			else_if = {
+				limit = {
+					has_idea = undesirables_law_petty
+				}
+				swap_ideas = {
+					remove_idea = undesirables_law_petty
+					add_idea = undesirables_law_homicidal
+				}
+				add_manpower = 750
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = undesirables_law_none
+					add_idea = undesirables_law_petty
+				}
+				add_manpower = 500
+			}
+			custom_effect_tooltip = COW_mutant_laws_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_pay_to_find_your_heart
+		icon = GFX_goal_generic_money
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_no_really_anyone
+		}
+		relative_position_id = COW_no_really_anyone
+		ai_will_do = {
+			factor = 25
+		}
+		completion_reward = {
+			set_temp_variable = { caps_to_add = -50 }
+			add_caps = yes
+			division_template = {
+				name = "Arizona Mercenary Company"
+				regiments = {
+					police_infantry = { x = 0 y = 0 }
+					police_infantry = { x = 0 y = 1 }
+					police_infantry = { x = 0 y = 2 }
+					police_infantry = { x = 1 y = 0 }
+					police_infantry = { x = 1 y = 1 }
+					police_infantry = { x = 1 y = 2 }
+					police_infantry = { x = 2 y = 0 }
+					police_infantry = { x = 2 y = 1 }
+					police_infantry = { x = 2 y = 2 }
+					police_infantry = { x = 3 y = 0 }
+					police_infantry = { x = 3 y = 1 }
+					police_infantry = { x = 3 y = 2 }
+				}
+				support = {
+					recon_company = { x = 0 y = 0 }
+				}
+			}
+			2 = {
+				create_unit = {
+					division = "name = \"Whyajo Mercenaries\" division_template = \"Arizona Mercenary Company\" start_experience_factor = 0.8 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5328
+				}
+			}
+			330 = {
+				create_unit = {
+					division = "name = \"Casa Grande Mercenaries\" division_template = \"Arizona Mercenary Company\" start_experience_factor = 0.8 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5325
+				}
+			}
+			444 = {
+				create_unit = {
+					division = "name = \"Puerto Peñasco Mercenaries\" division_template = \"Arizona Mercenary Company\" start_experience_factor = 0.8 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5310
+				}
+				create_unit = {
+					division = "name = \"Caborca Mercenaries\" division_template = \"Arizona Mercenary Company\" start_experience_factor = 0.8 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5301
+				}
+			}
+			335 = {
+				create_unit = {
+					division = "name = \"Gila Bend Mercenaries\" division_template = \"Arizona Mercenary Company\" start_experience_factor = 0.8 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 3167
+				}
+			}
+			custom_effect_tooltip = COW_pay_heart_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_hard_long_road
+		icon = GFX_icon_road_start
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_dig_in_backyard
+		}
+		prerequisite = {
+			focus = COW_pay_to_find_your_heart
+		}
+		relative_position_id = COW_pay_to_find_your_heart
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			add_ideas = COW_long_highroad
+		}
+	}
+
+	focus = {
+		id = COW_bask_in_sun
+		icon = GFX_goal_sun_flag
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_hard_long_road
+		}
+		relative_position_id = COW_hard_long_road
+
+		available = {
+			516 = {
+				is_controlled_by = COW
+			}
+		}
+		bypass = {
+			62 = {
+				is_core_of = COW
+			}
+			207 = {
+				is_core_of = COW
+			}
+			247 = {
+				is_core_of = COW
+			}
+			283 = {
+				is_core_of = COW
+			}
+			297 = {
+				is_core_of = COW
+			}
+			516 = {
+				is_core_of = COW
+			}
+			588 = {
+				is_core_of = COW
+			}
+		}
+		completion_reward = {
+			TWO = {
+				every_core_state = {
+					add_core_of = COW
+				}
+			}
+			207 = { add_core_of = COW }
+		}
+	}
+
+	focus = {
+		id = COW_cowboy_angy_grrrrrr_so_scawyyy
+		icon = GFX_goal_generic_smoking_cowboy
+		cost = 15
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_bask_in_sun
+		}
+		relative_position_id = COW_bask_in_sun
+
+		available = {
+			owns_state = 520
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = COW_righteous_anger
+				days = 365
+			}
+		}
+	}
+
+	focus = {
+		id = COW_forgive_me_mama
+		icon = GFX_goal_NCR_Ranger_Core
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_hard_long_road
+		}
+		relative_position_id = COW_hard_long_road
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			COW = {
+				OR = {
+					has_war_with = CES
+					has_war_with = TWO
+				}
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = CES }
+				CES = { is_subject = yes }
+			}
+		}
+		completion_reward = {
+			country_event = nf_COW.5
+			CES = {
+				add_timed_idea = {
+					idea = COW_fighting_in_the_dirt
+					days = 365
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_rangers_memory
+		icon = GFX_goal_NCR_Rangers_Lead_the_War
+		cost = 15
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_forgive_me_mama
+		}
+		relative_position_id = COW_forgive_me_mama
+
+		available = {
+			controls_state = 596
+		}
+		completion_reward = {
+			country_event = nf_COW.7
+			596 = {
+				add_core_of = COW
+			}
+		}
+	}
+
+	focus = {
+		id = COW_alive_we_are_alive
+		icon = GFX_goal_TTM_End_Of_The_War
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_bask_in_sun
+		}
+		prerequisite = {
+			focus = COW_forgive_me_mama
+		}
+		relative_position_id = COW_bask_in_sun
+
+		available = {
+			owns_state = 520
+			OR = {
+				NOT = { country_exists = CES }
+				has_subject = CES
+			}
+		}
+		completion_reward = {
+			add_stability = 0.20
+			country_event = nf_COW.6
+			hidden_effect = { #just putting this here in case it isnt added automatically
+				if = {
+					limit = {
+						NOT = {
+							COW = {
+								has_idea = COW_legion_resistance_massive
+								has_idea = COW_legion_resistance_large
+								has_idea = COW_legion_resistance_medium
+								has_idea = COW_legion_resistance_small
+								has_idea = COW_legion_resistance_eliminated
+							}
+						}
+					}
+					add_ideas = COW_legion_resistance_massive
+					country_event = nf_COW.16
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_free_them_all
+		icon = GFX_goal_CES_slaves
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_alive_we_are_alive
+		}
+		relative_position_id = COW_alive_we_are_alive
+		completion_reward = {
+			add_manpower = 2500
+			add_ideas = COW_end_slavery
+		}
+	}
+
+	focus = {
+		id = COW_welcome_home_failure #not really a failure anymore smh
+		icon = GFX_goal_CES_phoenix
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_free_them_all
+		}
+		relative_position_id = COW_free_them_all
+		completion_reward = {
+			country_event = nf_COW.8
+			add_ideas = COW_restoring_arizona
+		}
+	}
+
+	focus = {
+		id = COW_cowboy_sunset
+		icon = GFX_goal_enc_arizona
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_welcome_home_failure
+		}
+		relative_position_id = COW_welcome_home_failure
+
+		available = {
+			has_completed_focus = COW_rangers_memory
+		}
+		completion_reward = {
+			country_event = nf_COW.9
+			# if = {
+			# 	limit = {
+			# 		is_in_faction = no
+			# 	}
+			# 	unlock_decision_tooltip = COW_choose_our_friends
+			# }
+			custom_effect_tooltip = COW_cowboy_sunset_tooltip
+		}
+	}
+
+	#Army tree part 1
+
+	focus = {
+		id = COW_ugly_kid_ranger #man they are ugly stinkyyyyy!
+		icon = GFX_goal_generic_smoking_cowboy
+		cost = 30
+		x = -9
+		y = 1
+		prerequisite = {
+			focus = COW_rangers_arrive
+		}
+		relative_position_id = COW_rangers_arrive
+		available = {
+			has_completed_focus = COW_rangers_arrive
+		}
+		completion_reward = {
+			army_experience = 50
+			country_event = nf_COW.13
+		}
+	}
+
+	#gates of hell
+	focus = {
+		id = COW_gates_of_hell
+		icon = GFX_goal_poseidon_poster
+		cost = 30
+		x = -2
+		y = 1
+		mutually_exclusive = {
+			focus = COW_wont_back_down
+		}
+		prerequisite = {
+			focus = COW_ugly_kid_ranger
+		}
+		relative_position_id = COW_ugly_kid_ranger
+		completion_reward = {
+			add_ideas = COW_frontier_fighters
+			add_tech_bonus = {
+				name = doctrine_bonus
+				bonus = 0.5
+				uses = 2
+				category = cat_terror_tactics
+			}
+			division_template = {
+				name = "Militia Force"
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+					militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+					militia = { x = 0 y = 0 }
+				}
+			}
+			2 = {
+				create_unit = {
+					division = "name = \"Whyajo Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5328
+				}
+			}
+			444 = {
+				create_unit = {
+					division = "name = \"Puerto Peñasco Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5310
+				}
+				create_unit = {
+					division = "name = \"Caborca Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5301
+				}
+			}
+			335 = {
+				create_unit = {
+					division = "name = \"Gila Bend Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 3167
+				}
+			}
+			330 = {
+				create_unit = {
+					division = "name = \"Three Sun Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 5325
+				}
+				create_unit = {
+					division = "name = \"Casa Grande Militia\" division_template = \"Militia Force\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = COW
+					prioritize_location = 2327
+				}
+			}
+			custom_effect_tooltip = COW_gates_of_hell_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_cling_to_lifeline
+		icon = GFX_goal_generic_automatron_splash
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_gates_of_hell
+		}
+		relative_position_id = COW_gates_of_hell
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_frontier_fighters
+				}
+				swap_ideas = {
+					remove_idea = COW_frontier_fighters
+					add_idea = COW_frontier_fighters_a
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = COW_frontier_fighters_b
+					add_idea = COW_frontier_fighters_ab
+				}
+			}
+			set_technology = {
+				settler_caravanmilitia = 1
+			}
+			set_temp_variable = { caps_to_add = 100 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_need_bodies
+		icon = GFX_goal_RRG_the_common_man
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_cling_to_lifeline
+		}
+		relative_position_id = COW_cling_to_lifeline
+		completion_reward = {
+			army_experience = 50
+			add_manpower = 1000
+		}
+	}
+
+	focus = {
+		id = COW_lessons_with_legion #hi im caesar, this is my ted talk
+		icon = GFX_goal_CES_legionary
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_gates_of_hell
+		}
+		relative_position_id = COW_gates_of_hell
+		completion_reward = {
+			custom_effect_tooltip = COW_legion_outpost_tooltip
+			hidden_effect = {
+				every_owned_state = {
+					limit = {
+						any_neighbor_state = {
+							owner = {
+								OR = {
+									tag = CES
+									is_subject_of = CES
+									is_in_faction_with = CES
+									tag = gdh
+								}
+							}
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_what_are_we_fighting_for
+		icon = GFX_goal_TTM_Defending_Our_Ideals
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_lessons_with_legion
+		}
+		relative_position_id = COW_lessons_with_legion
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_frontier_fighters
+				}
+				swap_ideas = {
+					remove_idea = COW_frontier_fighters
+					add_idea = COW_frontier_fighters_b
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = COW_frontier_fighters_a
+					add_idea = COW_frontier_fighters_ab
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_cowboy_rallies_town
+		icon = GFX_goal_generic_new_sheriff_in_town
+		cost = 60
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_need_bodies
+		}
+		prerequisite = {
+			focus = COW_what_are_we_fighting_for
+		}
+		relative_position_id = COW_what_are_we_fighting_for
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = COW_frontier_fighters_ab
+				add_idea = COW_frontier_fighters_abc
+			}
+		}
+	}
+
+	#wont back down
+	focus = {
+		id = COW_wont_back_down
+		icon = GFX_goal_generic_focus_magazine_gunsandbullets_take_aim
+		cost = 30
+		x = 2
+		y = 1
+		mutually_exclusive = {
+			focus = COW_gates_of_hell
+		}
+		prerequisite = {
+			focus = COW_ugly_kid_ranger
+		}
+		relative_position_id = COW_ugly_kid_ranger
+		completion_reward = {
+			add_ideas = COW_relying_on_rangers
+			add_tech_bonus = {
+				name = doctrine_bonus
+				bonus = 0.5
+				uses = 1
+				category = cat_roman_tactics
+			}
+		}
+	}
+
+	focus = {
+		id = COW_arizonas_last_spark
+		icon = GFX_goal_enc_arizona
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_wont_back_down
+		}
+		relative_position_id = COW_wont_back_down
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_relying_on_rangers_b
+				}
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_b
+					add_idea = COW_relying_on_rangers_ab
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers
+					add_idea = COW_relying_on_rangers_a
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = spec_ops_equipment_2
+				amount = 500
+				producer = USA
+			}
+		}
+	}
+
+	focus = {
+		id = COW_fight_for_vengence
+		icon = GFX_goal_generic_legion_speared
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_arizonas_last_spark
+		}
+		relative_position_id = COW_arizonas_last_spark
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_relying_on_rangers_ab
+				}
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_ab
+					add_idea = COW_relying_on_rangers_aab
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_a
+					add_idea = COW_relying_on_rangers_aa
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 1
+				category = spec_force_equipment_tech_category
+			}
+			if = {
+				limit = {
+					COW = {
+						OR = {
+							has_war_with = CES
+							has_war_with = TWO
+						}
+					}
+				}
+				add_timed_idea = {
+					idea = COW_fight_for_vengeance_attack_legion
+					days = 365
+				}
+			}
+			custom_effect_tooltip = COW_fight_for_vengence_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_cling_to_our_values #traditions are LAMEEEEE!!!! smh
+		icon = GFX_goal_generic_wasteland_girl
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_wont_back_down
+		}
+		relative_position_id = COW_wont_back_down
+		completion_reward = {
+			set_technology = {
+				military_heritage_unlock_tech = 1
+				hq_elite_ops_unlock_tech = 1
+			}
+		}
+	}
+
+	focus = {
+		id = COW_time_for_new_blood
+		icon = GFX_goal_BRK_war
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_cling_to_our_values
+		}
+		relative_position_id = COW_cling_to_our_values
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_relying_on_rangers
+				}
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers
+					add_idea = COW_relying_on_rangers_b
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = COW_relying_on_rangers_a
+				}
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_a
+					add_idea = COW_relying_on_rangers_ab
+				}
+			}
+			else = {
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_aa
+					add_idea = COW_relying_on_rangers_aab
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_cowboys_big_return
+		icon = GFX_goal_generic_cowboys
+		cost = 60
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_fight_for_vengence
+		}
+		prerequisite = {
+			focus = COW_time_for_new_blood
+		}
+		relative_position_id = COW_fight_for_vengence
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = ballistic_equipment_3
+				amount = 300
+				producer = USA
+			}
+			add_equipment_to_stockpile = {
+				type = spec_ops_equipment_5
+				amount = 150
+				producer = USA
+			}
+			swap_ideas = {
+				remove_idea = COW_relying_on_rangers_aab
+				add_idea = COW_relying_on_rangers_aabc
+			}
+		}
+	}
+
+	#army tree part 2
+
+	focus = {
+		id = COW_army_of_freedom #MURCA #1
+		icon = GFX_goal_generic_freedom
+		cost = 60
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = COW_cowboy_rallies_town
+			focus = COW_cowboys_big_return
+		}
+		relative_position_id = COW_cowboy_rallies_town
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_relying_on_rangers_aabc
+				}
+				swap_ideas = {
+					remove_idea = COW_relying_on_rangers_aabc
+					add_idea = COW_relying_on_rangers_final
+				}
+				every_unit_leader = {
+					add_attack = 2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = COW_frontier_fighters_abc
+				}
+				swap_ideas = {
+					remove_idea = COW_frontier_fighters_abc
+					add_idea = COW_frontier_fighters_final
+				}
+				every_unit_leader = {
+					add_defense = 2
+				}
+			}
+			else = {
+				custom_effect_tooltip = COW_freedom_tooltip
+			}
+			country_event = nf_COW.30
+		}
+	}
+
+	#army tree part 2 section 1
+
+	focus = {
+		id = COW_cowboys_without_horses #what about cows smh
+		icon = GFX_icon_two_cowboy_rule
+		cost = 40
+		x = -4
+		y = 1
+		prerequisite = {
+			focus = COW_army_of_freedom
+		}
+		relative_position_id = COW_army_of_freedom
+		completion_reward = {
+			set_technology = {
+				vehicles_tech_level_settler = 1
+			}
+		}
+	}
+
+	focus = {
+		id = COW_more_stable_transport #stable, get it, hehehhe
+		icon = GFX_icon_two_car_rectangle
+		cost = 40
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_cowboys_without_horses
+		}
+		relative_position_id = COW_cowboys_without_horses
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.75
+				uses = 1
+				category = motorized_equipment_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_its_called_horsepower
+		icon = GFX_goal_generic_engine
+		cost = 40
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_cowboys_without_horses
+		}
+		relative_position_id = COW_cowboys_without_horses
+		completion_reward = {
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.25
+				ahead_reduction = 1
+				uses = 1
+				category = motorized_equipment_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_fine_ill_try_your_wagon
+		icon = GFX_goal_generic_truck_2
+		cost = 40
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_more_stable_transport
+		}
+		prerequisite = {
+			focus = COW_its_called_horsepower
+		}
+		relative_position_id = COW_more_stable_transport
+		completion_reward = {
+			add_ideas = COW_wagon_idea #i know i know im the greatest at naming things
+			add_equipment_to_stockpile = {
+				type = light_motorized_equipment_2
+				amount = 500
+				producer = USA
+			}
+		}
+	}
+
+	#army tree part 2 section 2
+
+	focus = {
+		id = COW_look_em_in_eye
+		icon = {
+			GFX_goal_CAR_bbq_cowboy = {
+				has_global_flag = OWB_wild_wasteland_enabled_global_flag
+			}
+			GFX_goal_COW_look_em_in_the_eyes = yes
+		}
+		icon = GFX_goal_COW_look_em_in_the_eyes
+		cost = 40
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_army_of_freedom
+		}
+		relative_position_id = COW_army_of_freedom
+		completion_reward = {
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 3
+				category = infantry_weapons_tech_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_walk_five_paces
+		icon = GFX_goal_lever_action_cowboy
+		cost = 40
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_look_em_in_eye
+		}
+		relative_position_id = COW_look_em_in_eye
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = demolitions_equipment_1
+				amount = 250
+				producer = USA
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.75
+				uses = 1
+				category = support_demolitions_tech_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_turn_around #BOO!
+		icon = GFX_goal_cowboy_hat
+		cost = 40
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_look_em_in_eye
+		}
+		relative_position_id = COW_look_em_in_eye
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = anti_tank_equipment_1
+				amount = 150
+				producer = USA
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.75
+				uses = 1
+				category = support_anti_tank_tech_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_draw
+		icon = GFX_goal_revolver
+		cost = 40
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_walk_five_paces
+		}
+		prerequisite = {
+			focus = COW_turn_around
+		}
+		relative_position_id = COW_turn_around
+		completion_reward = {
+			set_technology = {
+				support_tech_level_scientific = 1
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.25
+				ahead_reduction = 1
+				uses = 1
+				category = infantry_tech_category
+			}
+		}
+	}
+
+	#army tree part 2 section 3
+
+	focus = {
+		id = COW_trading_spurs_for_wings
+		icon = GFX_goal_generic_airplane
+		cost = 40
+		x = 4
+		y = 1
+		prerequisite = {
+			focus = COW_army_of_freedom
+		}
+		relative_position_id = COW_army_of_freedom
+		completion_reward = {
+			set_technology = {
+				air_tech_level_settler = 1
+			}
+		}
+	}
+
+	focus = {
+		id = COW_plenty_of_fields_to_crash
+		icon = GFX_goal_SHI_norton_land
+		cost = 40
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_trading_spurs_for_wings
+		}
+		relative_position_id = COW_trading_spurs_for_wings
+		completion_reward = {
+			add_manpower = -6
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 2
+				category = air_tech_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_how_do_you_do_fancy_pants #good since im sooo fancy
+		icon = GFX_goal_generic_air_doctrines_focus
+		cost = 40
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_trading_spurs_for_wings
+		}
+		relative_position_id = COW_trading_spurs_for_wings
+		completion_reward = {
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.75
+				uses = 1
+				category = air_tech_category
+			}
+			random_owned_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			2 = {
+				add_building_construction = {
+					type = air_base
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_who_said_cowboys_cant_fly
+		icon = GFX_goal_generic_fighter
+		cost = 40
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_plenty_of_fields_to_crash
+		}
+		prerequisite = {
+			focus = COW_how_do_you_do_fancy_pants
+		}
+		relative_position_id = COW_how_do_you_do_fancy_pants
+		completion_reward = {
+			air_experience = 50
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 50
+				producer = USA
+			}
+		}
+	}
+
+	#economy tree
+
+	focus = {
+		id = COW_home_on_the_range
+		icon = GFX_goal_buffalo
+		cost = 30
+		x = 9
+		y = 1
+		prerequisite = {
+			focus = COW_rangers_arrive
+		}
+		relative_position_id = COW_rangers_arrive
+		available = {
+			has_completed_focus = COW_rangers_arrive
+		}
+		completion_reward = {
+			2 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+
+	focus = {
+		id = COW_i_know_the_tohono
+		icon = GFX_icon_two_tohono_annex_3
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_home_on_the_range
+		}
+		relative_position_id = COW_home_on_the_range
+		completion_reward = {
+			give_guarantee = TON
+			add_manpower = 500
+			add_equipment_to_stockpile = {
+				type = ballistic_equipment_1
+				amount = 500
+				producer = USA
+			}
+			custom_effect_tooltip = COW_tohono_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_refugees_rangers_ranchers
+		icon = GFX_goal_DLN_settling_countryside
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_i_know_the_tohono
+		}
+		relative_position_id = COW_i_know_the_tohono
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = RBD
+				}
+				add_ideas = RBD_ranching_lifestyle
+			}
+			else = {
+				add_ideas = COW_rancher_refugees
+				add_offsite_building = {
+					type = arms_factory
+					level = 2
+				}
+				add_offsite_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+			custom_effect_tooltip = COW_rrr_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_where_wayward_ranger_roam
+		icon = GFX_goal_NCR_Rangers_Lead_the_War
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_refugees_rangers_ranchers
+		}
+		relative_position_id = COW_refugees_rangers_ranchers
+
+		available = {
+			OR = {
+				NOT = { country_exists = DES }
+				DES = { has_completed_focus = des_showdown }
+			}
+			has_tech = radio_detection
+		}
+		completion_reward = {
+			country_event = nf_COW.14
+			custom_effect_tooltip = COW_ranchers_roam_tooltip
+		}
+	}
+
+	#city living
+	focus = {
+		id = COW_i_wanna_see_a_city
+		icon = GFX_goal_generic_scyscrapers_postwar
+		cost = 30
+		x = 4
+		y = 2
+		prerequisite = {
+			focus = COW_home_on_the_range
+		}
+		relative_position_id = COW_home_on_the_range
+		completion_reward = {
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+			set_temp_variable = { caps_to_add = 50 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_everyone_does_their_part
+		icon = GFX_goal_generic_road_construction
+		cost = 30
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = COW_i_wanna_see_a_city
+		}
+		relative_position_id = COW_i_wanna_see_a_city
+		completion_reward = {
+			444 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_everyone_gets_a_piece
+		icon = GFX_goal_generic_welcome_home
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_everyone_does_their_part
+		}
+		relative_position_id = COW_everyone_does_their_part
+		completion_reward = {
+			add_ideas = COW_share_our_pie
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 1
+				category = tool_tech
+			}
+		}
+	}
+
+	focus = {
+		id = COW_cowboy_city
+		icon = GFX_goal_generic_sheriff_badge
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_everyone_gets_a_piece
+		}
+		relative_position_id = COW_everyone_gets_a_piece
+		completion_reward = {
+			add_victory_points = {
+				province = 5328
+				value = 15
+			}
+			2 = {
+				set_state_category = large_city
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+				add_manpower = 5000
+			}
+			set_temp_variable = { caps_to_add = 75 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_a_long_walk_to_water
+		icon = GFX_goal_pal_exploit_countryside
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_i_wanna_see_a_city
+		}
+		relative_position_id = COW_i_wanna_see_a_city
+		completion_reward = {
+			add_resource = {
+				type = water
+				amount = 10
+				state = 444
+			}
+			444 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 3000
+			}
+			add_victory_points = {
+				province = 5301
+				value = 5
+			}
+			add_victory_points = {
+				province = 5310
+				value = 5
+			}
+			set_temp_variable = { caps_to_add = 25 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_talk_to_prospectors
+		icon = GFX_goal_BRA_old_prospector
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_a_long_walk_to_water
+		}
+		relative_position_id = COW_a_long_walk_to_water
+		completion_reward = {
+			add_resource = {
+				type = metal
+				amount = 5
+				state = 2
+			}
+			add_resource = {
+				type = composites
+				amount = 3
+				state = 2
+			}
+			add_resource = {
+				type = circuitry
+				amount = 2
+				state = 2
+			}
+			2 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 1
+				category = resource_and_agriculture_category
+			}
+			set_temp_variable = { caps_to_add = 25 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_theres_money_in_them_mines
+		icon = GFX_goal_generic_mining_miners
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_talk_to_prospectors
+		}
+		relative_position_id = COW_talk_to_prospectors
+		completion_reward = {
+			add_ideas = COW_running_for_the_hills
+			add_equipment_to_stockpile = {
+				type = demolitions_equipment_1
+				amount = 250
+				producer = USA
+			}
+			2 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			330 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			335 = {
+				set_state_category = town
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			444 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			set_temp_variable = { caps_to_add = 50 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_you_dont_build_a_barn
+		icon = GFX_goal_generic_barn
+		cost = 30
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = COW_i_wanna_see_a_city
+		}
+		relative_position_id = COW_i_wanna_see_a_city
+		completion_reward = {
+			add_ideas = COW_building_in_modern_times
+			335 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+
+	focus = {
+		id = COW_what_do_you_think_this_is
+		icon = GFX_goal_generic_western
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_you_dont_build_a_barn
+		}
+		relative_position_id = COW_you_dont_build_a_barn
+		completion_reward = {
+			330 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			335 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 2
+				category = construction_category
+			}
+		}
+	}
+
+	focus = {
+		id = COW_got_that_building_up_to_code
+		icon = GFX_goal_generic_building_focus
+		cost = 30
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_what_do_you_think_this_is
+		}
+		relative_position_id = COW_what_do_you_think_this_is
+		completion_reward = {
+			add_victory_points = {
+				province = 5325
+				value = 5
+			}
+			add_victory_points = {
+				province = 2327
+				value = 5
+			}
+			add_victory_points = {
+				province = 3167
+				value = 5
+			}
+			2 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			330 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 500
+			}
+			335 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 1500
+			}
+			444 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			set_temp_variable = { caps_to_add = 75 }
+			add_caps = yes
+		}
+	}
+
+	focus = {
+		id = COW_from_houses_to_homes
+		icon = GFX_goal_generic_scrap_city_housing
+		cost = 60
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = COW_cowboy_city
+		}
+		prerequisite = {
+			focus = COW_theres_money_in_them_mines
+		}
+		prerequisite = {
+			focus = COW_got_that_building_up_to_code
+		}
+		relative_position_id = COW_theres_money_in_them_mines
+		completion_reward = {
+			set_technology = {
+				habitation_tech_level_scientific = 1
+			}
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 3000
+			}
+			330 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 500
+			}
+			335 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 1500
+			}
+			444 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 2000
+			}
+			set_temp_variable = { caps_to_add = 100 }
+			add_caps = yes
+		}
+	}
+
+	#country living
+	focus = {
+		id = COW_country_living
+		icon = GFX_goal_generic_desert
+		cost = 30
+		x = -4
+		y = 2
+		prerequisite = {
+			focus = COW_home_on_the_range
+		}
+		relative_position_id = COW_home_on_the_range
+		completion_reward = {
+			add_political_power = 100
+			add_tech_bonus = {
+				name = tech_bonus_tree_tt
+				bonus = 0.5
+				uses = 2
+				category = agriculture_tech
+			}
+			country_event = nf_COW.19
+		}
+	}
+
+	focus = {
+		id = COW_texas_red
+		icon = GFX_goal_generic_texas2
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_country_living
+		}
+		relative_position_id = COW_country_living
+		completion_reward = {
+			country_event = nf_COW.17
+			custom_effect_tooltip = COW_texas_red_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_california_cowboys
+		icon = GFX_goal_generic_smoking_cowboy
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_texas_red
+		}
+		relative_position_id = COW_texas_red
+
+		available = { # not exactly what applefries wanted but im too lazy
+			OR = {
+				NCR = { RAP = { all_core_land_owned_by_prev_sphere = yes } }
+				date > 2276.7.1
+			}
+		}
+		bypass = {
+			NOT = {
+				country_exists = NCR
+			}
+		}
+		completion_reward = {
+			country_event = nf_COW.100
+			custom_effect_tooltip = COW_california_cowboys_tooltip
+		}
+	}
+
+	focus = {
+		id = COW_we_get_our_say
+		icon = GFX_goal_pal_vault_city
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_country_living
+		}
+		relative_position_id = COW_country_living
+		completion_reward = {
+			add_ideas = COW_everyone_gets_a_say
+			country_event = nf_COW.31
+		}
+	}
+
+	focus = {
+		id = COW_do_it_for_yourself
+		icon = GFX_goal_generic_enginner_worker
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_we_get_our_say
+		}
+		relative_position_id = COW_we_get_our_say
+		completion_reward = {
+			add_ideas = COW_self_reliant_population
+			444 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_getting_folks_up_to_speed
+		icon = GFX_goal_generic_communcation_focus
+		cost = 30
+		x = 0
+		y = 2
+		prerequisite = {
+			focus = COW_country_living
+		}
+		relative_position_id = COW_country_living
+		completion_reward = {
+			add_ideas = COW_public_schooling
+		}
+	}
+
+	focus = {
+		id = COW_look_out_for_yourself
+		icon = GFX_goal_generic_f76_player
+		cost = 30
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = COW_texas_red
+		}
+		prerequisite = {
+			focus = COW_getting_folks_up_to_speed
+		}
+		relative_position_id = COW_getting_folks_up_to_speed
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_cowboy_living_b
+				}
+				swap_ideas = {
+					remove_idea = COW_cowboy_living_b
+					add_idea = COW_cowboy_living_ab
+				}
+			}
+			else = {
+				add_ideas = COW_cowboy_living_a
+			}
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COW_look_out_for_each_other
+		icon = GFX_goal_pal_the_league
+		cost = 30
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = COW_we_get_our_say
+		}
+		prerequisite = {
+			focus = COW_getting_folks_up_to_speed
+		}
+		relative_position_id = COW_getting_folks_up_to_speed
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = COW_cowboy_living_a
+				}
+				swap_ideas = {
+					remove_idea = COW_cowboy_living_a
+					add_idea = COW_cowboy_living_ab
+				}
+			}
+			else = {
+				add_ideas = COW_cowboy_living_b
+			}
+			2 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+}

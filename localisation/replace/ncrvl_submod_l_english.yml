@@ -1,0 +1,3 @@
+﻿l_english:
+ # NCRvL submod - from submod_l_english.yml
+ tooltip_2radio:0 "§RAll affected units will require 5 more Radios per battalion§! (§YTotal Need/Total Stockpile:§! [?total_unit|R0]/[?radios_stored|R0])"

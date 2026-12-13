@@ -1,0 +1,83 @@
+# options for map_icon_category:
+# For land units: infantry,armored,other
+# For sea units: ship,transport,uboat
+
+sub_units = {
+	monster_support = {
+		sprite = infantry
+		map_icon_category = infantry
+		# special_forces = yes
+		priority = 0
+		active = no
+		affects_speed = no
+
+		type = {
+			infantry
+			support
+		}
+
+		group = support
+		regimental = no
+
+		categories = {
+			category_army
+			category_support
+			category_combat_support
+		}
+
+		max_strength = 30
+		max_organisation = 0
+		default_morale = 0.15
+		manpower = 30 # 500
+		training_time = 60
+		weight = 0.5
+		supply_consumption = 0.7
+
+		essential = {
+			monster_equipment
+		}
+
+		need = {
+			monster_equipment = 30
+		}
+
+		can_be_parachuted = no
+
+		#mummies! Shambling creatures across the endless desert
+		#Easier for esoteric and creepy creatures to march across a desert then it is
+		#for humans who need food and water.
+		desert = {
+			attack = 0.10
+			defence = 0.10
+		}
+		jungle = {
+			attack = 0.10
+			defence = 0.10
+		}
+		forest = {
+			attack = 0.10
+			defence = 0.10
+		}
+		#Swamp monsters!
+		marsh = {
+			attack = 0.15
+			defence = 0.15
+		}
+		#Flavor is like 'monster from the black lagoon!'
+		#Also mechanically made to help Ouroboros more easily breech the many rivers and major crossings in its campaign.
+		#Do not change without asking me - Zusk
+		amphibious = {
+			attack = 0.25
+			defence = 0.25
+		}
+		river = {
+			attack = 0.25
+			defence = 0.25
+		}
+		#Bonus is smaller because humans have an easier time hiding from big, shambling creatures
+		urban = {
+			attack = 0.05
+			defence = 0.05
+		}
+	}
+}

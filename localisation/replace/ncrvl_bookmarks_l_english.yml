@@ -1,0 +1,3 @@
+﻿l_english:
+ # NCRvL submod - from bookmarks_l_english.yml
+ COUNTRY_SELECTION_CHARACTER_DESC:0 "$NAME|Y$ $DESC|$\n$TRAITS_DESC|$"

@@ -1,0 +1,14 @@
+﻿l_english:
+ # NCRvL submod - from events_CES_l_english.yml
+ nf_legion.420.t:0 "The Old World Wall"
+ nf_legion.420.d:0 "Since the defeat at the battle of Hoover Dam, the reformation of the Legion and Caesar's New Rome increasingly remains out of reach, he becomes acutely aware of his failing health and the mounting stress of commanding thousands. Day by day, the burden weighs heavily upon him. He contemplates whether he truly embodies what his Legion demands to achieve its glory, pondering deeply and reflecting on the accomplishments under his leadership. He could very easily pass on his will to another should he attempt to let the auto-doc's euthanasia take him silently into the night. Or he could continue down the road that he has laid out, Mars and his sons not far behind him.\n\nAfterall..."
+ nf_legion.420.a:0 "Rome wasn't built in a day."
+ nf_legion.420.b:0 "Rome had many leaders in it's day.(This Kill Cesar even if healed)"
+ nf_Legion.111.f:0 "Numquam melius tibi servitur quam a te ipso."
+ nf_navajo.12.title:0 "The Navajo's Coastal Home"
+ nf_navajo.12.desc:0 "The Navajo have been given a new home on the coast, where they can fish and trade with the rest of the world. The new location is a welcome change for the tribe, who have been struggling to survive in the harsh desert environment. The Navajo are grateful for the opportunity to start fresh and build a new life for themselves by the sea."
+ nf_navajo.11.title:0 "The Navajo's Return to Red Mesa"
+ nf_navajo.11.desc:0 "The Navajo have returned to their ancestral home of Red Mesa, where they can reconnect with their roots and traditions. The return to Red Mesa is a significant moment for the tribe, who have been displaced from their land for many years. The Navajo are excited to be back in their homeland and are looking forward to rebuilding their community and preserving their culture."
+ nf_navajo.10.title:0 "The Navajo's Ask for Chinle back"
+ nf_navajo.10.desc:0 "The Navajo have requested to return to their former home of Chinle, where they can reconnect with their roots and traditions. The request to return to Chinle is a significant moment for the tribe, who have been displaced from their land for many years. The Navajo are hopeful that they will be able to return to Chinle and rebuild their community there."
+ nf_navajo.10.a:0 "We will grant you your land back, Navajo"

@@ -112,13 +112,13 @@ recruit_character = TWO_simon_bellingham
 recruit_character = TWO_carmen_capdevila
 recruit_character = TWO_leeroy_waltrip
 recruit_character = TWO_albanus
-recruit_character = TWO_buck_teague
-recruit_character = TWO_william_herschel
+recruit_character = TWO_billy_clanton
 recruit_character = TWO_wyatt
 recruit_character = TWO_rudel_castro
 recruit_character = TWO_merito_mortimer
 recruit_character = TWO_tiny_labonte
 recruit_character = TWO_ruby_flock
+recruit_character = TWO_lacerta
 
 add_ideas = {
 	TWO_legionem_foederati

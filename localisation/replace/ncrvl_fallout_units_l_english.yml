@@ -1,0 +1,7 @@
+﻿l_english:
+ # NCRvL submod - from fallout_units_l_english.yml
+ hq_infantry_desc:0 "A smaller infantry battalion, dedicated towards HQ security."
+ hq_motorized_desc:0 "Infantry in motorized vehicles, allowing more rapid relocation of the HQ."
+ hq_robot_desc:0 ""
+ hq_super_mutant_desc:0 ""
+ hq_power_armour_desc:0 ""

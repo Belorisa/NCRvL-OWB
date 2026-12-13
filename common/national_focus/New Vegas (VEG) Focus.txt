@@ -3013,75 +3013,75 @@ focus_tree = {
 			}
 		}
 	}
-	focus = {
-		id = veg_nevadapact
-		icon = GFX_goal_generic_nevada_pact
-		cost = 60
-		prerequisite = {
-			focus = veg_allin
-		}
-		x = 18
-		y = 12
-		allow_branch = {
-			always = no
-		}
-		available = {
-			is_subject = no
-			OR = {
-				is_in_faction = no
-				is_faction_of_one = yes
-				is_northern_mojave_pact_leader = yes
-			}
-		}
-		completion_reward = {
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_nevadapact entered"
-			}
-			add_ideas = cultofpersonality
-			if = {
-				limit = {
-					has_global_flag = nevadapact
-				}
-				if = {
-					limit = {
-						NEW = {
-							is_faction_leader = yes
-						}
-						NEW = { exists = yes }
-					}
-					NEW = {
-						country_event = { days = 1 id = nf_vegas.37 }
-					}
-				}
-				if = {
-					limit = {
-						DES = {
-							is_faction_leader = yes
-						}
-						DES = { exists = yes }
-					}
-					DES = {
-						country_event = { days = 1 id = nf_vegas.37 }
-					}
-				}
-			}
-			if = {
-				limit = {
-					NOT = {
-						has_global_flag = nevadapact
-					}
-				}
-				VEG = {
-					country_event = { days = 1 id = nf_vegas.30 }
-				}
-			}
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_nevadapact exited"
-			}
-		}
-	}
+	#focus = {
+	#	id = veg_nevadapact
+	#	icon = GFX_goal_generic_nevada_pact
+	#	cost = 60
+	#	prerequisite = {
+	#		focus = veg_allin
+	#	}
+	#	x = 18
+	#	y = 12
+	#	allow_branch = {
+	#		always = no
+	#	}
+	#	available = {
+	#		is_subject = no
+	#		OR = {
+	#			is_in_faction = no
+	#			is_faction_of_one = yes
+	#			#is_northern_mojave_pact_leader = yes
+	#		}
+	#	}
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_nevadapact entered"
+	#		}
+	#		add_ideas = cultofpersonality
+	#		if = {
+	#			limit = {
+	#				has_global_flag = nevadapact
+	#			}
+	#			if = {
+	#				limit = {
+	#					NEW = {
+	#						is_faction_leader = yes
+	#					}
+	#					NEW = { exists = yes }
+	#				}
+	#				NEW = {
+	#					country_event = { days = 1 id = nf_vegas.37 }
+	#				}
+	#			}
+	#			if = {
+	#				limit = {
+	#					DES = {
+	#						is_faction_leader = yes
+	#					}
+	#					DES = { exists = yes }
+	#				}
+	#				DES = {
+	#					country_event = { days = 1 id = nf_vegas.37 }
+	#				}
+	#			}
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = {
+	#					has_global_flag = nevadapact
+	#				}
+	#			}
+	#			VEG = {
+	#				country_event = { days = 1 id = nf_vegas.30 }
+	#			}
+	#		}
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_nevadapact exited"
+	#		}
+	#	}
+	#}
 	focus = {
 		id = veg_lucky38
 		icon = GFX_goal_VEG_The_Lucky_38
@@ -3264,136 +3264,136 @@ focus_tree = {
 			}
 		}
 	}
-	focus = {
-		id = veg_fourthfam
-		icon = GFX_goal_BOS_the_mojave_signal
-		cost = 60
-		prerequisite = {
-			focus = veg_lucky38
-		}
-		allow_branch = {
-			always = no
-		}
-		x = 37
-		y = 9
-		available = {
-			VEG = {
-				has_completed_focus = veg_assassinate
-				is_in_faction_with = MOJ
-			}
-		}
-		completion_reward = {
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_fourthfam entered"
-			}
-			add_research_slot = 1
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_fourthfam exited"
-			}
-		}
-	}
-	focus = {
-		id = veg_elijah
-		icon = GFX_goal_BOS_the_mojave_signal
-		cost = 60
-		prerequisite = {
-			focus = veg_fourthfam
-		}
-		x = 37
-		y = 10
-		completion_reward = {
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_elijah entered"
-			}
-			add_ideas = vegaselijahrestoration
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_elijah exited"
-			}
-		}
-	}
-	focus = {
-		id = veg_t45d
-		icon = GFX_goal_generic_t45d_power_armour_focus
-		cost = 60
-		prerequisite = {
-			focus = veg_elijah
-		}
-		x = 37
-		y = 11
-		completion_reward = {
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_t45d entered"
-			}
-			set_technology = { t45d_pa_tech = 1 }
-			if = {
-				limit = {
-					NOT = { has_tech = stripped_pa_tech }
-				}
-				set_technology = { stripped_pa_tech = 1 }
-			}
-			if = {
-				limit = {
-					NOT = { has_tech = weight_support_frame_pa_tech_1 }
-				}
-				set_technology = { weight_support_frame_pa_tech_1 = 1 }
-			}
-			if = {
-				limit = {
-					NOT = { has_tech = weight_support_frame_pa_tech_2 }
-				}
-				set_technology = { weight_support_frame_pa_tech_2 = 1 }
-			}
-			if = {
-				limit = {
-					NOT = { has_tech = wasteland_pa_tech }
-				}
-				set_technology = { wasteland_pa_tech = 1 }
-			}
-			if = {
-				limit = {
-					NOT = { has_tech = simple_servo_tech }
-				}
-				set_technology = { simple_servo_tech = 1 }
-			}
-			if = {
-				limit = {
-					NOT = { has_tech = scav_pa_tech }
-				}
-				set_technology = { scav_pa_tech = 1 }
-			}
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_t45d exited"
-			}
-		}
-	}
-	focus = {
-		id = veg_bossecurity
-		icon = GFX_goal_generic_t51b_power_armour_focus
-		cost = 60
-		prerequisite = {
-			focus = veg_t45d
-		}
-		x = 37
-		y = 12
-		completion_reward = {
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_bossecurity entered"
-			}
-			custom_effect_tooltip = load_vegassecurity
-			hidden_effect = { load_oob = vegassecurity }
-			if = {
-				limit = { has_global_flag = debug_logs }
-				log = "[GetDateText]: [Root.GetName] veg_bossecurity exited"
-			}
-		}
-	}
+	#focus = {
+	#	id = veg_fourthfam
+	#	icon = GFX_goal_BOS_the_mojave_signal
+	#	cost = 60
+	#	prerequisite = {
+	#		focus = veg_lucky38
+	#	}
+	#	allow_branch = {
+	#		always = no
+	#	}
+	#	x = 37
+	#	y = 9
+	#	available = {
+	#		VEG = {
+	#			has_completed_focus = veg_assassinate
+	#			is_in_faction_with = MOJ
+	#		}
+	#	}
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_fourthfam entered"
+	#		}
+	#		add_research_slot = 1
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_fourthfam exited"
+	#		}
+	#	}
+	#}
+	#focus = {
+	#	id = veg_elijah
+	#	icon = GFX_goal_BOS_elijahs_genius
+	#	cost = 60
+	#	prerequisite = {
+	#		focus = veg_fourthfam
+	#	}
+	#	x = 37
+	#	y = 10
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_elijah entered"
+	#		}
+	#		add_ideas = vegaselijahrestoration
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_elijah exited"
+	#		}
+	#	}
+	#}
+	#focus = {
+	#	id = veg_t45d
+	#	icon = GFX_goal_generic_t45d_power_armour_focus
+	#	cost = 60
+	#	prerequisite = {
+	#		focus = veg_elijah
+	#	}
+	#	x = 37
+	#	y = 11
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_t45d entered"
+	#		}
+	#		set_technology = { t45d_pa_tech = 1 }
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = stripped_pa_tech }
+	#			}
+	#			set_technology = { stripped_pa_tech = 1 }
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = weight_support_frame_pa_tech_1 }
+	#			}
+	#			set_technology = { weight_support_frame_pa_tech_1 = 1 }
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = weight_support_frame_pa_tech_2 }
+	#			}
+	#			set_technology = { weight_support_frame_pa_tech_2 = 1 }
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = wasteland_pa_tech }
+	#			}
+	#			set_technology = { wasteland_pa_tech = 1 }
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = simple_servo_tech }
+	#			}
+	#			set_technology = { simple_servo_tech = 1 }
+	#		}
+	#		if = {
+	#			limit = {
+	#				NOT = { has_tech = scav_pa_tech }
+	#			}
+	#			set_technology = { scav_pa_tech = 1 }
+	#		}
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_t45d exited"
+	#		}
+	#	}
+	#}
+	#focus = {
+	#	id = veg_bossecurity
+	#	icon = GFX_goal_generic_t51b_power_armour_focus
+	#	cost = 60
+	#	prerequisite = {
+	#		focus = veg_t45d
+	#	}
+	#	x = 37
+	#	y = 12
+	#	completion_reward = {
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_bossecurity entered"
+	#		}
+	#		custom_effect_tooltip = load_vegassecurity
+	#		hidden_effect = { load_oob = vegassecurity }
+	#		if = {
+	#			limit = { has_global_flag = debug_logs }
+	#			log = "[GetDateText]: [Root.GetName] veg_bossecurity exited"
+	#		}
+	#	}
+	#}
 	focus = {
 		id = veg_warlabs
 		icon = GFX_focus_wonderweapons
@@ -3847,6 +3847,61 @@ focus_tree = {
 			country_event = nf_vegas.18
 		}
 
+	}
+	# NCRvL: restored from OWB (completed by an OWB event)
+	focus = {
+		id = veg_freeside_for_freeside
+		icon = GFX_goal_generic_focus_ncr_raids
+		cost = 60
+		prerequisite = {
+			focus = veg_deal_with_the_families
+		}
+		x = 1
+		y = 1
+		relative_position_id = veg_deal_with_the_families
+		available = {
+			#The King doesn't like the NCR, but he aint suicidal
+			if = {
+				limit = {
+					is_ai = yes
+				}
+				NOT = {
+					252 = {
+						OWNER = {
+							OR = {
+								original_tag = NCR
+								original_tag = CES
+							}
+						}
+					}
+				}
+			}
+			ai_has_no_other_wars_or_wargoals = yes
+		}
+		will_lead_to_war_with = MOT
+		will_lead_to_war_with = MOJ
+		completion_reward = {
+			if = {
+				limit = {
+					MOJ = {
+						has_completed_focus = moj_the_mojave_secured
+					}
+				}
+				MOJ = {
+					ROOT = {
+						grant_wargoals_on_core_states_of_prev = yes
+					}
+				}
+			}
+			else = {
+				MOT = {
+					ROOT = {
+						grant_wargoals_on_core_states_of_prev = yes
+					}
+				}
+			}
+			add_war_support = 0.05
+		}
 	}
 }
 # vim: set ft=pdx tw=79 :

@@ -734,6 +734,26 @@ ideas = {
 			# ??? what was that supposed to do? @CGS
 			# country_event = nf_attis.41
 		}
+		# NCRvL: restored from OWB
+		uoa_not_full_teu_member = {
+			picture = tbh_texas_economic_union
+			removal_cost = -1
+			allowed_civil_war = {
+				always = yes
+			}
+			cancel = {
+				NOT = {
+					has_government = people
+					is_subject = no
+					is_in_faction_with = TBH
+				}
+				has_country_flag = automatically_join_texas
+			}
+			modifier = {
+				cant_faction_call = 1
+				cant_faction_join = 1
+			}
+		}
 	}
 	hidden_ideas = {
 		uoa_crusher_join_sha = {
