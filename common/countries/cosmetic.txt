@@ -2667,3 +2667,51 @@ EAS_hakis_republic = {
 	color = rgb { 74 43 3}
 	color_ui = rgb { 74 43 3 }
 }
+
+# NCRvL: restored from OWB
+BGR_CPF = {
+	color = rgb { 220 0 0 }
+	color_ui = rgb { 220 0 0 }
+}
+
+# NCRvL: restored from OWB
+BGR_RCN = {
+	color = rgb { 16 7 33 }
+	color_ui = rgb { 16 7 33 }
+}
+
+# NCRvL: restored from OWB
+JCK_first_family = {
+	color = rgb { 0 10 124 }
+	color_ui = rgb { 0 10 124 }
+}
+
+# NCRvL: restored from OWB
+LUL_cosmetic = {
+	color = rgb { 152 0 247 }
+	color_ui = rgb { 152 0 247 }
+}
+
+# NCRvL: restored from OWB
+NAV_dinetah = {
+	color = rgb { 206 178 74 }
+	color_ui = rgb { 206 178 74 }
+}
+
+# NCRvL: restored from OWB
+RAP_california = {
+	color = rgb { 140 182 225 }
+	color_ui = rgb { 140 182 225 }
+}
+
+# NCRvL: restored from OWB
+RAP_colorado_riders = {
+	color = rgb { 0 182 225 }
+	color_ui = rgb { 0 182 225 }
+}
+
+# NCRvL: restored from OWB
+SCO_WW = {
+	color = rgb { 135 65 25 }
+	color_ui = rgb { 135 65 25 }
+}

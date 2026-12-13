@@ -4968,4 +4968,489 @@ leader_traits = {
 			ai_focus_defense_factor = 0.5
 		}
 	}
+	# NCRvL: restored from OWB
+	EDA_covert_ops = {
+		random = no
+		experience_gain_army = 0.15
+		experience_gain_navy = 0.05
+		experience_gain_air = 0.05
+		special_forces_training_time_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	EDA_deep_cover = {
+		random = no
+		research_speed_factor = 0.04
+		recon_factor_while_entrenched = 0.4
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	EDA_knowledge = {
+		random = no
+		max_dig_in = 4
+		coordination_bonus = 0.1
+		equipment_bonus = {
+			anti_air_equipment = {
+				instant = yes
+				air_attack = 0.1
+			}
+		}
+		targeted_modifier = {
+			tag = UFO
+			attack_bonus_against = 0.25
+			defense_bonus_against 0.25
+			}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	EDA_lightning = {
+		random = no
+		caps_country_trade_modifier = 0.15
+		consumer_goods_factor = -0.1
+		defensive_war_stability_factor = 0.3
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	EDA_ordnance = {
+		random = no
+		air_close_air_support_org_damage_factor = 0.1
+		air_strategic_bomber_bombing_factor = 0.1
+		experience_gain_air = 0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_always_watching = {
+		random = no
+		production_speed_bunker_factor = 0.15
+		max_dig_in_factor = 0.05
+		targeted_modifier = {
+			tag = MCA
+			attack_bonus_against = 0.05
+			defense_bonus_against 0.05
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_angel_call = {
+		random = no
+		weekly_manpower = 5
+		monthly_population = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_angels_wrath = {
+		random = no
+		special_forces_attack_factor = 0.1
+		special_forces_defence_factor = 0.1
+		planning_speed = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_brother_keeper = {
+		random = no
+		send_volunteer_size = 2
+		army_intel_to_others = 0.1
+		compliance_growth = 0.025
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_faithful_bandit = {
+		random = no
+		supply_combat_penalties_on_core_factor = -0.1
+		supply_node_range = 0.15
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_fishing_enthusiast = {
+		random = no
+		experience_gain_navy = 0.1
+		shore_bombardment_bonus = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_generally_displeased = {
+		random = no
+		training_time_army_factor = 0.05
+		experience_gain_army = 0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_grounded_statesman = {
+		random = no
+		stability_factor = 0.05
+		economy_cost_factor = -0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_guardian_liberty = {
+		random = no
+		experience_loss_factor = -0.1
+		army_defence_factor = 0.05
+		special_forces_training_time_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_guild_liason = {
+		random = no
+		land_night_attack = 0.1
+		stability_factor = -0.05
+		equipment_bonus = {
+			demolitions_equipment = {
+				soft_attack = 0.05
+				instant = yes
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_havre_best_friend = {
+		random = no
+		equipment_bonus = {
+			dogs_equipment = {
+				soft_attack = 0.2
+				recon = 0.2
+				instant = yes
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_labor_liberty = {
+		random = no
+		production_speed_industrial_complex_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.05
+		production_factory_start_efficiency_factor = 0.05
+		consumer_goods_factor = 0.03
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_montana_law = {
+		random = no
+		resistance_damage_to_garrison = -0.2
+		resistance_growth = -0.1
+		enemy_operative_detection_chance = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_montana_prophet  = {
+		random = no
+		political_power_factor = 0.05
+		mobilization_speed = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_mysterious_survivalist = {
+		random = no
+		experience_gain_army = 0.1
+		out_of_supply_factor = -0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_nuka_drinker = {
+		random = no
+		consumer_goods_factor = 0.05
+		caps_flat_income_modifier = 8
+		industrial_capacity_factory = 0.04
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_old_leftie = {
+		random = no
+		political_power_factor = 0.05
+		stability_factor = 0.05
+		production_speed_infrastructure_factor = 0.25
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_old_monger = {
+		random = no
+		air_accidents_factor = -0.05
+		air_weather_penalty = -0.25
+		experience_gain_air = 0.2
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_out_shadow = {
+		random = no
+		foreign_subversive_activites = -0.25
+		compliance_gain = 0.02
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_positive_development = {
+		random = no
+		research_speed_factor = 0.05
+		production_speed_buildings_factor 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_silent_sister = {
+		random = no
+		caps_expense_modifier = -0.1
+		organization_floor_modifier_3 = 30
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_tractor_mechanic = {
+		random = no
+		air_accidents_factor = 0.15
+		airforce_intel_to_others = -0.1
+		experience_gain_air = 0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	HVR_vibe_medicine = {
+		random = no
+		casualty_trickleback = 0.05
+		weekly_casualties_war_support = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	TNK_eyesonprize_trait = {
+		random = no
+		stability_factor = 0.1
+		political_power_factor = 0.1
+	}
+	# NCRvL: restored from OWB
+	TNK_master_trauma_harness_trait = {
+		random = no
+		stability_factor = 0.1
+		army_morale_factor = 0.1
+	}
+	# NCRvL: restored from OWB
+	TNK_priestess_of_luna_trait = {
+		random = no
+		research_speed_factor = 0.1
+		consumer_goods_factor = -0.1
+	}
+	# NCRvL: restored from OWB
+	TNK_thinktank_trait = {
+		random = no
+		stability_factor = -0.25
+		research_speed_factor = 0.25
+	}
+	# NCRvL: restored from OWB
+	WHD_comrades = {
+		random = no
+		political_power_gain = 0.1
+		weekly_manpower = 5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_eternal_glow  = {
+		random = no
+		casualty_trickleback = 0.08
+		attrition = -0.08
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_extended_service  = {
+		random = no
+		modifier_army_sub_unit_ghoul_infantry_attack_factor = 0.075
+		modifier_army_sub_unit_ghoul_infantry_defence_factor = 0.075
+		experience_loss_factor = -0.1
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_groundswell  = {
+		random = no
+		breakthrough_factor = 0.05
+		coordination_bonus = 0.05
+		modifier_army_sub_unit_anti_armor_infantry_attack_factor = 0.05
+		modifier_army_sub_unit_tank_speed_factor = 0.05
+		modifier_army_sub_unit_power_armour_defence_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_insurgent_engineering = {
+		random = no
+		production_factory_efficiency_gain_factor = 0.1
+		equipment_bonus = {
+			infantry_equipment = {
+				build_cost_ic = -0.15
+				reliability = -0.1
+			}
+			demolitions_equipment = {
+				build_cost_ic = -0.1
+				reliability = -0.1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_old_tricks = {
+		random = no
+		experience_gain_army = 0.1
+		experience_gain_navy = 0.05
+		experience_gain_air = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_submarine  = {
+		random = no
+		experience_gain_navy = 0.1
+		naval_doctrine_cost_factor = -0.1
+		navy_submarine_attack_factor = 0.5
+		navy_submarine_defence_factor = 0.5
+		navy_submarine_detection_factor = 0.5
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	WHD_union_scrapper = {
+		random = no
+		industrial_capacity_factory = 0.07
+		production_factory_max_efficiency_factor = 0.14
+		consumer_goods_factor = 0.01
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# NCRvL: restored from OWB
+	agent_of_smile = {
+		random = no
+		encryption = 0.50
+		decryption = 0.50
+		subversive_activites_upkeep = -0.15
+		foreign_subversive_activites = -0.15
+		drift_defence_factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				is_spymaster = yes
+			}
+		}
+	}
+	# NCRvL: restored from OWB
+	agent_of_smile_lar = {
+		random = no
+		enemy_operative_detection_chance_factor = 0.10
+		own_operative_detection_chance_factor = -0.10
+		operative_slot = 1
+		agency_upgrade_time = -0.05
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				is_spymaster = yes
+			}
+		}
+	}
+	# NCRvL: restored from OWB
+	element_of_loyalty = {
+		random = no
+		foreign_subversive_activites = -0.15
+		experience_gain_air = 0.40
+		army_bonus_air_superiority_factor = 0.15
+		command_cap_increase = 30
+
+		ai_will_do = {
+			factor = 500
+		}
+	}
+	# NCRvL: restored from OWB
+	element_of_magic = {
+		random = no
+		stability_factor = 0.05
+		political_power_factor = 0.15
+		ai_will_do = {
+			factor = 7
+		}
+	}
+	# NCRvL: restored from OWB
+	mad_prosthetic_scientist = {
+		random = no
+		research_speed_factor = 0.2
+		stability_factor = -0.2
+		nuclear_production_factor = 2
+		equipment_bonus = {
+			implant_equipment = {
+				instant = yes
+				build_cost_IC = -0.2
+			}
+		}
+	}
+	# NCRvL: restored from OWB
+	rarity_the_designer = {
+		random = no
+		army_morale_factor = 0.05
+		winter_attrition_factor = -0.1
+		heat_attrition_factor = -0.05
+		#experience_gain_army = 0.06
+		ai_will_do = {
+			factor = 2
+		}
+	}
 }

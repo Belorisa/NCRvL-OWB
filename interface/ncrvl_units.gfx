@@ -1,0 +1,52 @@
+# NCRvL: icons for the submod's anti-tank sub-units (kept out of OWB's z_fallout_units.gfx)
+spriteTypes = {
+	# anti tank infantry
+	spriteType = {
+		name = "GFX_unit_anti_tank_infantry_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_anti_tank_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anti_tank_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_anti_tank_infantry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_anti_tank_infantry_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_anti_tank_infantry_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_motorized_anti_tank_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_motorized_anti_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_motorized_anti_tank_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_motorized_anti_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_motorized_anti_tank_icon_small"
+		texturefile = "gfx/texticons/unit_motorized_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_power_armour_anti_tank_infantry_icon_medium"
+		textureFile = "gfx/interface/counters/divisions_large/unit_power_armour_anti_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_power_armour_anti_tank_infantry_icon_medium_white"
+		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_power_armour_anti_tank_icon.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_power_armour_anti_tank_infantry_icon_small"
+		texturefile = "gfx/texticons/unit_power_armour_anti_tank_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+}
