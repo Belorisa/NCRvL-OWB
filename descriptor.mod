@@ -6,7 +6,7 @@ dependencies={
     "Old World Blues"
 }
 name="OWB Official NCR versus Caesar's Legion submod"
-supported_version="1.17.**"
+supported_version="1.20.**"
 path=""
 remote_file_id="3010015443"
 replace_path="common/units"

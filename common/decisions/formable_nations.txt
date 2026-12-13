@@ -700,13 +700,16 @@ formable_nations = {
 					add_compliance = 50
 					add_resistance_target = -5
 				}
-				#Moves our capital to Vault 6
-				set_capital = { state = 351 }
-				351 = {
-					add_core_of = ROOT
-					set_state_name = STATE_351_TRL
-					hidden_effect = {
-						set_province_name = { id = 4335 name = VICTORY_POINTS_4335_TRL }
+				if = { # NCRvL: only if we hold Vault 6 (WBH is removed, so the outer check is always true)
+					limit = { owns_state = 351 }
+					#Moves our capital to Vault 6
+					set_capital = { state = 351 }
+					351 = {
+						add_core_of = ROOT
+						set_state_name = STATE_351_TRL
+						hidden_effect = {
+							set_province_name = { id = 4335 name = VICTORY_POINTS_4335_TRL }
+						}
 					}
 				}
 			}

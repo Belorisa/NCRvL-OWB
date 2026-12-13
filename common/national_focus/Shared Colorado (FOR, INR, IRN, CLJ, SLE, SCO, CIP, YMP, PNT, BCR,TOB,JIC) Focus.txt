@@ -70,6 +70,16 @@ focus_tree = {
 		prerequisite = {
 			focus = colorado_2
 		}
+		available = {
+			if = {
+				limit = {
+					NOT = {
+						original_tag = IRN
+					}
+				}
+				always = no
+			}
+		}
 		completion_reward = {
 			country_event = nf_raider.2
 			set_country_flag = unlocked_all_available_generic_focus_branches
@@ -83,23 +93,66 @@ focus_tree = {
 		relative_position_id = colorado_3
 		x = -7
 		y = 1
+		offset = {
 			x = -2
+			trigger = {
+				original_tag = BCR
+			}
+		}
+		offset = {
 			x = -3
+			trigger = {
+				original_tag = PNT
+			}
+		}
+		offset = {
 			x = -3
+			trigger = {
+				original_tag = YMP
+			}
+		}
+		offset = {
 			x = -2
+			trigger = {
+				original_tag = CIP
+			}
+		}
+		offset = {
 			x = -5
+			trigger = {
+				original_tag = IRN
+			}
+		}
+		offset = {
 			x = -1
+			trigger = {
+				original_tag = SLE
+			}
+		}
+		offset = {
 			x = -1
+			trigger = {
+				original_tag = SCO
+			}
+		}
+		offset = {
 			x = 3
+			trigger = {
+				OR = {
+					original_tag = IRN
+					original_tag = JIC
+#					original_tag = SCO
+					original_tag = FOR
+					original_tag = INR
+					original_tag = CLJ
+#					original_tag = SLE
+				}
+			}
+		}
 		icon = GFX_goal_colorado_plateau
 		cost = 30
 		prerequisite = {
 			focus = colorado_3
-		}
-		offset = {
-			trigger = {
-				original_tag = IRN
-			}
 		}
 		completion_reward = {
 			capital_scope = {
@@ -726,21 +779,54 @@ focus_tree = {
 		relative_position_id = colorado_3
 		x = 6
 		y = 1
+		offset = {
 			x = 2
+			trigger = {
+				original_tag = PNT
+			}
+		}
+		offset = {
 			x = 1
+			trigger = {
+				original_tag = BCR
+			}
+		}
+		offset = {
 			x = 2
+			trigger = {
+				original_tag = YMP
+			}
+		}
+		offset = {
 			x = 1
+			trigger = {
+				original_tag = CIP
+			}
+		}
+		offset = {
 			x = 1
+			trigger = {
+				original_tag = IRN
+			}
+		}
+		offset = {
 			x = -2
+			trigger = {
+				OR = {
+					#original_tag = IRN
+					original_tag = JIC
+#s					original_tag = SCO
+					original_tag = FOR
+					original_tag = INR
+					original_tag = CLJ
+#					original_tag = SLE
+				}
+			}
+		}
 		icon = GFX_goal_colorado_flaming
 		cost = 30
 		prerequisite = {
 			focus = colorado_3
-		}
-		offset = {
-			trigger = {
-				original_tag = IRN
-			}
 		}
 		completion_reward = {
 			add_stability = 0.05
@@ -778,9 +864,12 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_war_support = 0.05
-			IRN_bulleteater = {
-				add_attack = 1
-				add_defense = 1
+			if = { # NCRvL: Iron Alliance's general only - this focus is shared with other Colorado nations
+				limit = { original_tag = IRN }
+				IRN_bulleteater = {
+					add_attack = 1
+					add_defense = 1
+				}
 			}
 		}
 	}
@@ -796,9 +885,12 @@ focus_tree = {
 		}
 		completion_reward = {
 			army_experience = 10
-			IRN_bulleteater = {
-				add_planning = 2
-				add_logistics = 2
+			if = { # NCRvL: Iron Alliance's general only - this focus is shared with other Colorado nations
+				limit = { original_tag = IRN }
+				IRN_bulleteater = {
+					add_planning = 2
+					add_logistics = 2
+				}
 			}
 		}
 	}
@@ -1613,11 +1705,14 @@ focus_tree = {
 					type = energy
 					amount = 10
 				}
-				IRN = {
-					add_tech_bonus = {
-						category = support_dog_tech_category
-						bonus = 0.5
-						uses = 2
+				if = { # NCRvL: only when Iron Alliance takes Denver - this focus is shared with other Colorado nations
+					limit = { ROOT = { original_tag = IRN } }
+					IRN = {
+						add_tech_bonus = {
+							category = support_dog_tech_category
+							bonus = 0.5
+							uses = 2
+						}
 					}
 				}
 			}

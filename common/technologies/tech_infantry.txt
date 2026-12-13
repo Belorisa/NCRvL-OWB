@@ -3828,7 +3828,7 @@ technologies = {
 		start_year = 2285
 		folder = {
 			name = fallout_infantry_folder
-			position = { x = @Row_specopsmiddle y = @Col_11 }
+			position = { x = @Row_power y = @Col_12 } # NCRvL: OWB position restored
 		}
 
 		categories = {
@@ -3860,7 +3860,7 @@ technologies = {
 		start_year = 2287
 		folder = {
 			name = fallout_infantry_folder
-			position = { x = @Row_specopsmiddle y = @Col_12 }
+			position = { x = @Row_power y = @Col_13 } # NCRvL: OWB position restored
 		}
 
 		categories = {

@@ -1441,33 +1441,7 @@ on_actions = {
 				update_node_base_value = yes
 
 			}
-			#### Casper
-			1040 = {
-				### Add to global Array
-				add_to_array = {
-					array = global.nodes_states
-					value = THIS.id
-				}
-				### Economic Development
-				set_variable = {
-					economic_development_level = 0 }
-				###Register Main Node
-				set_state_flag = main_node_@CONTROLLER
-				### Initalize Member State
-				initialize_nodes_member_states = yes
-				### Add to controller
-				CONTROLLER = {
-					add_to_array = {
-						array = state_controlled_nodes
-						value = PREV.id
-					}
-				}
-				### Progress Updates
-				update_node_progress = yes
-				initialize_node_level = yes
-				update_node_base_value = yes
-
-			}
+			# NCRvL: trade node 1040 #### Casper skipped - state is unowned in this submod
 			#### Maxson
 			245 = {
 				### Add to global Array
@@ -1549,33 +1523,7 @@ on_actions = {
 				update_node_base_value = yes
 
 			}
-			#### Calgary
-			1206 = {
-				### Add to global Array
-				add_to_array = {
-					array = global.nodes_states
-					value = THIS.id
-				}
-				### Economic Development
-				set_variable = {
-					economic_development_level = 1 }
-				###Register Main Node
-				set_state_flag = main_node_@CONTROLLER
-				### Initalize Member State
-				initialize_nodes_member_states = yes
-				### Add to controller
-				CONTROLLER = {
-					add_to_array = {
-						array = state_controlled_nodes
-						value = PREV.id
-					}
-				}
-				### Progress Updates
-				update_node_progress = yes
-				initialize_node_level = yes
-				update_node_base_value = yes
-
-			}
+			# NCRvL: trade node 1206 #### Calgary skipped - state is unowned in this submod
 			#### 0'Brien
 			369 = {
 				### Add to global Array
