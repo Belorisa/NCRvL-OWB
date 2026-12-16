@@ -1,0 +1,124 @@
+﻿add_namespace = ncrvl_mot
+
+# NCRvL: NCR no longer splits in a civil war (Moore or Calhoun takes over through ncr_ncrvl.1).
+# This replaces OWB's nf_mot.31 for MOT: the MOT player still picks Oliver, Hanlon or Farkas, which opens
+# their branch (flag MOT_civil_war_decided), but MOT stays in New California and on the NCR team,
+# and the old tree stays available (no mot_cali_civil_war / mot_crisis_in_california flags).
+
+country_event = { # NCRvL: Mojave Territories react to the Dissolution of the Union (copy of OWB nf_mot.31)
+	id = ncrvl_mot.1
+	title = ncrvl_mot.1.t
+	desc = ncrvl_mot.1.d
+	picture = GFX_event_NCR_congress
+
+	immediate = {
+		hidden_effect = {
+			# NCRvL: OWB sets mot_cali_civil_war here, which hides the old starting branches - not wanted, the player keeps the old tree
+			mark_focus_tree_layout_dirty = yes
+			# NCRvL: OWB fires nf_mot.43 here (Fiends rise, option to play as them) - dropped for the team game
+		}
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {#Oliver
+		name = nf_mot.30.a
+		if = {
+			limit = {
+				NOT = {
+					has_country_leader = {
+						character = MOT_general_lee_oliver
+						ruling_only = yes
+					}
+				}
+			}
+			add_country_leader_role = {
+				character = MOT_general_lee_oliver
+				promote_leader = yes
+				country_leader = {
+					ideology = constitutional_republic
+					traits = {
+						dislikes_caesars_legion
+					}
+					expire = "3000.01.01.01"
+					id = -1
+				}
+			}
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				add = 30
+			}
+		}
+		set_country_flag = MOT_civil_war_decided
+		# NCRvL: MOT stays in New California (was leave_new_california = yes)
+		# NCRvL: MOT stays NCR's subject (was NCR = { end_puppet = MOT })
+	}
+	option = {#Hanlon
+		name = nf_mot.30.b
+		#end_puppet = yes
+		# NCRvL: MOT stays in New California (was leave_new_california = yes)
+		#NCR = {
+		#	end_puppet = MOT
+		#}
+		if = {
+			limit = {
+				NOT = {
+					has_country_leader = {
+						character = MOT_josh_hanlon
+						ruling_only = yes
+					}
+				}
+			}
+			add_country_leader_role = {
+				character = MOT_josh_hanlon
+				promote_leader = yes
+				country_leader = {
+					desc = MOT_JOSH_HANLON_DESC
+					ideology = constitutional_republic
+					traits = {
+						dislikes_caesars_legion
+						war_industrialist
+					}
+					expire = "3000.01.01.01"
+					id = -1
+				}
+			}
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				add = 25
+			}
+		}
+		set_country_flag = MOT_civil_war_decided
+	}
+	option = {#Farkas
+		name = nf_mot.30.c
+		#end_puppet = yes
+		add_country_leader_role = {
+			character = MOT_julie_farkas
+			promote_leader = yes
+			country_leader = {
+				ideology = peoples_militia
+				traits = {
+					dislikes_caesars_legion
+					follower_buddy
+				}
+				expire = "3000.01.01.01"
+				id = -1
+			}
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				add = 45
+			}
+		}
+		set_country_flag = MOT_civil_war_decided
+		# NCRvL: MOT stays in New California (was leave_new_california = yes)
+		# NCRvL: MOT stays NCR's subject (was NCR = { end_puppet = MOT })
+	}
+}

@@ -3235,10 +3235,8 @@ focus_tree = {
 			focus = mot_far_moore
 		}
 		relative_position_id = mot_far_jacobstown
-		available = {
-			BON = {
-				has_completed_focus = ncr_from_many_one
-			}
+		available = { # NCRvL: no Boneyard split any more - NCR itself went with Calhoun (was BON has_completed_focus = ncr_from_many_one)
+			NCR = { has_country_flag = Calhoun }
 		}
 		prerequisite = {
 			focus = mot_far_jacobstown
@@ -3247,7 +3245,7 @@ focus_tree = {
 			focus = mot_hsu_boomers
 		}
 		completion_reward = {
-			create_or_join_dharma_way = yes
+			# NCRvL: MOT stays in New California with the NCR team (was create_or_join_dharma_way = yes)
 			if = {
 				limit = {
 					has_cosmetic_tag = MOT_Followers
@@ -3272,10 +3270,8 @@ focus_tree = {
 			focus = mot_far_calhoun
 		}
 		relative_position_id =mot_hsu_boomers
-		available = {
-			BON = {
-				exists = no
-			}
+		available = { # NCRvL: no Boneyard split any more - NCR itself went with Moore (was BON exists = no)
+			NCR = { has_country_flag = Moore }
 		}
 		prerequisite = {
 			focus = mot_far_jacobstown
@@ -3360,6 +3356,7 @@ focus_tree = {
 			has_equipment = {
 				infantry_equipment > 2000
 			}
+			always = NO #NCRVL
 		}
 		prerequisite = {
 			focus = mot_far_stay
@@ -3400,6 +3397,7 @@ focus_tree = {
 					}
 				}
 			}
+			always = NO #NCRVL
 		}
 		mutually_exclusive = {
 			focus = mot_kin_city_by_the_night
@@ -3612,6 +3610,9 @@ focus_tree = {
 		cost = 30
 		x = -1
 		y = 1
+		available = {
+			always = NO #NCRVL
+		}
 		bypass = {
 			NCR = {
 				all_core_land_owned_by_prev_sphere = yes
@@ -3659,6 +3660,7 @@ focus_tree = {
 			owns_state = 253
 			owns_state = 350
 			owns_state = 141
+			always = NO #NCRVL
 		}
 		relative_position_id = mot_oliv_frontier_democracy
 		prerequisite = {
@@ -3864,19 +3866,19 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.05
 			add_war_support = -0.05
-			if = {
-				limit = {
-					dharma_way_exists = yes
-				}
-				create_or_join_dharma_way = yes
-			}
-			else = {
-				NCR = {
-					ROOT = {
-						grant_wargoals_on_core_states_of_prev_force_ai_war = yes
-					}
-				}
-			}
+			# if = {
+			# 	limit = {
+			# 		dharma_way_exists = yes
+			# 	}
+			# 	create_or_join_dharma_way = yes
+			# }
+			# else = {
+			# 	NCR = {
+			# 		ROOT = {
+			# 			grant_wargoals_on_core_states_of_prev_force_ai_war = yes
+			# 		}
+			# 	}
+			# }
 		}
 	}
 
@@ -4070,7 +4072,7 @@ focus_tree = {
 		completion_reward = {
 			add_stability = -0.05
 			add_war_support = 0.05
-			ask_to_join_californian_hegemony = yes
+			# ask_to_join_californian_hegemony = yes
 		}
 	}
 
@@ -4158,6 +4160,7 @@ focus_tree = {
 			BON = {
 				exists = no
 			}
+			always = NO #NCRVL
 		}
 		bypass = {
 			VEG = {

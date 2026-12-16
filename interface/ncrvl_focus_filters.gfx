@@ -1,0 +1,24 @@
+# NCRvL path filters (search_filters = { FOCUS_FILTER_PATH_<NAME> }): one per path, see tools/nation_bonus/path_markers.py
+# All use the game's 'historical' filter icon for now - point textureFile at custom art to change one.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_FOCUS_FILTER_PATH_KIMBALL"
+		textureFile = "gfx/interface/focusview/filter/historical_focus_filter_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_FOCUS_FILTER_PATH_ALLGOOD"
+		textureFile = "gfx/interface/focusview/filter/historical_focus_filter_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_FOCUS_FILTER_PATH_HAYES"
+		textureFile = "gfx/interface/focusview/filter/historical_focus_filter_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_FOCUS_FILTER_PATH_MOORE"
+		textureFile = "gfx/interface/focusview/filter/historical_focus_filter_icon.dds"
+	}
+	spriteType = {
+		name = "GFX_FOCUS_FILTER_PATH_CALHOUN"
+		textureFile = "gfx/interface/focusview/filter/historical_focus_filter_icon.dds"
+	}
+}

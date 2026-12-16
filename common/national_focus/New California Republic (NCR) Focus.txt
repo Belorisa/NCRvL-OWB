@@ -1,4 +1,4 @@
-######################################
+﻿######################################
 #    New California Republic Tree    #
 #   Planned + Scripted by Faeelin    #
 #   Original 4.0 Design by HappyNTH  #
@@ -691,6 +691,7 @@ focus_tree = {
 	############################
 	#   Mojave General Foci    #
 	############################
+	# path: The Mojave Affair
 	focus = {
 		id = ncr_mojave_affair
 		icon = GFX_goal_NCR_Mojave
@@ -841,6 +842,7 @@ focus_tree = {
 			}
 		}
 	}
+	# path: Lost, But Not Forgotten
 	focus = {
 		id = ncr_lost_not_forgotten
 		icon = GFX_goal_NCR_Long_march
@@ -1129,7 +1131,7 @@ focus_tree = {
 		id = ncr_support_kimball
 		icon = GFX_goal_NCR_kimball
 		cost = 30
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_PATH_KIMBALL }
 		prerequisite = { focus = ncr_motion_of_no_confidence }
 		available = {
 			NOT = {
@@ -1142,6 +1144,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = ncr_motion_of_no_confidence
 		completion_reward = {
+			set_country_flag = ncrvl_path_kimball # NCRvL path
 			custom_effect_tooltip = ncr_support_kimball_tt
 			set_temp_variable = { vonc_change = 15 }
 			increase_kimball_score = yes
@@ -1170,7 +1173,7 @@ focus_tree = {
 		id = ncr_roll_back_corrupt_protections
 		icon = GFX_goal_GDH_golden_gun
 		cost = 30
-		search_filters = {  FOCUS_FILTER_IDEAS }
+		search_filters = {  FOCUS_FILTER_IDEAS FOCUS_FILTER_PATH_KIMBALL }
 		available = {
 
 			has_country_flag = ncr_vote_no_confidence
@@ -1191,7 +1194,7 @@ focus_tree = {
 		id = ncr_stoke_militarism
 		icon = GFX_goal_NCR_Propaganda_3
 		cost = 30
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_KIMBALL }
 		available = {
 
 			has_country_flag = ncr_vote_no_confidence
@@ -1212,6 +1215,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_shut_down_maxson_probe
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_esp_smg
 		cost = 30
 		available = {
@@ -1232,6 +1236,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_downplay_baja_failures
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_focus_happy_cactus
 		cost = 30
 		available = {
@@ -1258,7 +1263,7 @@ focus_tree = {
 		id = ncr_exaggerate_mojave_success
 		icon = GFX_goal_NCR_Power_to_the_People
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_KIMBALL }
 		available = {
 
 			has_country_flag = ncr_vote_no_confidence
@@ -1451,7 +1456,7 @@ focus_tree = {
 		id = ncr_support_allgood
 		icon = GFX_goal_NCR_all_good
 		cost = 30
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_PATH_ALLGOOD }
 		prerequisite = { focus = ncr_motion_of_no_confidence }
 		available = {
 			NOT = {
@@ -1464,6 +1469,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = ncr_motion_of_no_confidence
 		completion_reward = {
+			set_country_flag = ncrvl_path_allgood # NCRvL path
 			custom_effect_tooltip = ncr_support_allgood_tt
 			set_temp_variable = { vonc_change = 15 }
 			increase_kimball_score = yes
@@ -1492,7 +1498,7 @@ focus_tree = {
 		id = ncr_expose_blatant_corruption
 		icon = GFX_goal_NEW_New_Reno_Police_Department
 		cost = 30
-		search_filters = {  FOCUS_FILTER_IDEAS }
+		search_filters = {  FOCUS_FILTER_IDEAS FOCUS_FILTER_PATH_ALLGOOD }
 		available = {
 
 			has_country_flag = ncr_vote_no_confidence
@@ -1515,7 +1521,7 @@ focus_tree = {
 		id = ncr_denounce_kimball_rhetoric
 		icon = GFX_goal_NCR_Guy
 		cost = 30
-		search_filters = { FOCUS_FILTER_IDEAS FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_IDEAS FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_ALLGOOD }
 		available = {
 			has_country_flag = ncr_vote_no_confidence
 		}
@@ -1534,6 +1540,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_focus_on_maxson
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Pokersiege
 		cost = 30
 		available = {
@@ -1552,6 +1559,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_boneyard_success_story
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_The_Capital_Fund
 		cost = 30
 		available = {
@@ -1576,6 +1584,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_produce_concrete_evidence
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Bastion_By_the_Sea
 		cost = 30
 		prerequisite = { focus = ncr_denounce_kimball_rhetoric }
@@ -1602,7 +1611,7 @@ focus_tree = {
 		id = ncr_kimball_vindication
 		icon = GFX_goal_NCR_kimball
 		cost = 30
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE }
 		mutually_exclusive = { focus = ncr_new_hand_on_the_tiller }
 		x = -2
 		y = 4
@@ -1621,6 +1630,7 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_kimball # NCRvL path
 			country_event = ncr_early.9
 			clr_country_flag = ncr_vote_no_confidence
 		}
@@ -1632,7 +1642,7 @@ focus_tree = {
 		id = ncr_new_hand_on_the_tiller
 		icon = GFX_goal_NCR_all_good
 		cost = 30
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		mutually_exclusive = { focus = ncr_kimball_vindication }
 		x = 2
 		y = 4
@@ -1650,6 +1660,7 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_allgood # NCRvL path
 			country_event = ncr_early.8
 			clr_country_flag = ncr_vote_no_confidence
 		}
@@ -1814,6 +1825,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_brahmin_economic_investments
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Reno_Bishop
 		cost = 30
 		available = {
@@ -1835,7 +1847,7 @@ focus_tree = {
 		id = ncr_ask_for_the_sierra_army_depot
 		icon = GFX_goal_NCR_Reno_Depot
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE }
 		available = {
 
 		}
@@ -1872,6 +1884,7 @@ focus_tree = {
 
 	focus = {
 		id = ncr_spear_chop_shop
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_The_Tip_of_the_Spear
 		cost = 30
 		prerequisite = {
@@ -1893,6 +1906,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_pressure_arroyo
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_BOS_seize_arroyo
 		cost = 30
 		x = 1
@@ -1938,6 +1952,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ncr_secrets_of_navarro
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_enc_verti
 		cost = 30
 		x = -2
@@ -2253,7 +2268,7 @@ focus = {
 	id = ncr_forceful_empire
 	icon = GFX_goal_NCR_Council_Hill
 	cost = 30
-	search_filters = { FOCUS_FILTER_NCR_ELECTION }
+	search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE }
 	available = {
 
 	}
@@ -2270,6 +2285,7 @@ focus = {
 }
 focus = {
 	id = ncr_baja_blues
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_generic_raider_sign_hidden_cache
 	cost = 30
 	prerequisite = {
@@ -2290,7 +2306,7 @@ focus = {
 focus = {
 	id = ncr_conquer_baja
 	icon = GFX_goal_NCR_Retake
-	search_filters = {FOCUS_FILTER_ANNEXATION}
+	search_filters = {FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE }
 	cost = 30
 	prerequisite = {
 		focus = ncr_baja_blues
@@ -2318,6 +2334,7 @@ focus = {
 }
 focus = {
 	id = ncr_exploit_navarro
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Ranger_Steals_Food
 	cost = 30
 	prerequisite = {
@@ -2356,6 +2373,7 @@ focus = {
 }
 focus = {
 	id = ncr_frontier_tamed
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_generic_brahmin_trade
 	cost = 30
 	prerequisite = {
@@ -2394,6 +2412,7 @@ focus = {
 
 focus = {
 	id = ncr_baja_annexation
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Agricultural_Research
 	cost = 30
 	cancelable = no
@@ -2451,6 +2470,7 @@ focus = {
 }
 focus = {
 	id = baja_spoils
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Bajastate
 	cost = 30
 	cancelable = no
@@ -2473,6 +2493,7 @@ focus = {
 
 focus = {
 	id = ncr_lift_small_business_restrictions
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Industry1
 	cost = 30
 	cancelable = no
@@ -2503,6 +2524,7 @@ focus = {
 
 focus = {
 	id = ncr_stockmen_association_promises
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Generic_Brahmin
 	cost = 30
 	cancelable = no
@@ -2534,6 +2556,7 @@ focus = {
 }
 focus = {
 	id = ncr_strength_and_security
+	search_filters = { FOCUS_FILTER_PATH_KIMBALL FOCUS_FILTER_PATH_MOORE } # NCRvL path
 	icon = GFX_goal_NCR_Standards
 	cost = 30
 	available = {
@@ -2557,6 +2580,7 @@ focus = {
 	# Post-Election
 	focus = {
 		id = ncr_kimball_address
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_kimball
 		cost = 30
 		cancelable = no
@@ -2575,11 +2599,13 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_kimball # NCRvL path
 			country_event = ncr_kimball.1
 		}
 	}
 	focus = {
 		id = ncr_the_grand_army
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Allisgood
 		cost = 15
 		cancelable = no
@@ -2593,6 +2619,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_state_armories
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Protege
 		cost = 15
 		cancelable = no
@@ -2618,6 +2645,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_professional_good_army
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Military_Academy
 		cost = 15
 		cancelable = no
@@ -2635,6 +2663,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_army_not_militias
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Milcenters
 		cost = 15
 		cancelable = no
@@ -2651,6 +2680,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_super_general_staff
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_GI
 		cost = 15
 		cancelable = no
@@ -2671,6 +2701,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_guns_and
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_rifle_CR_74L
 		cost = 15
 		cancelable = no
@@ -2689,6 +2720,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_butter
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_tank
 		cost = 15
 		cancelable = no
@@ -2723,6 +2755,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_modern_army
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Golden_Ranger
 		cost = 15
 		cancelable = no
@@ -2744,6 +2777,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_motorized_war
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Generic_APC
 		cost = 15
 		cancelable = no
@@ -2804,6 +2838,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_hub_arms_factories
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_icon_steel
 		cost = 15
 		cancelable = no
@@ -2863,6 +2898,7 @@ focus = {
 	}
 	focus = {
 		id = NCR_father_of_our_country
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Propaganda_3
 		cost = 15
 		cancelable = no
@@ -2886,6 +2922,7 @@ focus = {
 
 	focus = {
 		id = ncr_kimball_ranchers
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_creature_brahmin
 		cost = 30
 		cancelable = no
@@ -2902,6 +2939,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_railways
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_road_construction
 		cost = 15
 		cancelable = no
@@ -2976,6 +3014,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_green_shoots
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_skid_loader
 		cost = 15
 		cancelable = no
@@ -3004,6 +3043,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_to_bridge_the_great_divide
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_truck_1
 		cost = 15
 		cancelable = no
@@ -3066,6 +3106,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_incipient_industrialization
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_circuit_adv
 		cost = 15
 		cancelable = no
@@ -3132,7 +3173,7 @@ focus = {
 		id = ncr_listen_to_republican_farmers_committee
 		icon = GFX_goal_food_razor_grain
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_KIMBALL }
 		cancelable = no
 		prerequisite = { focus = ncr_kimball_ranchers }
 		x = 0
@@ -3156,6 +3197,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_long_term_employment_contracts
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_tools
 		cost = 30
 		cancelable = no
@@ -3182,6 +3224,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_sales_tax
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_enc_ncr_dollar
 		cost = 30
 		cancelable = no
@@ -3202,6 +3245,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_van_graff
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_plasma_defender
 		cost = 30
 		cancelable = no
@@ -3235,6 +3279,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_commercial_economy
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_tractor_1
 		cost = 30
 		cancelable = no
@@ -3253,6 +3298,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_osi_expanded
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_generic_microscope
 		cost = 30
 		cancelable = no
@@ -3307,6 +3353,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_back_in_business
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Golden_Gate
 		cost = 30
 		cancelable = no
@@ -3386,7 +3433,7 @@ focus = {
 		id = ncr_peace_and_power
 		icon = GFX_goal_NCR_Council_Hill
 		cost = 30
-		search_filters = { FOCUS_FILTER_NCR_ELECTION }
+		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3403,7 +3450,7 @@ focus = {
 		id = ncr_expose_van_graffs
 		icon = GFX_goal_generic_plasma_rifle_4
 		cost = 15
-		search_filters = { FOCUS_FILTER_NCR_ELECTION }
+		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3423,7 +3470,7 @@ focus = {
 		id = ncr_the_northern_shield
 		icon = GFX_goal_generic_vault_stash
 		cost = 15
-		search_filters = { FOCUS_FILTER_NCR_ELECTION }
+		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		prerequisite = { focus = ncr_expose_van_graffs }
 		relative_position_id = ncr_expose_van_graffs
 		x = 0
@@ -3457,7 +3504,7 @@ focus = {
 		id = ncr_brotherhood_diplomacy
 		icon = GFX_goal_BOS_ncr_diplomacy
 		cost = 15
-		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3475,7 +3522,7 @@ focus = {
 		id = ncr_rural_revitalisation_act
 		icon = GFX_goal_NCR_Generic_Bill
 		cost = 30
-		search_filters = { FOCUS_FILTER_IDEAS }
+		search_filters = { FOCUS_FILTER_IDEAS FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3545,6 +3592,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_campaigns_against_corruption
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_enc_FBI
 		cost = 15
 		cancelable = no
@@ -3570,7 +3618,7 @@ focus = {
 		id = ncr_tackle_consumerism
 		icon = GFX_goal_food_prewar_food
 		cost = 45
-		search_filters = { FOCUS_FILTER_IDEAS }
+		search_filters = { FOCUS_FILTER_IDEAS FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3607,7 +3655,7 @@ focus = {
 		id = ncr_urban_industry_hubs
 		icon = GFX_goal_NCR_Industry1
 		cost = 30
-		search_filters = { FOCUS_FILTER_INDUSTRY }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3679,7 +3727,7 @@ focus = {
 		id = ncr_slumbering_giant_waking
 		icon = GFX_goal_NCR_Rangers_Lead_the_War
 		cost = 30
-		search_filters = { FOCUS_FILTER_IDEAS }
+		search_filters = { FOCUS_FILTER_IDEAS FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 
 		}
@@ -3719,6 +3767,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_agri_research
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Agricultural_Research
 		cost = 30
 		available = {
@@ -3739,6 +3788,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_inject_liquidity
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Shady_Sands
 		cost = 15
 		available = {
@@ -3760,6 +3810,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_open_door
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_generic_vault_door_2
 		cost = 15
 		prerequisite = { focus = ncr_inject_liquidity }
@@ -3783,6 +3834,7 @@ focus = {
 
 	focus = {
 		id = ncr_epa
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_medical_equipment
 		cost = 15
 		prerequisite = { focus = ncr_inject_liquidity }
@@ -3856,6 +3908,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_baja_trade_agreement
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Sympathies
 		cost = 30
 		cancelable = no
@@ -3943,7 +3996,7 @@ focus = {
 		id = ncr_baja_republic
 		icon = GFX_goal_NCR_Propaganda_1
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_ALLGOOD FOCUS_FILTER_PATH_CALHOUN }
 		cancelable = no
 		available = {
 			has_completed_focus = ncr_baja_trade_agreement
@@ -3988,6 +4041,7 @@ focus = {
 
 	focus = {
 		id = ncr_allgood_address
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_all_good
 		cost = 30
 		cancelable = no
@@ -4006,6 +4060,7 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_allgood # NCRvL path
 			country_event = ncr_allgood.1
 		}
 	}
@@ -4013,7 +4068,7 @@ focus = {
 		id = boneyard_follower_mission
 		icon = GFX_icon_caps
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_ALLGOOD }
 		x = 3
 		y = 1
 		relative_position_id = ncr_allgood_address
@@ -4039,6 +4094,7 @@ focus = {
 
 	focus = {
 		id = ncr_brahmin_herd_restrictions
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Generic_Brahmin
 		cost = 15
 		x = 6
@@ -4077,7 +4133,7 @@ focus = {
 		id = ncr_sponsor_public_works
 		icon = GFX_goal_surreal_2
 		cost = 15
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_ALLGOOD }
 		x = 0
 		y = 1
 		prerequisite = {
@@ -4092,6 +4148,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_follower_lessons
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_contraptions_girl
 		cost = 15
 		x = 0
@@ -4126,6 +4183,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_united_republic
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Shady_Sands
 		cost = 15
 		x = 0
@@ -4198,6 +4256,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_support_followers
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_food_various_vegetables
 		cost = 30
 		x = 0
@@ -4231,6 +4290,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_support_schools
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_workshop
 		cost = 30
 		x = -1
@@ -4249,6 +4309,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_forgottenn_men
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_circuit_adv
 		cost = 30
 		x = 1
@@ -4273,6 +4334,7 @@ focus = {
 
 	focus = {
 		id = boneyard_hospitals
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_enc_education_by_followers
 		cost = 30
 		x = -1
@@ -4290,6 +4352,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_coops
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_combine_drone
 		cost = 30
 		x = 1
@@ -4309,6 +4372,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_sun
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_power_poles
 		cost = 30
 		x = -1
@@ -4368,6 +4432,7 @@ focus = {
 
 	focus = {
 		id = ncr_follower_advisor
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_VEG_Follower_Support
 		cost = 30
 		x =  -1
@@ -4388,6 +4453,7 @@ focus = {
 	}
 	focus = {
 	id = boneyard_guns_start
+	search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Gun_Runner_Licensing
 		cost = 15
 		x = -1
@@ -4400,6 +4466,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_gun_runners
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Gun_Runner_Licensing
 		cost = 15
 		x = 2
@@ -4441,6 +4508,7 @@ focus = {
 	#}
 	focus = {
 		id = boneyard_gun_runners2
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_chem_super_stim
 		cost = 15
 		x = -2
@@ -4455,6 +4523,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_gun_runners3
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_generic_focus_magazine_gunsandbullets_gun_laws
 		cost = 15
 		x = 0
@@ -4472,6 +4541,7 @@ focus = {
 	}
 	focus = {
 		id = boneyard_guns_to_blades
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Militia
 		cost = 15
 		x = 0
@@ -4493,6 +4563,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_wealth_tax
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_ancient_wealth
 		cost = 15
 		x = 0
@@ -4524,6 +4595,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_capitalism_with_tandi_characteristics
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_enc_ncr_dollar
 		cost = 15
 		x = 1
@@ -4643,6 +4715,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_always_fight_for_freedom
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_SOK_ranger
 		cost = 15
 		x = -1
@@ -4669,6 +4742,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_rangers_never_die
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Golden_Ranger
 		cost = 15
 		x = -1
@@ -4709,6 +4783,7 @@ focus = {
 
 	focus = {
 		id = ncr_worker_factories
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_fallout_tool
 		cost = 15
 		x = 2
@@ -4746,6 +4821,7 @@ focus = {
 	}
 	focus = {
 			id = ncr_public_works_administration
+			search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 			icon = GFX_goal_TTM_Water
 			cost = 15
 			x = -2
@@ -4841,7 +4917,7 @@ focus = {
 		id = ncr_old_world_comes_knocking
 		icon = GFX_goal_NCR_Hayes_Expantion_Murica
 		cost = 30
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_HAYES }
 		cancelable = no
 		prerequisite = { focus = ncr_bear_roars }
 		x = 0
@@ -4866,6 +4942,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_my_fellow_eurekans
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Granite
 		cost = 30
 		available = {
@@ -4919,6 +4996,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_old_solder
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Dornan
 		cost = 30
 		available = {
@@ -4957,7 +5035,7 @@ focus = {
 		id = ncr_texan_claim
 		icon = GFX_goal_NCR_Hayes_Expansion_Lone_Star
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_HAYES }
 		available = {
 			OR = {
 				AND = {
@@ -5049,6 +5127,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_keeping_promises
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Moon
 		cost = 30
 		available = {
@@ -5072,6 +5151,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_oh_mexico
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Poseidon
 		cost = 30
 		available = {
@@ -5091,6 +5171,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_the_return_of_51st
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Mexico
 		cost = 30
 		available = {
@@ -5192,6 +5273,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_steel_lady
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Moore
 		cost = 30
 		prerequisite = {
@@ -5206,6 +5288,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_operation_rusted_steel
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_BoS
 		cost = 30
 		available = {
@@ -5227,7 +5310,7 @@ focus = {
 		id = ncr_sky_is_the_limit
 		icon = GFX_goal_NCR_Hayes_Expansion_Sky_Plane
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_HAYES }
 		available = {
 			OR = {
 				106 = {
@@ -5274,6 +5357,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_area_51
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Expansion_Area_51
 		cost = 60
 		available = {
@@ -5319,6 +5403,7 @@ focus = {
 
 	focus = {
 		id = ncr_california_first_and_foremost
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_California
 		cost = 30
 		cancelable = no
@@ -5335,6 +5420,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_ncr_is_the_progress
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Progress
 		cost = 30
 		available = {
@@ -5350,6 +5436,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_ncr_is_prosperity
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Prosperity
 		cost = 30
 		available = {
@@ -5391,6 +5478,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_unfinished_business
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Gas
 		cost = 30
 		prerequisite = { focus = ncr_california_first_and_foremost }
@@ -5413,6 +5501,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_power_armored_tank
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Tank
 		cost = 30
 		available = {
@@ -5434,7 +5523,7 @@ focus = {
 		id = ncr_moore_oregon_campaign
 		icon = GFX_goal_NCR_Moore_Expansion_Torch
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_MOORE }
 		prerequisite = { focus = ncr_california_first_and_foremost }
 		x = -3
 		y = 1
@@ -5504,6 +5593,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_northern_frontier
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Frontier
 		cost = 45
 		prerequisite = { focus = ncr_moore_oregon_campaign }
@@ -5524,6 +5614,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_execute_bos_leaders
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Trials
 		cost = 30
 		prerequisite = { 
@@ -5542,6 +5633,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_bos_crusade
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Toaster
 		cost = 30
 		prerequisite = { focus = ncr_moore_execute_bos_leaders }
@@ -5561,7 +5653,7 @@ focus = {
 		id = ncr_moore_beat_up_tribals
 		icon = GFX_goal_NCR_Moore_Expansion_Bull
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_MOORE }
 		prerequisite = { focus = ncr_california_first_and_foremost }
 		x = 1
 		y = 1
@@ -5614,6 +5706,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_nevada_mojave_arizona_claims
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Expansion_Preventive_Measures
 		cost = 30
 		prerequisite = { focus = ncr_moore_beat_up_tribals }
@@ -5638,6 +5731,7 @@ focus = {
 
 	focus = {
 		id = ncr_department_external_affairs
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_Chad
 		cost = 30
 		cancelable = no
@@ -5678,6 +5772,7 @@ focus = {
 
 	focus = {
 		id = ncr_state_department
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion
 		cost = 30
 		cancelable = no
@@ -5701,6 +5796,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_timberline
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_timberline
 		cost = 30
 		prerequisite = { focus = ncr_state_department }
@@ -5773,6 +5869,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_oregon
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_oregon
 		cost = 30
 		prerequisite = { focus = ncr_timberline }
@@ -5791,6 +5888,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_murphy_all_by_for_people
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Mojave
 		cost = 30
 		x = 3
@@ -5814,6 +5912,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_murphy_in_the_shadow_of_the_valley
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Elijah
 		cost = 30
 		x = 0
@@ -5866,6 +5965,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_murphy_mossman_doctrine
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Mossman
 		cost = 30
 		x = 5
@@ -5957,6 +6057,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_mur_injustice_anywhere
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Rangers
 		cost = 30
 		x = 0
@@ -5973,6 +6074,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_brotherhood_embassy
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_BOS_Peace
 		cost = 30
 		x = 1
@@ -5998,6 +6100,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_brotherhood_assistance
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_BOS_Help
 		cost = 30
 		x = 0
@@ -6043,6 +6146,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_baseball_league_for_allies
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Field
 		cost = 30
 		cancelable = no
@@ -6163,6 +6267,7 @@ focus = {
 
 	focus = {
 		id = ncr_brotherhood_baseball
+		search_filters = { FOCUS_FILTER_PATH_ALLGOOD } # NCRvL path
 		icon = GFX_goal_NCR_Murphy_Expansion_Friendly_Ball
 		cost = 30
 		x = 0
@@ -6180,6 +6285,7 @@ focus = {
 
 	focus = {
 		id = ncr_cal_peace_in_our_times
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Dove
 		cost = 30
 		cancelable = no
@@ -6199,6 +6305,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_murphy_reforms
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Cornucopia
 		cost = 30
 		prerequisite = {
@@ -6219,6 +6326,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_new_ranger_corps
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Ranger
 		cost = 30
 		prerequisite = {
@@ -6237,6 +6345,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_lost_hills_reformers
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Llwyd
 		cost = 30
 		prerequisite = {
@@ -6272,6 +6381,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_steel_rangers
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Hands
 		cost = 30
 		prerequisite = {
@@ -6295,7 +6405,7 @@ focus = {
 		id = ncr_cal_restore_nevada_rangers
 		icon = GFX_goal_NCR_Calhoun_Expansion_Ranger_Star
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_CALHOUN }
 		prerequisite = {
 			focus = ncr_cal_peace_in_our_times
 		}
@@ -6333,6 +6443,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_des_arm_invest
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_David
 		cost = 30
 		available = {
@@ -6360,7 +6471,7 @@ focus = {
 		id = ncr_cal_doctors_without_borders
 		icon = GFX_goal_NCR_Calhoun_Expansion_Doctor
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_CALHOUN }
 		prerequisite = {
 			focus = ncr_cal_peace_in_our_times
 		}
@@ -6392,6 +6503,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_a_necessary_evil
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Nail_Skull
 		cost = 30
 		prerequisite = {
@@ -6414,7 +6526,7 @@ focus = {
 		id = ncr_cal_new_canaan
 		icon = GFX_goal_NCR_Calhoun_Expansion_Jesus
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_CALHOUN }
 		will_lead_to_war_with = CES
 		prerequisite = {
 			focus = ncr_cal_peace_in_our_times
@@ -6464,6 +6576,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_cal_californian_federation
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Expansion_Ballot_Box
 		cost = 30
 		available = {
@@ -6489,6 +6602,7 @@ focus = {
 	###################
 	focus = {
 		id = ncr_kimball_colorado_plateau
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_Plateau
 		cost = 30
 		cancelable = no
@@ -6521,6 +6635,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_kimball_canyonlands_territory
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_Canyonlands_Jim
 		cost = 30
 		cancelable = no
@@ -6571,7 +6686,7 @@ focus = {
 		id = ncr_kimball_great_basin_campaign
 		icon = GFX_goal_NCR_Kimball_Expansion_Great_Basin
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_KIMBALL }
 		cancelable = no
 		available = {
 			has_completed_focus = ncr_reno_our_state
@@ -6594,6 +6709,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_kimball_silver_state
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_Silver_State
 		cost = 30
 		cancelable = no
@@ -6637,7 +6753,7 @@ focus = {
 		id = ncr_reno_our_state
 		icon = GFX_goal_NCR_Kimball_Expansion_Reno
 		cost = 30
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_KIMBALL }
 		cancelable = no
 		prerequisite = { focus = ncr_department_external_affairs }
 		x = -3
@@ -6689,6 +6805,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_kimball_eighties
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_80
 		cost = 30
 		cancelable = no
@@ -6725,7 +6842,7 @@ focus = {
         id = ncr_vlt_taxation
         icon = GFX_goal_NCR_Kimball_Expansion_Taxes
         cost = 30
-        search_filters = { FOCUS_FILTER_ANNEXATION }
+        search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_KIMBALL }
         cancelable = no
         prerequisite = { focus = ncr_department_external_affairs }
         x = -1
@@ -6816,6 +6933,7 @@ focus = {
     }
 	focus = {
 		id = ncr_kimball_pay_taxes
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon =GFX_goal_NCR_Kimball_Expansion_Kimball_Head
 		cost = 30
 		cancelable = no
@@ -6859,6 +6977,7 @@ focus = {
 	#}
 	focus = {
 		id = ncr_power_armor_of_our_own
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_PA
 		cost = 30
 		cancelable = no
@@ -6876,6 +6995,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_provoke_brotherhood
+		search_filters = { FOCUS_FILTER_PATH_KIMBALL } # NCRvL path
 		icon = GFX_goal_NCR_Kimball_Expansion_BOS
 		cost = 30
 		cancelable = no
@@ -6895,6 +7015,7 @@ focus = {
 	###########################
 	focus = {
 		id = ncr_dreams_of_old
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Old_World_Dreams
 		cost = 30
 		x = 27
@@ -6906,6 +7027,7 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_hayes # NCRvL path
 			set_country_flag = ncr_hayes_expansion
 			mark_focus_tree_layout_dirty = yes
 			news_event = ncr_hayes.1
@@ -6926,6 +7048,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_mechanized_battalions
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_New_Necropolis
 		cost = 30
 		x = -3
@@ -6958,6 +7081,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_brahmin_car
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Car
 		cost = 30
 		x = -1
@@ -6982,7 +7106,7 @@ focus = {
 		id = ncr_free_speech
 		icon = GFX_goal_NCR_Hayes_Free_Speech
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_HAYES }
 		x = 1
 		y = 1
 		relative_position_id = ncr_dreams_of_old
@@ -6996,6 +7120,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_crack_down_elites
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Reach_Out
 		cost = 30
 		x = 3
@@ -7033,6 +7158,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_mechcore1
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Robot_Army
 		cost = 30
 		prerequisite = {
@@ -7054,6 +7180,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_domestic_demand
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Radio
 		cost = 30
 		prerequisite = {
@@ -7090,7 +7217,7 @@ focus = {
 		id = ncr_provoke_brotherhood_hayes
 		icon = GFX_goal_NCR_Hayes_BOS
 		cost = 30
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_HAYES }
 		x = 0
 		y = 2
 		relative_position_id = ncr_dreams_of_old
@@ -7108,6 +7235,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_promise_of_progress
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Sun
 		cost = 30
 		x = -1
@@ -7179,6 +7307,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_atom_workers_union
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Nuclear
 		cost = 30
 		x = 1
@@ -7207,6 +7336,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_heavy_industry
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Heavy_Industry
 		cost = 30
 		prerequisite = {
@@ -7235,6 +7365,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_central_armories
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Irvine
 		cost = 30
 		prerequisite = {
@@ -7259,6 +7390,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_bearforce_expanded
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Fly_Bear
 		cost = 30
 		prerequisite = {
@@ -7287,6 +7419,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_boat_renovations
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Enclave_Amnesty
 		cost = 30
 		x = 0
@@ -7304,6 +7437,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_osi_mega_strong
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Science
 		cost = 30
 		x = -2
@@ -7371,7 +7505,7 @@ focus = {
 		id = ncr_economic_boom_dayglow
 		icon = GFX_goal_NCR_Hayes_Booming
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_HAYES }
 		prerequisite = {
 			focus = ncr_atom_workers_union
 		}
@@ -7399,7 +7533,7 @@ focus = {
 		id = ncr_youth_league
 		icon = GFX_goal_NCR_Hayes_Youth_League
 		cost = 30
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_HAYES }
 		x = 2
 		y = 1
 		relative_position_id = ncr_atom_workers_union
@@ -7416,6 +7550,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_bombs_over_flagstaff
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Bomb_Flagstaff
 		cost = 30
 		prerequisite = {
@@ -7433,6 +7568,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_vertibirds_hahaha
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Vertibird
 		cost = 30
 		prerequisite = {
@@ -7475,6 +7611,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_new_necropolis
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_Learning_From_Worst
 		cost = 30
 
@@ -7540,6 +7677,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_old_new_world_marrie
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_New_Lessons
 		cost = 30
 		prerequisite = {
@@ -7572,7 +7710,7 @@ focus = {
 		id = ncr_bomb_for_bear
 		icon = GFX_goal_NCR_Hayes_Rocket
 		cost = 30
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_HAYES }
 		relative_position_id = ncr_economic_boom_dayglow
 		x = 0
 		y = 1
@@ -7614,6 +7752,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_for_all_tomorrows
+		search_filters = { FOCUS_FILTER_PATH_HAYES } # NCRvL path
 		icon = GFX_goal_NCR_Hayes_America
 		cost = 15
 		prerequisite = {
@@ -8691,7 +8830,7 @@ focus = {
 		cost = 1.5
 		x = 27
 		y = 25
-		search_filters = { FOCUS_FILTER_NCR_ELECTION }
+		search_filters = { FOCUS_FILTER_NCR_ELECTION FOCUS_FILTER_NCR_EMERGENCY }
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = ncr_election_autocomplete
@@ -8706,6 +8845,7 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_emergency # NCRvL path
 			custom_effect_tooltip = ncr_electoral_deadlock_tt
 			mark_focus_tree_layout_dirty = yes
 			hidden_effect = {
@@ -8718,6 +8858,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_lame_duck_address
+		search_filters = { FOCUS_FILTER_NCR_EMERGENCY } # NCRvL path
 		icon = GFX_goal_NCR_kimball
 		cost = 30
 		cancelable = no
@@ -8760,7 +8901,7 @@ focus = {
 		icon = GFX_goal_NCR_Sentry
 		cost = 15
 		cancelable = no
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_TROOPERS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_TROOPERS FOCUS_FILTER_NCR_EMERGENCY }
 		prerequisite = { focus = ncr_lame_duck_address }
 		x = 3
 		y = 1
@@ -8778,7 +8919,7 @@ focus = {
 		icon = GFX_goal_NCR_GI
 		cost = 15
 		cancelable = no
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_EMERGENCY }
 		prerequisite = { focus = ncr_lame_duck_address }
 		x = 0
 		y = 1
@@ -8809,7 +8950,7 @@ focus = {
 		icon = GFX_goal_NCR_Propaganda_1
 		cost = 15
 		cancelable = no
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_EMERGENCY }
 		prerequisite = { focus = ncr_declare_state_of_emergency }
 		prerequisite = { focus = ncr_recall_federal_troopers }
 		prerequisite = { focus = ncr_murder_most_foul }
@@ -8831,7 +8972,7 @@ focus = {
 		icon = GFX_goal_NCR_FO2_Tattered_Flag
 		cost = 15
 		cancelable = no
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_EMERGENCY }
 		prerequisite = { focus = ncr_ctte_for_national_security }
 		x = -1
 		y = 1
@@ -8854,7 +8995,7 @@ focus = {
 		icon = GFX_goal_NCR_FO2_Tattered_Flag
 		cost = 15
 		cancelable = no
-		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS }
+		search_filters = { FOCUS_FILTER_INTERNAL_AFFAIRS FOCUS_FILTER_NCR_EMERGENCY }
 		prerequisite = { focus = ncr_ctte_for_national_security }
 		x = 1
 		y = 1
@@ -8874,6 +9015,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_suspend_constitution
+		search_filters = { FOCUS_FILTER_NCR_EMERGENCY } # NCRvL path
 		icon = GFX_goal_NCR_Generic_Bill
 		cost = 15
 		cancelable = no
@@ -8890,6 +9032,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_declare_martial_law
+		search_filters = { FOCUS_FILTER_NCR_EMERGENCY } # NCRvL path
 		icon = GFX_goal_NCR_Oliver_Hat
 		cost = 15
 		cancelable = no
@@ -8909,6 +9052,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_dissolution_of_the_union
+		search_filters = { FOCUS_FILTER_NCR_EMERGENCY } # NCRvL path
 		icon = GFX_goal_NCR_Council_Hill
 		cost = 15
 		cancelable = no
@@ -9109,6 +9253,7 @@ focus = {
 	############################
 	focus = {
 		id = ncr_mossman_conspiracy
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun
 		cost = 15
 		cancelable = no
@@ -9133,6 +9278,7 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_calhoun # NCRvL path
 
 			NCR = {
 				country_event = ncr_dharma.1
@@ -9144,6 +9290,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_the_great_march
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Angry_People
 		cost = 15
 		cancelable = no
@@ -9165,6 +9312,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_good_man_goes_war
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Militia_Man
 		cost = 15
 		prerequisite = {
@@ -9182,6 +9330,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_sic_semper_tyrannis
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Moore
 		cost = 15
 		prerequisite = {
@@ -9199,6 +9348,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_samson_option
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Samson
 		cost = 15
 		prerequisite = {
@@ -9215,6 +9365,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_follower_industry
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Followers_Blueprints
 		cost = 15
 		prerequisite = {
@@ -9240,6 +9391,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_end_the_exploitation
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Water_Tower
 		cost = 15
 		prerequisite = {
@@ -9296,6 +9448,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_we_are_the_republic
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_People
 		cost = 15
 		prerequisite = {
@@ -9313,6 +9466,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_stimpak_on_hand
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Stimpak
 		cost = 15
 		prerequisite = {
@@ -9332,6 +9486,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_and_rifle_on_other
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Gun
 		cost = 15
 		prerequisite = {
@@ -9351,6 +9506,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_learning_from_the_past
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Caesar
 		cost = 15
 		prerequisite = {
@@ -9369,6 +9525,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_forcing_the_truth
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Speaker_VB
 		cost = 15
 		prerequisite = {
@@ -9383,6 +9540,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_justice_for_the_corrupt
+		search_filters = { FOCUS_FILTER_PATH_CALHOUN } # NCRvL path
 		icon = GFX_goal_NCR_Calhoun_Justice
 		cost = 15
 		prerequisite = {
@@ -9399,7 +9557,7 @@ focus = {
 		id = ncr_and_the_californian_way
 		icon = GFX_goal_NCR_Calhoun_Common_Man
 		cost = 15
-		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_CALHOUN }
 		prerequisite = {
 			focus = ncr_justice_for_the_corrupt
 		}
@@ -9450,7 +9608,7 @@ focus = {
 		id = ncr_calhoun_comes_marching_home
 		icon = GFX_goal_NCR_Calhoun_Workers
 		cost = 15
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_CALHOUN }
 		prerequisite = {
 			focus = ncr_learning_from_the_past
 		}
@@ -9476,7 +9634,7 @@ focus = {
 		id = ncr_from_many_one
 		icon = GFX_goal_NCR_Calhoun_Logo
 		cost = 15
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_PATH_CALHOUN }
 		available = {
 			owns_state = 253
 			owns_state = 141
@@ -9520,6 +9678,7 @@ focus = {
 	############################
 	focus = {
 		id = ncr_put_down_revanchists
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Shoot_Moss
 		cost = 15
 		cancelable = no
@@ -9547,6 +9706,7 @@ focus = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = ncrvl_path_moore # NCRvL path
 			country_event = ncr_order.1
 			mark_focus_tree_layout_dirty = yes
 			hidden_effect = {
@@ -9560,6 +9720,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_dissolve_committee
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Ranger
 		cost = 15
 		cancelable = no
@@ -9586,6 +9747,7 @@ focus = {
 
 	focus = {
 		id = ncr_secure_the_ncr
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Trooper
 		cost = 15
 		prerequisite = {
@@ -9601,6 +9763,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_take_gun_runner_facilities
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Workshop
 		cost = 15
 		prerequisite = {
@@ -9624,6 +9787,7 @@ focus = {
 
 	focus = {
 		id = ncr_deal_with_barons
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Flynn
 		cost = 15
 		x = -4
@@ -9638,6 +9802,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_expanded_prison_responsibilities
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Prison_Work
 		cost = 30
 		prerequisite = {
@@ -9660,7 +9825,7 @@ focus = {
 		id = ncr_eliminate_barons
 		icon = GFX_goal_NCR_Moore_Kick_Barons
 		cost = 15
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_MOORE }
 		prerequisite = {
 			focus = ncr_deal_with_barons
 		}
@@ -9681,6 +9846,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_ally_with_barons
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Ally_Barons
 		cost = 15
 		prerequisite = {
@@ -9729,6 +9895,7 @@ focus = {
 
 	focus = {
 		id = ncr_gun_runner_engineers
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Weapons_Build
 		cost = 15
 		prerequisite = {
@@ -9750,6 +9917,7 @@ focus = {
 
 	focus = {
 		id = ncr_study_gun_runner_schematics
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Schemes
 		cost = 15
 		prerequisite = {
@@ -9776,6 +9944,7 @@ focus = {
 
 	focus = {
 		id = ncr_new_procurement_system
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Guns
 		cost = 15
 		prerequisite = {
@@ -9808,6 +9977,7 @@ focus = {
 
 	focus = {
 		id = ncr_junker_resistance
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Junker
 		cost = 15
 		prerequisite = {
@@ -9829,7 +9999,7 @@ focus = {
 		id = ncr_junkertank
 		icon = GFX_goal_NCR_Moore_Tank
 		cost = 15
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_MOORE }
 		prerequisite = {
 			focus = ncr_junker_resistance
 		}
@@ -9859,6 +10029,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_junkertroop
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Troops
 		cost = 15
 		prerequisite = {
@@ -9905,6 +10076,7 @@ focus = {
 
 	focus = {
 		id = ncr_moore_brave_sons
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Trooper_2
 		cost = 15
 		prerequisite = {
@@ -9944,6 +10116,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_trainings
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Training
 		cost = 15
 		available = {
@@ -9968,6 +10141,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_loyalty_and_patriotism
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_2Bears
 		cost = 15
 		available = {
@@ -9989,6 +10163,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_hire_granite_company
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Granite
 		cost = 15
 		prerequisite = {
@@ -10078,6 +10253,7 @@ focus = {
 	#}
 	focus = {
 		id = ncr_ranger_focus
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Ranger_2
 		cost = 15
 		prerequisite = {
@@ -10104,6 +10280,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_loyal_officer_promotions
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Medals
 		cost = 15
 		prerequisite = {
@@ -10121,7 +10298,7 @@ focus = {
 		id = ncr_knock_on_redding_door
 		icon = GFX_goal_NCR_Moore_Brahmin
 		cost = 15
-		search_filters = { FOCUS_FILTER_ANNEXATION }
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_PATH_MOORE }
 		available = {
 			owns_state = 350
 			OR = {
@@ -10183,6 +10360,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_victorious
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_with_Flag
 		cost = 15
 		prerequisite = {
@@ -10202,6 +10380,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_black_cobra
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Coobra
 		cost = 15
 		prerequisite = {
@@ -10218,7 +10397,7 @@ focus = {
 		id = ncr_moore_blame_bos
 		icon = GFX_goal_NCR_Moore_Point_Finger
 		cost = 15
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_PATH_MOORE }
 		prerequisite = {
 			focus = ncr_moore_black_cobra
 		}
@@ -10231,6 +10410,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_the_last_thing
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Sniper
 		cost = 15
 		prerequisite = {
@@ -10245,6 +10425,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_avenging_the_fallen
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Steel_Hearts
 		cost = 60
 		available = {
@@ -10320,6 +10501,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_enemies_of_the_state
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Burn_Followers
 		cost = 15
 		available = {
@@ -10393,6 +10575,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_compliance_laws
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Police
 		cost = 15
 		x = 0
@@ -10410,6 +10593,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_eastern_enemy
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Shoot_Legion
 		cost = 15
 		available = {
@@ -10439,6 +10623,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_a_cruel_irony
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_Legion_Slave
 		cost = 15
 		available = {
@@ -10457,6 +10642,7 @@ focus = {
 	}
 	focus = {
 		id = ncr_moore_california_mother
+		search_filters = { FOCUS_FILTER_PATH_MOORE } # NCRvL path
 		icon = GFX_goal_NCR_Moore_with_Flag_2
 		cost = 15
 		available = {

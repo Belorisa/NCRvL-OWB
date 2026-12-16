@@ -1,0 +1,7 @@
+﻿l_english:
+ # NCRvL path filters, shown as buttons in the focus tree (one per path)
+ FOCUS_FILTER_PATH_KIMBALL:0 "Path of Kimball"
+ FOCUS_FILTER_PATH_ALLGOOD:0 "Path of Allgood"
+ FOCUS_FILTER_PATH_HAYES:0 "Path of Hayes"
+ FOCUS_FILTER_PATH_MOORE:0 "Path of Moore"
+ FOCUS_FILTER_PATH_CALHOUN:0 "Path of Calhoun"

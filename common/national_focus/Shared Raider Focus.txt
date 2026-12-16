@@ -101,6 +101,10 @@ shared_focus = {
 				has_completed_focus = colorado_3
 			}
 		}
+		if = { # NCRvL: in the shared Colorado tree only Iron Alliance (the IRN check above looks at IRN, not at us)
+			limit = { has_focus_tree = colorado_nf }
+			original_tag = IRN
+		}
 	}
 	available_if_capitulated = yes
 	completion_reward = {

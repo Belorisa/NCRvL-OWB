@@ -81,6 +81,8 @@
  ncr_annex_new_reno:0 "Annex New Reno"
  ncr_annex_rangers:0 "Annex The Desert Rangers"
  ncr_annex_baja:0 "Annex Los Bandidos De Baja"
+ ncrvl_mot.1.t:0 "California in Chaos"
+ ncrvl_mot.1.d:0 "The Union has been dissolved and Shady Sands is in uproar. A new hand now steers the Republic. The expedition will stand by California, but who speaks for it out here is no longer certain. General Oliver means to keep the army firmly in his grip, Ranger Chief Hanlon trusts his own judgement more than any order from the capital, and Colonel Hsu has thrown his weight behind Julie Farkas and the Followers, who would rather win the Mojave's people than its battles."
  VLT_annex_five:0 "Annex Southern Oregon"
  VLT_annex_five_desc:0 "Every state that is a core of [BDT.GetNameDef], [TIM.GetNameDef], [CHE.GetNameDef] comes under our control, with §G+80§! compliance and §G-20§! resistance target."
  NEW_annex_five:0 "Annex Northern Nevada"

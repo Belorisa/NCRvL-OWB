@@ -2002,6 +2002,13 @@ news_event = { # Chaos in Shady Sands NCRVL
 		#set_country_flag = ncr_crisis
 		complete_national_focus = ncr_california_in_crisis
 		complete_national_focus = ncr_put_down_revanchists
+		if = { # NCRvL: the Mojave Territories pick their leader (replaces OWB's civil war event nf_mot.31)
+			limit = { MOT = { exists = yes } }
+			MOT = {
+				country_event = ncrvl_mot.1
+				retire_character = MOT_moore # Moore now leads the Republic
+			}
+		}
 	}
 	option = {
 		trigger = {
@@ -2014,6 +2021,12 @@ news_event = { # Chaos in Shady Sands NCRVL
 		name = ncr_ncrvl.1.b
 		complete_national_focus = ncr_california_in_crisis
 		complete_national_focus  = ncr_mossman_conspiracy
+		if = { # NCRvL: the Mojave Territories pick their leader (replaces OWB's civil war event nf_mot.31)
+			limit = { MOT = { exists = yes } }
+			MOT = {
+				country_event = ncrvl_mot.1
+			}
+		}
 	}
 
 
